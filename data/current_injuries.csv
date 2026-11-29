@@ -1,8 +1,8 @@
 player,team,status,comment,date
+Joey Aguilar,Arizona Cardinals,Out,"Aguilar (coach's decision) is inactive but will serve as the emergency third quarterback against the Commanders on Sunday, Darren Urban of the Cardinals' official site reports.",2026-11-29T20:20Z
 Starling Thomas V,Arizona Cardinals,Out,inactive,2026-11-29T20:01Z
 Kingsley Eguakun,Arizona Cardinals,Out,inactive,2026-11-29T20:01Z
 Jon Gaines II,Arizona Cardinals,Out,inactive,2026-11-29T20:01Z
-Joey Aguilar,Arizona Cardinals,Out,inactive,2026-11-29T20:01Z
 Carson Beck,Arizona Cardinals,Out,inactive,2026-11-29T20:01Z
 Andrew Billings,Arizona Cardinals,Out,inactive,2026-11-29T20:01Z
 Zachary Carter,Arizona Cardinals,Injured Reserve,"Carter (knee) has been ruled out for Sunday's game against the Commanders, Bo Brack of GoPHNX.com reports.",2026-11-28T02:25Z
@@ -16,7 +16,6 @@ DeMarcco Hellams,Atlanta Falcons,Out,inactive,2026-11-29T16:34Z
 Matthew Bergeron,Atlanta Falcons,Out,inactive,2026-11-29T16:34Z
 Billy Bowman Jr.,Atlanta Falcons,Out,inactive,2026-11-29T16:34Z
 Zachariah Branch,Atlanta Falcons,Out,inactive,2026-11-29T16:34Z
-Mike Green,Baltimore Ravens,Questionable,questionable,2026-11-29T20:15Z
 Elijah Sarratt,Baltimore Ravens,Out,Sarratt (coach's decision) is inactive for Sunday's game against the Texans.,2026-11-29T17:00Z
 Adam Randall,Baltimore Ravens,Out,inactive,2026-11-29T16:32Z
 Chandler Rivers,Baltimore Ravens,Out,inactive,2026-11-29T16:32Z
@@ -104,6 +103,7 @@ Will Mallory,Indianapolis Colts,Out,inactive,2026-11-29T16:35Z
 Seth McGowan,Indianapolis Colts,Out,inactive,2026-11-29T16:35Z
 Caden Curry,Indianapolis Colts,Injured Reserve,"Curry underwent surgery to repair a ligament tear in his wrist earlier this week and will be sidelined for the rest of the 2026 season, Jake Arthur of Roundtable.io reports.",2026-11-26T02:48Z
 Alec Pierce,Indianapolis Colts,Injured Reserve,"When addressing the press Wednesday, Pierce (heel) noted that the offseason procedure he underwent this past March was done because he was dealing with heel pain that impacted his Achilles, Kevin Bowen of 107.5 The Fan Indianapolis reports.",2026-11-25T18:36Z
+Walker Little,Jacksonville Jaguars,Questionable,questionable,2026-11-29T20:26Z
 Wyatt Milum,Jacksonville Jaguars,Questionable,Milum has entered the league's concussion protocol and will not return to Sunday's game against the Titans.,2026-11-29T20:00Z
 Kaevon Merriweather,Jacksonville Jaguars,Questionable,Merriweather (foot) has been ruled out for the rest of Sunday's game against the Titans.,2026-11-29T19:56Z
 Danny Striggow,Jacksonville Jaguars,Out,inactive,2026-11-29T16:34Z
@@ -148,8 +148,8 @@ Davante Adams,Los Angeles Rams,Injured Reserve,"The Rams are not expected to ope
 Ty Simpson,Los Angeles Rams,Out,"Simpson (coach's decision) is inactive but will serve as the Rams' emergency third quarterback against the Packers on Wednesday, Adam Grosbard of The Orange County Register reports.",2026-11-26T00:04Z
 Darryl Peterson III,Los Angeles Rams,Out,inactive,2026-11-26T00:01Z
 Coleman Shelton,Los Angeles Rams,Out,inactive,2026-11-26T00:01Z
+Malik Washington,Miami Dolphins,Out,Washington (knee) won't return to Sunday's game against the Jets.,2026-11-29T20:19Z
 Austin Jackson,Miami Dolphins,Questionable,Jackson (knee) is questionable to return to Sunday's game against the Jets.,2026-11-29T20:04Z
-Malik Washington,Miami Dolphins,Out,Washington sustained a knee injury during Sunday's game against the Jets.,2026-11-29T18:37Z
 Justin Joly,Miami Dolphins,Out,"Joly (coach's decision) is inactive for Sunday's matchup against the Jets, Alain Poupart of SI.com reports.",2026-11-29T17:08Z
 Jaylin Simpson,Miami Dolphins,Out,inactive,2026-11-29T16:41Z
 Caedan Wallace,Miami Dolphins,Out,inactive,2026-11-29T16:41Z
@@ -165,7 +165,7 @@ Theo Jackson,Minnesota Vikings,Out,inactive,2026-11-29T16:35Z
 Max Brosmer,Minnesota Vikings,Out,inactive,2026-11-29T16:35Z
 Christian Darrisaw,Minnesota Vikings,Out,inactive,2026-11-29T16:35Z
 Jordan Addison,Minnesota Vikings,Out,inactive,2026-11-29T16:35Z
-Walter Rouse,New England Patriots,Out,inactive,2026-11-29T19:42Z
+Walter Rouse,New England Patriots,Out,Rouse (concussion) is inactive for Sunday's game against the Chargers.,2026-11-29T20:26Z
 Drake Maye,New England Patriots,Out,inactive,2026-11-29T19:42Z
 Dametrious Crownover,New England Patriots,Out,inactive,2026-11-29T19:42Z
 Carlton Davis III,New England Patriots,Out,inactive,2026-11-29T19:42Z
@@ -188,7 +188,6 @@ Elijah Campbell,New York Giants,Out,inactive,2026-11-29T16:38Z
 J.C. Davis,New York Giants,Out,inactive,2026-11-29T16:38Z
 Shelby Harris,New York Giants,Out,inactive,2026-11-29T16:38Z
 Greg Newsome II,New York Giants,Injured Reserve,"The Giants placed Newsome (ankle) on injured reserve Tuesday, Dan Salomone of the team's official site reports.",2026-11-25T00:42Z
-Jamien Sherwood,New York Jets,Questionable,Sherwood (foot) is questionable to return to Sunday's game against the Dolphins.,2026-11-29T19:48Z
 Jelani Woods,New York Jets,Out,inactive,2026-11-29T16:33Z
 Trevin Wallace,New York Jets,Out,inactive,2026-11-29T16:33Z
 Nate Lynn,New York Jets,Out,inactive,2026-11-29T16:33Z
@@ -224,8 +223,8 @@ Brock Purdy,San Francisco 49ers,Out,"Adam Schefter of ESPN reported on Sunday NF
 Colton McKivitz,San Francisco 49ers,Injured Reserve,McKivitz (ankle) was placed on the 49ers' injured reserve list Wednesday.,2026-11-26T03:03Z
 Sam Okuayinonu,San Francisco 49ers,Injured Reserve,"Okuayinonu (foot) was spotted walking without a limp in the 49ers' locker room Wednesday, David Lombardi of SFStandard.com reports.",2026-11-25T23:01Z
 De'Zhaun Stribling,San Francisco 49ers,Injured Reserve,"San Francisco head coach Kyle Shanahan said Wednesday that Stribling (ankle) is likely at least ""a couple weeks away"" from returning to practice, Harrison Rich of the San Francisco Chronicle reports. ""I don't know. I mean, nothing's changed,"" Shanahan said, regarding a timeline for the rookie receiver.",2026-11-25T20:43Z
+Jalen Milroe,Seattle Seahawks,Out,"Milroe (coach's decision) is inactive but will operate as the emergency third quarterback against the 49ers on Sunday, Brady reports.",2026-11-29T20:12Z
 Emanuel Wilson,Seattle Seahawks,Out,"Wilson (coach's decision) is inactive for Sunday's Week 12 matchup against the 49ers, Brady Henderson of ESPN.com reports.",2026-11-29T20:07Z
-Jalen Milroe,Seattle Seahawks,Out,inactive,2026-11-29T20:03Z
 Quenton Nelson,Seattle Seahawks,Out,inactive,2026-11-29T20:03Z
 Jarran Reed,Seattle Seahawks,Out,inactive,2026-11-29T20:03Z
 Abraham Lucas,Seattle Seahawks,Out,inactive,2026-11-29T20:03Z
