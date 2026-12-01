@@ -1,13 +1,13 @@
 player,team,status,comment,date
+Cody Simon,Arizona Cardinals,Out,"Simon (shoulder) has been ruled out ahead of Sunday's game against the Eagles, Dani Sureck of the Cardinals' official site reports.",2026-12-01T01:32Z
 Zaven Collins,Arizona Cardinals,Questionable,"Collins is considered day-to-day with a groin injury, Tyler Drake of ArizonaSports.com reports.",2026-12-01T00:50Z
 Harrison Wallace III,Arizona Cardinals,Questionable,"Wallace (quadriceps) is considered day-to-day, Tyler Drake of ArizonaSports.com reports.",2026-11-30T23:12Z
 Bam Knight,Arizona Cardinals,Doubtful,"Cardinals coach Mike LaFleur said Knight (back) is unlikely to play next Sunday against the Eagles, Dani Sureck of the Cardinals' official site reports.",2026-11-30T22:53Z
 Jeremiyah Love,Arizona Cardinals,Injured Reserve,"Head coach Mike LaFleur said Monday that Love (ankle) is expected to return to practice Thursday, Josh Weinfuss of ESPN.com reports.",2026-11-30T22:13Z
 Carson Beck,Arizona Cardinals,Out,"Head coach Mike LaFleur said Monday that Beck (back) will start Sunday's game against the Eagles if the quarterback is healthy, Josh Weinfuss of ESPN.com reports.",2026-11-30T22:06Z
 Jon Gaines II,Arizona Cardinals,Out,out,2026-11-30T16:07Z
-Cody Simon,Arizona Cardinals,Out,"Simon (shoulder) has been ruled out for the remainder of Sunday's game against the Commanders, Noah Furtado of The Athletic reports.",2026-11-29T23:06Z
 Zachary Carter,Arizona Cardinals,Injured Reserve,"Carter (knee) has been ruled out for Sunday's game against the Commanders, Bo Brack of GoPHNX.com reports.",2026-11-28T02:25Z
-Delarrin Turner-Yell,Atlanta Falcons,Injured Reserve,ir,2026-11-30T21:58Z
+Delarrin Turner-Yell,Atlanta Falcons,Injured Reserve,"The Falcons placed Turner-Yell (wrist) on injured reserve Monday, Marc Raimondi of ESPN.com reports.",2026-12-01T01:27Z
 DeMarcco Hellams,Atlanta Falcons,Out,out,2026-11-30T16:09Z
 Jahan Dotson,Atlanta Falcons,Out,out,2026-11-30T16:09Z
 Matthew Bergeron,Atlanta Falcons,Out,out,2026-11-30T16:09Z
@@ -43,8 +43,8 @@ Deshaun Watson,Cleveland Browns,Out,"Watson who suffered a fractured left tibial
 Derek Barnett,Cleveland Browns,Out,out,2026-11-30T16:13Z
 Denzel Boston,Cleveland Browns,Out,out,2026-11-30T16:13Z
 Malachi Corley,Cleveland Browns,Questionable,Corley sustained a thigh injury in Sunday's 16-13 loss to the Raiders.,2026-11-30T06:04Z
+T.J. Bass,Dallas Cowboys,Doubtful,"Bass (knee) could require surgery, Todd Archer of ESPN.com reports.",2026-12-01T01:22Z
 Malachi Lawrence,Dallas Cowboys,Injured Reserve,The Cowboys designated Lawrence (ankle) for return from injured reserve Monday.,2026-11-30T23:40Z
-T.J. Bass,Dallas Cowboys,Doubtful,doubtful,2026-11-30T20:51Z
 Jake Ferguson,Dallas Cowboys,Out,"Ferguson (knee/ankle) was spotted taking part in rehab work off to the side during Monday's walkthrough practice, Calvin Watkins of The Dallas Morning News reports.",2026-11-30T19:26Z
 Jonathan Mingo,Dallas Cowboys,Out,out,2026-11-30T16:16Z
 P.J. Locke,Dallas Cowboys,Out,out,2026-11-30T16:16Z
@@ -66,7 +66,6 @@ Josh Jacobs,Green Bay Packers,Out,out,2026-11-30T16:18Z
 Zaire Franklin,Green Bay Packers,Out,out,2026-11-30T16:18Z
 Barryn Sorrell,Green Bay Packers,Questionable,Sorrell (thumb) is questionable to return to Wednesday night's game against the Rams.,2026-11-26T03:45Z
 Azeez Al-Shaair,Houston Texans,Injured Reserve,"Al-Shaair underwent surgery Monday to repair a groin injury and will be sidelined for the rest of the regular season, Aaron Wilson of KPRC 2 Houston reports.",2026-12-01T00:22Z
-James Neal III,Houston Texans,Out,out,2026-11-30T22:53Z
 Danielle Hunter,Houston Texans,Out,"Texans coach DeMeco Ryans said Monday that Hunter (hamstring) remains week-to-week, Jonathan M. Alexander of the Houston Chronicle reports.",2026-11-30T22:20Z
 Will Anderson Jr.,Houston Texans,Questionable,"Texans coach DeMeco Ryans said Monday that Anderson (eye) avoided a serious injury and is expected to be available for Sunday's game against the Steelers, Jonathan M. Alexander of the Houston Chronicle reports.",2026-11-30T22:11Z
 Keylan Rutledge,Houston Texans,Out,out,2026-11-30T16:19Z
@@ -92,9 +91,9 @@ Wyatt Milum,Jacksonville Jaguars,Questionable,Milum has entered the league's con
 Kaevon Merriweather,Jacksonville Jaguars,Questionable,Merriweather (foot) has been ruled out for the rest of Sunday's game against the Titans.,2026-11-29T19:56Z
 Patrick Mekari,Jacksonville Jaguars,Injured Reserve,Mekari (back) has been ruled out for Sunday's game against the Titans.,2026-11-28T02:18Z
 B.J. Green II,Jacksonville Jaguars,Injured Reserve,Green (forearm) has been ruled out for Sunday's game against the Titans.,2026-11-28T02:18Z
+Jaylon Moore,Kansas City Chiefs,Out,Moore (ankle) was a limited participant at practice Monday.,2026-12-01T01:32Z
 Jalen Royals,Kansas City Chiefs,Questionable,Royals (ankle) did not participate in Monday's practice.,2026-12-01T00:50Z
 Joshua Ezeudu,Kansas City Chiefs,Questionable,questionable,2026-11-30T21:51Z
-Jaylon Moore,Kansas City Chiefs,Out,out,2026-11-30T16:23Z
 Omarr Norman-Lott,Kansas City Chiefs,Out,out,2026-11-30T16:23Z
 Trey Smith,Kansas City Chiefs,Questionable,"Head coach Andy Reid said Smith sustained an ankle sprain during Thursday's 13-10 loss in Buffalo, Charles Goldman of AtoZSports.com reports.",2026-11-27T05:22Z
 Adam Butler,Las Vegas Raiders,Out,"Raiders coach Klint Kubiak said Monday that Butler (concussion) is expected to return following the Week 13 bye, Ryan McFadden of ESPN.com reports.",2026-12-01T01:01Z
@@ -106,6 +105,8 @@ Ian Thomas,Las Vegas Raiders,Questionable,Thomas (ankle) is questionable to retu
 JJ Pegues,Las Vegas Raiders,Out,Pegues (elbow) is inactive for Sunday's game against Cleveland.,2026-11-30T00:32Z
 Jackson Powers-Johnson,Las Vegas Raiders,Injured Reserve,The Raiders placed Powers-Johnson (Achilles) on injured reserve Saturday.,2026-11-29T01:48Z
 Tim Keenan III,Las Vegas Raiders,Injured Reserve,The Raiders placed Keenan (knee) on injured reserve Saturday.,2026-11-29T01:46Z
+Rashawn Slater,Los Angeles Chargers,Injured Reserve,"Coach Jim Harbaugh said Monday that he does not expect the Chargers to activate anyone off injured reserve for Week 13, but he did not rule out Slater (ankle) returning later in the season, Alex Insdorf of BoltBeat.com reports.",2026-12-01T01:45Z
+Isas Waxter,Los Angeles Chargers,Out,The Chargers placed Waxter (personal) on the reserve/suspended list Monday.,2026-12-01T01:40Z
 Derwin James Jr.,Los Angeles Chargers,Injured Reserve,"Head coach Jim Harbaugh told reporters Monday that James (hamstring) will not be designated to return from injured reserve during Week 13 prep, Alex Insdorf of BoltBeat.com reports.",2026-12-01T00:55Z
 Justin Herbert,Los Angeles Chargers,Out,"Coach Jim Harbaugh said that Herbert (concussion) remains in concussion protocol as of Monday, Alex Insdorf of boltbeat.com reports.",2026-11-30T23:41Z
 Kimani Vidal,Los Angeles Chargers,Doubtful,"Vidal is expected to be sidelined multiple weeks after suffering a sprained MCL in Sunday's loss to the Patriots, Adam Schefter of ESPN reports.",2026-11-30T23:22Z
@@ -116,7 +117,6 @@ Logan Taylor,Los Angeles Chargers,Questionable,"Taylor (concussion) has been rul
 Akheem Mesidor,Los Angeles Chargers,Out,Mesidor (ankle) is inactive for Sunday's game against the Patriots.,2026-11-29T19:54Z
 Tarheeb Still,Los Angeles Chargers,Out,Still (ankle) is inactive for Sunday's game against the Patriots.,2026-11-29T19:50Z
 Brenen Thompson,Los Angeles Chargers,Out,Thompson (hamstring) is inactive for Sunday's game against New England.,2026-11-29T19:45Z
-Isas Waxter,Los Angeles Chargers,Out,Waxter (personal) has been ruled out for Sunday's game against the Patriots.,2026-11-29T19:14Z
 Deane Leonard,Los Angeles Chargers,Injured Reserve,The Chargers placed Leonard (groin) on injured reserve Thursday.,2026-11-26T19:00Z
 Kam Curl,Los Angeles Rams,Questionable,"Curl (toe) was a limited participant in Monday's practice, Sarah Barshop of ESPN.com reports.",2026-12-01T01:11Z
 Myles Garrett,Los Angeles Rams,Questionable,"Garrett (knee) was a limited participant in Monday's practice, Sarah Barshop of ESPN.com reports.",2026-12-01T01:06Z
@@ -158,7 +158,6 @@ Cam Skattebo,New York Giants,Questionable,"Skattebo said he tweaked his right ca
 Tyler Nubin,New York Giants,Questionable,"Nubin (head) is being evaluated for a concussion, Dan Salomone of the Giants' official site reports.",2026-11-29T20:55Z
 Colton Hood,New York Giants,Questionable,"Hood (ankle) is questionable to return to Sunday's game against the Colts, Dan Salomone of the Giants' official site reports.",2026-11-29T20:40Z
 Dru Phillips,New York Giants,Out,"Phillips (neck) is inactive for Sunday's game against the Colts, Dan Salomone of the Giants' official site reports.",2026-11-29T16:54Z
-Greg Newsome II,New York Giants,Injured Reserve,"The Giants placed Newsome (ankle) on injured reserve Tuesday, Dan Salomone of the team's official site reports.",2026-11-25T00:42Z
 David Bailey,New York Jets,Questionable,"Bailey's MRI on his injured knee came back clean Monday, and he's not expected to miss any time, Adam Schefter of ESPN reports.",2026-12-01T00:14Z
 Omar Cooper Jr.,New York Jets,Out,out,2026-11-30T16:32Z
 David Onyemata,New York Jets,Injured Reserve,"Onyemata (abdomen, IR) has been downgraded to out for for Sunday's Week 12 battle against the Broncos.",2026-11-29T00:43Z
