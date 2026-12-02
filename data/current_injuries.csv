@@ -27,11 +27,9 @@ Jaycee Horn,Carolina Panthers,Injured Reserve,"Panthers head coach Dave Canales 
 Patrick Jones II,Carolina Panthers,Questionable,questionable,2026-12-01T12:33Z
 Hayden Large,Chicago Bears,Injured Reserve,"The Bears designated Large for return from injured reserve Tuesday, Courtney Cronin of ESPN.com reports.",2026-12-01T19:07Z
 Coby Bryant,Chicago Bears,Injured Reserve,"Bears coach Ben Johnson said Tuesday that Bryant (knee) isn't ready to practice yet but still could return before the end of the season, Adam Hoge of AllCHGO.com reports.",2026-12-01T18:51Z
-Roschon Johnson,Chicago Bears,Questionable,questionable,2026-12-01T12:33Z
 Kyler Gordon,Chicago Bears,Questionable,questionable,2026-12-01T12:33Z
 Elijah Hicks,Chicago Bears,Questionable,questionable,2026-12-01T12:33Z
 Colston Loveland,Chicago Bears,Out,"Coach Ben Johnson said Monday that Loveland (knee) should be able to return to action at some point this season, Courtney Cronin of ESPN.com reports.",2026-11-30T18:01Z
-Caleb Williams,Chicago Bears,Questionable,"Williams said after Thursday's 39-35 win in Detroit that he's ""fine"" and likely just has ""a bruise on his abdomen,"" Jason Lieser of the Chicago Sun-Times reports.",2026-11-26T22:41Z
 Joe Burrow,Cincinnati Bengals,Questionable,"Coach Zac Taylor said that Burrow (ankle) is feeling ""good"" and will practice Wednesday,  Kelsey Conway of The Cincinnati Enquirer reports.",2026-12-02T18:11Z
 Tee Higgins,Cincinnati Bengals,Questionable,"Higgins (hamstring) won't practice Wednesday, Jay Morrison of SI.com reports.",2026-12-02T18:10Z
 Dalton Risner,Cincinnati Bengals,Questionable,questionable,2026-12-01T12:33Z
@@ -52,21 +50,23 @@ Quinnen Williams,Dallas Cowboys,Questionable,"Head coach Brian Schottenheimer sa
 Taylor Rapp,Denver Broncos,Questionable,questionable,2026-12-01T12:33Z
 Sai'vion Jones,Denver Broncos,Injured Reserve,The Broncos placed Jones (hamstring) on injured reserve Thursday.,2026-11-27T02:24Z
 Caleb Lohner,Denver Broncos,Injured Reserve,Lohner (foot) has been ruled out for Friday's game against the Steelers.,2026-11-26T23:03Z
-Isiah Pacheco,Detroit Lions,Injured Reserve,"Lions head coach Dan Campbell said Pacheco (back) has been designated for return from injured reserve and will practice Wednesday, Nolan Bianchi of The Detroit News reports.",2026-12-02T17:43Z
+Isiah Pacheco,Detroit Lions,Injured Reserve,Pacheco (back) was a full participant in Wednesday's practice.,2026-12-02T21:14Z
+Brian Branch,Detroit Lions,Questionable,questionable,2026-12-02T21:10Z
+Malcolm Rodriguez,Detroit Lions,Questionable,questionable,2026-12-02T21:09Z
+Tate Ratledge,Detroit Lions,Questionable,questionable,2026-12-02T21:08Z
+Derrick Moore,Detroit Lions,Questionable,questionable,2026-12-02T21:08Z
 DJ Wonnum,Detroit Lions,Questionable,questionable,2026-12-01T12:33Z
 Ennis Rakestraw Jr.,Detroit Lions,Questionable,questionable,2026-12-01T12:33Z
-Chuck Clark,Detroit Lions,Questionable,questionable,2026-12-01T12:33Z
-Devin White,Detroit Lions,Questionable,The Lions activated White (forearm) from injured reserve Monday.,2026-12-01T00:44Z
 Jack Campbell,Detroit Lions,Injured Reserve,"Campbell (neck) continues to improve, but there is no set timetable for his return, Eric Woodyard of ESPN.com reported Monday.",2026-12-01T00:33Z
 Skyler Gill-Howard,Detroit Lions,Injured Reserve,The Lions placed Gill-Howard (knee) on injured reserve Wednesday.,2026-11-26T03:23Z
 Christian Watson,Green Bay Packers,Questionable,"Coach Matt LaFleur said Wednesday that Watson is ""feeling good"" but noted that the wideout ""still has to go through everything"" in terms of the NFL's concussion protocol as Sunday's game against the Saints approaches, Weston Hodkiewicz of the Packers' official site reports.",2026-12-02T17:48Z
 Josh Jacobs,Green Bay Packers,Questionable,"Head coach Matt LaFleur said Wednesday that Jacobs' (finger) availability for Sunday's game against the Saints will depend on how he fares in practice this week, Weston Hodkiewicz of the Packers' official site reports.",2026-12-02T17:32Z
 Zaire Franklin,Green Bay Packers,Questionable,questionable,2026-12-01T12:33Z
 Barryn Sorrell,Green Bay Packers,Questionable,Sorrell (thumb) is questionable to return to Wednesday night's game against the Rams.,2026-11-26T03:45Z
+Brevin Jordan,Houston Texans,Questionable,"Jordan (finger) did not participate in practice Wednesday, Aaron Wilson of KPRC 2 Houstonreports.",2026-12-02T20:57Z
 Danielle Hunter,Houston Texans,Doubtful,"Hunter (hamstring) did not participate in practice Wednesday, Jonathan M. Alexander of the Houston Chronicle reports.",2026-12-02T20:49Z
 Kayshon Boutte,Houston Texans,Questionable,"Boutte (hip) isn't participating in Wednesday's practice, Jonathan M. Alexander of the Houston Chronicle reports.",2026-12-02T20:16Z
 Keylan Rutledge,Houston Texans,Questionable,questionable,2026-12-01T12:33Z
-Brevin Jordan,Houston Texans,Questionable,questionable,2026-12-01T12:33Z
 Azeez Al-Shaair,Houston Texans,Injured Reserve,"Al-Shaair underwent surgery Monday to repair a groin injury and will be sidelined for the rest of the regular season, Aaron Wilson of KPRC 2 Houston reports.",2026-12-01T00:22Z
 Will Anderson Jr.,Houston Texans,Questionable,"Texans coach DeMeco Ryans said Monday that Anderson (eye) avoided a serious injury and is expected to be available for Sunday's game against the Steelers, Jonathan M. Alexander of the Houston Chronicle reports.",2026-11-30T22:11Z
 Ed Ingram,Houston Texans,Questionable,"Ingram sustained a stinger to his right shoulder during Sunday's 26-23 overtime win over the Ravens and will undergo an MRI on Monday, Aaron Wilson of KPRC 2 Houston reports.",2026-11-29T22:42Z
@@ -80,10 +80,13 @@ Seth McGowan,Indianapolis Colts,Out,out,2026-12-01T12:37Z
 Arden Key,Indianapolis Colts,Questionable,Key (calf) is questionable to return to Sunday's game against the Giants.,2026-11-29T20:39Z
 Caden Curry,Indianapolis Colts,Injured Reserve,"Curry underwent surgery to repair a ligament tear in his wrist earlier this week and will be sidelined for the rest of the 2026 season, Jake Arthur of Roundtable.io reports.",2026-11-26T02:48Z
 Alec Pierce,Indianapolis Colts,Injured Reserve,"When addressing the press Wednesday, Pierce (heel) noted that the offseason procedure he underwent this past March was done because he was dealing with heel pain that impacted his Achilles, Kevin Bowen of 107.5 The Fan Indianapolis reports.",2026-11-25T18:36Z
+Quintin Morris,Jacksonville Jaguars,Questionable,questionable,2026-12-02T21:16Z
+Dennis Gardeck,Jacksonville Jaguars,Questionable,questionable,2026-12-02T21:16Z
+Parker Washington,Jacksonville Jaguars,Questionable,Washington (shoulder) didn't practice Wednesday.,2026-12-02T21:13Z
+Brenton Strange,Jacksonville Jaguars,Questionable,Strange (concussion) did not practice Wednesday.,2026-12-02T21:12Z
+Jakobi Meyers,Jacksonville Jaguars,Questionable,Meyers (ankle) was listed as a limited participant on Wednesday's injury report.,2026-12-02T21:10Z
+Bhayshul Tuten,Jacksonville Jaguars,Questionable,Tuten (ankle/foot) did not practice Wednesday.,2026-12-02T21:08Z
 Caleb Ransaw,Jacksonville Jaguars,Injured Reserve,The Jaguars designated Ransaw (knee) to return from injured reserve Wednesday.,2026-12-02T18:40Z
-Bhayshul Tuten,Jacksonville Jaguars,Questionable,"Coach Liam Coen said Wednesday that Tuten (ankle/foot) ""won't do a ton over the course of the week,"" adding that the Jaguars will have a better idea of the running back's chances of playing Sunday against the Bears by Friday, Sara Walsh of NFL Network reports.",2026-12-02T16:23Z
-Brenton Strange,Jacksonville Jaguars,Questionable,"Strange (concussion) is feeling ""better and better"" and will see how he progresses through concussion protocol this week, Mia O'Brien of 1010 XL 92.5 FM Jacksonville reports.",2026-12-02T16:12Z
-Parker Washington,Jacksonville Jaguars,Questionable,"Coach Liam Coen said that Washington (shoulder) ran this week and is ""feeling better,"" but  isn't expected to practice Wednesday, Mia O'Brien of the Jaguars official site reports.",2026-12-02T16:12Z
 Jarrian Jones,Jacksonville Jaguars,Out,"Jaguars coach Liam Coen said Monday that Jones (knee) will miss the remainder of the season, Mia O'Brien of 1010 XL 92.5 FM Jacksonville reports.",2026-11-30T23:33Z
 Walker Little,Jacksonville Jaguars,Out,"The Jaguars fear that Little sustained a season-ending knee injury in Sunday's 37-20 win over the Titans, Ian Rapoport and Mike Garafolo of NFL Network report.",2026-11-30T15:00Z
 Wyatt Milum,Jacksonville Jaguars,Questionable,Milum has entered the league's concussion protocol and will not return to Sunday's game against the Titans.,2026-11-29T20:00Z
@@ -182,8 +185,8 @@ Jarran Reed,Seattle Seahawks,Questionable,questionable,2026-12-01T12:33Z
 Abraham Lucas,Seattle Seahawks,Questionable,questionable,2026-12-01T12:33Z
 Quenton Nelson,Seattle Seahawks,Questionable,"Nelson (knee) could potentially play in Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports.",2026-12-01T01:47Z
 Chris Stoll,Seattle Seahawks,Questionable,Stoll (stinger) is questionable to return to Sunday's game against the 49ers.,2026-11-29T23:31Z
+Kenny Gainwell,Tampa Bay Buccaneers,Questionable,"Gainwell (shoulder) was placed on injured reserve by the Buccaneers on Thursday, Greg Auman of Fox Sports reports.",2026-12-02T21:06Z
 Antoine Winfield Jr.,Tampa Bay Buccaneers,Questionable,questionable,2026-12-01T12:33Z
-Kenny Gainwell,Tampa Bay Buccaneers,Questionable,Gainwell is dealing with a shoulder injury and is questionable to return to Monday's matchup against Carolina.,2026-12-01T04:16Z
 SirVocea Dennis,Tampa Bay Buccaneers,Questionable,"Dennis (back) is inactive for Monday night's game against the Panthers, Scott Smith of the Buccaneers' official site reports.",2026-12-01T00:16Z
 Jalen McMillan,Tampa Bay Buccaneers,Injured Reserve,McMillan (knee/calf) wasn't activated from injured reserve and has been downgraded to out for Monday's game against the Panthers.,2026-11-30T21:31Z
 Josh Hayes,Tampa Bay Buccaneers,Injured Reserve,The Bucs have ruled out Hayes (knee) for Monday night's game against the Panthers.,2026-11-29T01:35Z
