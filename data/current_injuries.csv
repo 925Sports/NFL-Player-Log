@@ -1,4 +1,5 @@
 player,team,status,comment,date
+Zaven Collins,Arizona Cardinals,Questionable,"Collins (groin) sits out of practice Thursday, Theo Mackie of The Arizona Republic reports.",2026-12-03T20:51Z
 Bam Knight,Arizona Cardinals,Doubtful,"Knight (back) isn't participating in Thursday's practice, Theo Mackie of The Arizona Republic reports.",2026-12-03T20:26Z
 Carson Beck,Arizona Cardinals,Doubtful,"Beck (back) remained absent from practice Thursday, Darren Urban of the Cardinals' official site reports.",2026-12-03T20:07Z
 Jeremiyah Love,Arizona Cardinals,Injured Reserve,"The Cardinals designated Love (ankle) for return from injured reserve Thursday, Darren Urban of the team's official site reports.",2026-12-03T19:34Z
@@ -6,13 +7,12 @@ Harrison Wallace III,Arizona Cardinals,Questionable,"Wallace (quadriceps) was a 
 Eku Leota,Arizona Cardinals,Questionable,questionable,2026-12-02T23:31Z
 Jon Gaines II,Arizona Cardinals,Questionable,questionable,2026-12-01T12:33Z
 Cody Simon,Arizona Cardinals,Out,"Simon (shoulder) has been ruled out ahead of Sunday's game against the Eagles, Dani Sureck of the Cardinals' official site reports.",2026-12-01T01:32Z
-Zaven Collins,Arizona Cardinals,Questionable,"Collins is considered day-to-day with a groin injury, Tyler Drake of ArizonaSports.com reports.",2026-12-01T00:50Z
+Zachariah Branch,Atlanta Falcons,Questionable,"Branch (hamstring) was a limited participant in practice Thursday, Tori McElhaney of the Falcons' official site reports.",2026-12-03T20:56Z
+Jahan Dotson,Atlanta Falcons,Questionable,"Dotson (hamstring) was a non-participant in Thursday's practice, Tori McElhaney of the Falcons' official site reports.",2026-12-03T20:52Z
 Cameron Thomas,Atlanta Falcons,Questionable,questionable,2026-12-03T20:34Z
 James Pearce Jr.,Atlanta Falcons,Questionable,questionable,2026-12-03T20:34Z
 Kendal Daniels,Atlanta Falcons,Questionable,questionable,2026-12-03T20:34Z
-Zachariah Branch,Atlanta Falcons,Questionable,questionable,2026-12-03T20:33Z
 DeMarcco Hellams,Atlanta Falcons,Questionable,"Hellams (foot) was a limited participant at the Falcons' practice Wednesday, Will McFadden of the team's official website reports.",2026-12-03T01:10Z
-Jahan Dotson,Atlanta Falcons,Questionable,Dotson (hamstring) did not practice Wednesday.,2026-12-02T21:43Z
 Matthew Bergeron,Atlanta Falcons,Questionable,questionable,2026-12-01T12:33Z
 Billy Bowman Jr.,Atlanta Falcons,Questionable,questionable,2026-12-01T12:33Z
 Delarrin Turner-Yell,Atlanta Falcons,Injured Reserve,"The Falcons placed Turner-Yell (wrist) on injured reserve Monday, Marc Raimondi of ESPN.com reports.",2026-12-01T01:27Z
@@ -110,7 +110,6 @@ Wyatt Milum,Jacksonville Jaguars,Questionable,"Milum (concussion) isn't expected
 B.J. Green II,Jacksonville Jaguars,Injured Reserve,Green (forearm) reverted to the Jaguars' injured reserve Wednesday.,2026-12-03T02:29Z
 Quintin Morris,Jacksonville Jaguars,Questionable,Morris (ankle) was a limited participant in Wednesday's practice.,2026-12-03T00:41Z
 Jarrian Jones,Jacksonville Jaguars,Out,"Jones (knee) sustained a season-ending ACL tear in the Jaguars' win over the Titans on Sunday, Ryan O'Halloran of The Florida Times-Union reports.",2026-12-03T00:10Z
-Dennis Gardeck,Jacksonville Jaguars,Questionable,questionable,2026-12-02T21:16Z
 Jakobi Meyers,Jacksonville Jaguars,Questionable,Meyers (ankle) was listed as a limited participant on Wednesday's injury report.,2026-12-02T21:10Z
 Caleb Ransaw,Jacksonville Jaguars,Injured Reserve,The Jaguars designated Ransaw (knee) to return from injured reserve Wednesday.,2026-12-02T18:40Z
 Walker Little,Jacksonville Jaguars,Out,"The Jaguars fear that Little sustained a season-ending knee injury in Sunday's 37-20 win over the Titans, Ian Rapoport and Mike Garafolo of NFL Network report.",2026-11-30T15:00Z
@@ -221,9 +220,9 @@ Smael Mondon Jr.,Philadelphia Eagles,Questionable,questionable,2026-12-02T22:53Z
 Michael Carter II,Philadelphia Eagles,Questionable,questionable,2026-12-02T22:53Z
 Markel Bell,Philadelphia Eagles,Questionable,questionable,2026-12-02T22:52Z
 Arnold Ebiketie,Philadelphia Eagles,Questionable,questionable,2026-12-01T12:33Z
-Michael Pittman Jr.,Pittsburgh Steelers,Questionable,questionable,2026-12-03T20:45Z
+Michael Pittman Jr.,Pittsburgh Steelers,Questionable,"Pittman (foot) was listed as a limited participant in Thursday's practice, Brooke Pryor of ESPN.com reports.",2026-12-03T20:57Z
 Pat Freiermuth,Pittsburgh Steelers,Questionable,"Freiermuth didn't practice Thursday due to an illness, Brooke Pryor of ESPN.com reports.",2026-12-03T20:44Z
-DK Metcalf,Pittsburgh Steelers,Questionable,"Metcalf (groin) was listed as a limited participant in Thursday's practice, ",2026-12-03T20:43Z
+DK Metcalf,Pittsburgh Steelers,Questionable,"Metcalf (groin) was listed as a limited participant in Thursday's practice, Brooke Pryor of ESPN.com reports.",2026-12-03T20:43Z
 DeShon Elliott,Pittsburgh Steelers,Injured Reserve,The Steelers placed Elliott (knee) on injured reserve Thursday.,2026-12-03T19:46Z
 Brandin Echols,Pittsburgh Steelers,Questionable,questionable,2026-12-02T22:35Z
 Derrick Harmon,Pittsburgh Steelers,Injured Reserve,"The Steelers placed Harmon (foot) on injured reserve Tuesday, Teresa Varley of the team's official site reports.",2026-12-01T17:40Z
@@ -251,11 +250,11 @@ Kenny Gainwell,Tampa Bay Buccaneers,Injured Reserve,"Gainwell (shoulder) was pla
 SirVocea Dennis,Tampa Bay Buccaneers,Questionable,"Dennis (back) is inactive for Monday night's game against the Panthers, Scott Smith of the Buccaneers' official site reports.",2026-12-01T00:16Z
 Josh Hayes,Tampa Bay Buccaneers,Injured Reserve,The Bucs have ruled out Hayes (knee) for Monday night's game against the Panthers.,2026-11-29T01:35Z
 Benjamin Morrison,Tampa Bay Buccaneers,Injured Reserve,The Buccaneers placed Morrison (hamstring) on injured reserve Saturday.,2026-11-29T00:07Z
+Carnell Tate,Tennessee Titans,Questionable,"Tate (shoulder/neck) was listed as a limited participant on Thursday's injury report, according to Titans PR.",2026-12-03T21:06Z
 Chimere Dike,Tennessee Titans,Questionable,"Dike (shoulder) wasn't present for Thursday's practice, Turron Davenport of ESPN.com reports.",2026-12-03T20:15Z
 Jackson Slater,Tennessee Titans,Injured Reserve,"The Titans designated Slater (foot) to return from injured reserve Wednesday, Terry McCormick of TitanInsider.com reports.",2026-12-03T02:41Z
 Alontae Taylor,Tennessee Titans,Questionable,Taylor (neck) was a limited participant at the Titans' practice Wednesday.,2026-12-03T01:01Z
 John Franklin-Myers,Tennessee Titans,Questionable,Franklin-Myers (back) did not participate at the Titans' practice Wednesday.,2026-12-03T00:57Z
-Carnell Tate,Tennessee Titans,Questionable,Tate (shoulder/neck) was listed as a limited participant in Wednesday's practice.,2026-12-02T21:27Z
 Dan Moore Jr.,Tennessee Titans,Questionable,questionable,2026-12-02T21:19Z
 Terrell Burgess,Tennessee Titans,Questionable,questionable,2026-12-01T12:33Z
 Chandler Zavala,Tennessee Titans,Questionable,Zavala (hamstring) has been ruled out for the remainder of Sunday's game against the Jaguars.,2026-11-29T20:44Z
