@@ -1,4 +1,5 @@
 player,team,status,comment,date
+Max Melton,Arizona Cardinals,Questionable,questionable,2026-12-03T22:50Z
 Zaven Collins,Arizona Cardinals,Questionable,"Collins (groin) sits out of practice Thursday, Theo Mackie of The Arizona Republic reports.",2026-12-03T20:51Z
 Bam Knight,Arizona Cardinals,Doubtful,"Knight (back) isn't participating in Thursday's practice, Theo Mackie of The Arizona Republic reports.",2026-12-03T20:26Z
 Carson Beck,Arizona Cardinals,Doubtful,"Beck (back) remained absent from practice Thursday, Darren Urban of the Cardinals' official site reports.",2026-12-03T20:07Z
@@ -85,13 +86,13 @@ Chris McClellan,Green Bay Packers,Questionable,questionable,2026-12-02T21:52Z
 Kevin Zeitler,Green Bay Packers,Questionable,questionable,2026-12-02T21:51Z
 Lukas Van Ness,Green Bay Packers,Questionable,questionable,2026-12-02T21:51Z
 Zaire Franklin,Green Bay Packers,Questionable,questionable,2026-12-01T12:33Z
+Kayshon Boutte,Houston Texans,Questionable,"Boutte (hip) remained sidelined at practice Thursday, Jonathan M. Alexander of the Houston Chronicle reports.",2026-12-03T22:36Z
 David Montgomery,Houston Texans,Questionable,Montgomery (foot) was listed as a limited participant in Thursday's practice.,2026-12-03T21:49Z
 Marvin Harrison Jr.,Houston Texans,Questionable,Harrison (hamstring) didn't practice Thursday.,2026-12-03T21:41Z
 Nikko Remigio,Houston Texans,Questionable,Remigio (concussion) did not participate in Wednesday's practice.,2026-12-03T01:52Z
 Brevin Jordan,Houston Texans,Questionable,Jordan (finger/foot) was listed as a limited participant in Wednesday's practice.,2026-12-02T23:01Z
 Jake Hummel,Houston Texans,Questionable,questionable,2026-12-02T22:54Z
 Danielle Hunter,Houston Texans,Doubtful,"Hunter (hamstring) did not participate in practice Wednesday, Jonathan M. Alexander of the Houston Chronicle reports.",2026-12-02T20:49Z
-Kayshon Boutte,Houston Texans,Questionable,"Boutte (hip) isn't participating in Wednesday's practice, Jonathan M. Alexander of the Houston Chronicle reports.",2026-12-02T20:16Z
 Azeez Al-Shaair,Houston Texans,Injured Reserve,"Al-Shaair underwent surgery Monday to repair a groin injury and will be sidelined for the rest of the regular season, Aaron Wilson of KPRC 2 Houston reports.",2026-12-01T00:22Z
 Jake Hansen,Houston Texans,Questionable,Hansen (back) has been ruled out for the remainder of Sunday's game against the Ravens.,2026-11-29T19:43Z
 Jerry Tillery,Indianapolis Colts,Out,out,2026-12-01T12:40Z
@@ -206,9 +207,9 @@ Francis Mauigoa,New York Giants,Questionable,"Mauigoa (shoulder) said Monday tha
 Omar Cooper Jr.,New York Jets,Out,out,2026-12-01T12:34Z
 David Bailey,New York Jets,Questionable,"Bailey's MRI on his injured knee came back clean Monday, and he's not expected to miss any time, Adam Schefter of ESPN reports.",2026-12-01T00:14Z
 David Onyemata,New York Jets,Injured Reserve,"Onyemata (abdomen, IR) has been downgraded to out for for Sunday's Week 12 battle against the Broncos.",2026-11-29T00:43Z
+DeVonta Smith,Philadelphia Eagles,Questionable,Smith (glute/elbow) was listed as a limited participant in Thursday's practice.,2026-12-03T22:45Z
+Saquon Barkley,Philadelphia Eagles,Questionable,Barkley (neck) was listed as a limited participant in Thursday's practice.,2026-12-03T22:42Z
 Dallas Goedert,Philadelphia Eagles,Doubtful,"Goedert (shoulder) wasn't on the field for Thursday's practice, Olivia Reiner of The Philadelphia Inquirer reports.",2026-12-03T20:00Z
-Saquon Barkley,Philadelphia Eagles,Questionable,"Barkley (neck) was on the field to begin Thursday's practice, Olivia Reiner of The Philadelphia Inquirer reports.",2026-12-03T19:49Z
-DeVonta Smith,Philadelphia Eagles,Questionable,"Smith (glute/elbow) was on the field for the start of Thursday's practice, Olivia Reiner of The Philadelphia Inquirer reports.",2026-12-03T19:45Z
 Jonathan Jones,Philadelphia Eagles,Questionable,Jones (ankle) didn't participate in Philadelphia's practice Wednesday.,2026-12-03T01:59Z
 Cooper DeJean,Philadelphia Eagles,Questionable,"DeJean (concussion) was a limited participant in Wednesday's practice,",2026-12-03T01:58Z
 Marcus Epps,Philadelphia Eagles,Questionable,Epps (foot) didn't participate in Philadelphia's practice Wednesday.,2026-12-03T01:54Z
@@ -216,7 +217,6 @@ Tank Bigsby,Philadelphia Eagles,Injured Reserve,Bigsby (abdomen) was a limited p
 Will Shipley,Philadelphia Eagles,Questionable,Shipley (foot) was a limited participant in Wednesday's practice.,2026-12-02T23:29Z
 Drew Kendall,Philadelphia Eagles,Questionable,questionable,2026-12-02T22:53Z
 Smael Mondon Jr.,Philadelphia Eagles,Questionable,questionable,2026-12-02T22:53Z
-Michael Carter II,Philadelphia Eagles,Questionable,questionable,2026-12-02T22:53Z
 Markel Bell,Philadelphia Eagles,Questionable,questionable,2026-12-02T22:52Z
 Arnold Ebiketie,Philadelphia Eagles,Questionable,questionable,2026-12-01T12:33Z
 Michael Pittman Jr.,Pittsburgh Steelers,Questionable,"Pittman (foot) was listed as a limited participant in Thursday's practice, Brooke Pryor of ESPN.com reports.",2026-12-03T20:57Z
@@ -225,6 +225,7 @@ DK Metcalf,Pittsburgh Steelers,Questionable,"Metcalf (groin) was listed as a lim
 DeShon Elliott,Pittsburgh Steelers,Injured Reserve,The Steelers placed Elliott (knee) on injured reserve Thursday.,2026-12-03T19:46Z
 Brandin Echols,Pittsburgh Steelers,Questionable,questionable,2026-12-02T22:35Z
 Derrick Harmon,Pittsburgh Steelers,Injured Reserve,"The Steelers placed Harmon (foot) on injured reserve Tuesday, Teresa Varley of the team's official site reports.",2026-12-01T17:40Z
+Ji'Ayir Brown,San Francisco 49ers,Questionable,"Brown (illness) did not participate in practice Thursday, Nick Wagoner of ESPN.com reports.",2026-12-03T22:41Z
 Dre Greenlaw,San Francisco 49ers,Questionable,questionable,2026-12-03T21:52Z
 Deebo Samuel Sr.,San Francisco 49ers,Questionable,"Samuel (shoulder) was out for Thursday's practice, Matt Barrows of The Athletic reports.",2026-12-03T21:50Z
 Mike Evans,San Francisco 49ers,Questionable,"Evans (Achilles) was present for the walkthrough portion of Thursday's practice but wasn't seen mixing into drills, Matt Barrows of The Athletic reports.",2026-12-03T21:44Z
@@ -233,7 +234,6 @@ Siran Neal,San Francisco 49ers,Questionable,"Neal (knee) did not participate in 
 DeForest Buckner,San Francisco 49ers,Questionable,"Buckner (neck) did not participate in the 49ers' practice Wednesday, Matt Barrows of The Athletic reports.",2026-12-03T02:02Z
 C.J. West,San Francisco 49ers,Questionable,questionable,2026-12-02T23:15Z
 Upton Stout,San Francisco 49ers,Questionable,questionable,2026-12-02T23:15Z
-Ji'Ayir Brown,San Francisco 49ers,Questionable,questionable,2026-12-02T23:15Z
 De'Zhaun Stribling,San Francisco 49ers,Injured Reserve,"The 49ers are targeting Week 16 against the Chiefs as a return date for Stribling (ankle) from injured reserve, Harrison Rich of the San Francisco Chronicle reports.",2026-12-02T19:36Z
 Mac Jones,San Francisco 49ers,Questionable,"Jones (ankle) is expected to be limited in Wednesday's practice, Cam Inman of The San Jose Mercury News reports.",2026-12-02T19:30Z
 Dominick Puni,San Francisco 49ers,Doubtful,"Puni is considered week-to-week after suffering a knee injury during Sunday's game versus the Seahawks, Jeremy Fowler of ESPN.com reports.",2026-12-01T01:17Z
@@ -244,10 +244,8 @@ Jarran Reed,Seattle Seahawks,Questionable,questionable,2026-12-01T12:33Z
 Abraham Lucas,Seattle Seahawks,Questionable,questionable,2026-12-01T12:33Z
 Quenton Nelson,Seattle Seahawks,Questionable,"Nelson (knee) could potentially play in Monday's game against the Cowboys, John Boyle of the Seahawks' official site reports.",2026-12-01T01:47Z
 Antoine Winfield Jr.,Tampa Bay Buccaneers,Questionable,"Winfield (ankle) was listed as a nonparticipant at the Buccaneers' walkthrough practice Wednesday, Adam Caplan of SiriusXM NFL Radio reports.",2026-12-03T01:49Z
-Calijah Kancey,Tampa Bay Buccaneers,Questionable,questionable,2026-12-02T23:23Z
 Jalen McMillan,Tampa Bay Buccaneers,Injured Reserve,McMillan (knee/calf) was listed as a full participant in Wednesday's walkthrough practice.,2026-12-02T23:20Z
 Kenny Gainwell,Tampa Bay Buccaneers,Injured Reserve,"Gainwell (shoulder) was placed on injured reserve by the Buccaneers on Thursday, Greg Auman of Fox Sports reports.",2026-12-02T21:06Z
-SirVocea Dennis,Tampa Bay Buccaneers,Questionable,"Dennis (back) is inactive for Monday night's game against the Panthers, Scott Smith of the Buccaneers' official site reports.",2026-12-01T00:16Z
 Josh Hayes,Tampa Bay Buccaneers,Injured Reserve,The Bucs have ruled out Hayes (knee) for Monday night's game against the Panthers.,2026-11-29T01:35Z
 Benjamin Morrison,Tampa Bay Buccaneers,Injured Reserve,The Buccaneers placed Morrison (hamstring) on injured reserve Saturday.,2026-11-29T00:07Z
 Carnell Tate,Tennessee Titans,Questionable,Tate (shoulder/neck) was listed as a limited participant on Thursday's injury report.,2026-12-03T21:06Z
