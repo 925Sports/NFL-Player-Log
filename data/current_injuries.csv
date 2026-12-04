@@ -1,7 +1,6 @@
 player,team,status,comment,date
 Bam Knight,Arizona Cardinals,Out,"Knight (back) has been ruled out for Sunday's game against Philadelphia, leaving Tyler Allgeier, Evan Hull and Jerome Ford as Arizona's healthy running backs, de reports.",2026-12-04T18:11Z
 Carson Beck,Arizona Cardinals,Out,"Beck (back) is ruled out for Sunday's game against Philadelphia, but he'll do some throwing Friday and is expected back after a Week 14 bye, Darren Urban of the Cardinals' official site reports.",2026-12-04T17:43Z
-Harrison Wallace III,Arizona Cardinals,Questionable,"Wallace (quadriceps) was a limited participant in Thursday's practice, Zach Gershman of the Cardinals' official site reports.",2026-12-03T23:47Z
 Jeremiyah Love,Arizona Cardinals,Injured Reserve,"Love (ankle) was a limited participant in Thursday's practice, Zach Gershman of the Cardinals' official site reports.",2026-12-03T23:43Z
 Max Melton,Arizona Cardinals,Questionable,questionable,2026-12-03T22:50Z
 Zaven Collins,Arizona Cardinals,Questionable,"Collins (groin) sat out of practice Thursday, Theo Mackie of The Arizona Republic reports.",2026-12-03T20:51Z
@@ -124,15 +123,15 @@ Jackson Powers-Johnson,Las Vegas Raiders,Injured Reserve,"Powers-Johnson suffere
 Jermod McCoy,Las Vegas Raiders,Questionable,"McCoy didn't play a single snap during Sunday's 16-13 win over the Browns after experiencing discomfort in his knee just before kickoff, Adam Hill of the Las Vegas Review-Journal reports.",2026-12-01T00:13Z
 Ian Thomas,Las Vegas Raiders,Questionable,Thomas (ankle) is questionable to return to Sunday's game against Cleveland.,2026-11-30T02:53Z
 Tim Keenan III,Las Vegas Raiders,Injured Reserve,The Raiders placed Keenan (knee) on injured reserve Saturday.,2026-11-29T01:46Z
+David Njoku,Los Angeles Chargers,Questionable,Njoku (shoulder)  is listed as questionable for Sunday's game at Tampa Bay.,2026-12-04T21:51Z
+Tre' Harris,Los Angeles Chargers,Questionable,Harris (back) is listed as questionable for Sunday's game at Tampa Bay.,2026-12-04T21:50Z
+Kimani Vidal,Los Angeles Chargers,Out,Vidal (knee) has been ruled out for Sunday's game at Tampa Bay.,2026-12-04T21:48Z
 Justin Herbert,Los Angeles Chargers,Questionable,"Herbert (concussion) was a full participant in Friday's practice and is listed as questionable for Sunday's game against the Buccaneers, Noah Furtado of The Athletic reports.",2026-12-04T19:31Z
 Logan Taylor,Los Angeles Chargers,Out,out,2026-12-04T19:18Z
 Brenen Thompson,Los Angeles Chargers,Out,out,2026-12-04T19:18Z
-Kimani Vidal,Los Angeles Chargers,Out,out,2026-12-04T19:18Z
 Derius Davis,Los Angeles Chargers,Out,out,2026-12-04T19:18Z
 Daiyan Henley,Los Angeles Chargers,Out,out,2026-12-04T19:18Z
 Tarheeb Still,Los Angeles Chargers,Questionable,"Still (ankle) was a limited participant at practice Thursday, Omar Navarro of the Chargers' official site reports.",2026-12-04T00:43Z
-David Njoku,Los Angeles Chargers,Questionable,"Njoku (shoulder) was a limited participant at the Chargers' practice Thursday, Omar Navarro of the team's official website reports.",2026-12-04T00:20Z
-Tre' Harris,Los Angeles Chargers,Questionable,Harris (back) remained limited at practice Thursday.,2026-12-03T23:12Z
 Travis Burke,Los Angeles Chargers,Questionable,questionable,2026-12-03T00:00Z
 Bud Dupree,Los Angeles Chargers,Questionable,questionable,2026-12-02T23:59Z
 Rashawn Slater,Los Angeles Chargers,Injured Reserve,"Coach Jim Harbaugh said Monday that he does not expect the Chargers to activate anyone off injured reserve for Week 13, but he did not rule out Slater (ankle) returning later in the season, Alex Insdorf of BoltBeat.com reports.",2026-12-01T01:45Z
@@ -183,7 +182,6 @@ Cam Skattebo,New York Giants,Out,"Skattebo (calf) has been ruled out for Sunday'
 Tyrone Tracy Jr.,New York Giants,Injured Reserve,"Head coach John Harbaugh said Friday that Tracy (hamstring) won't play Sunday against the 49ers, Ryan Dunleavy of the New York Post reports.",2026-12-04T18:30Z
 Francis Mauigoa,New York Giants,Questionable,"Mauigoa (neck) remained limited in practice Thursday, Matt Citak of the Giants' official site reports.",2026-12-04T01:09Z
 Korie Black,New York Giants,Injured Reserve,"Black (groin) was a full participant in Thursday's practice, Matt Citak of the Giants' official site reports.",2026-12-04T01:05Z
-Jameis Winston,New York Giants,Questionable,"Winston (hamstring) was a limited participant in Thursday's practice, Matt Citak of the Giants' official site reports.",2026-12-03T21:24Z
 Jordan Stout,New York Giants,Questionable,questionable,2026-12-03T21:17Z
 Tavierre Thomas,New York Giants,Questionable,"Thomas (hamstring) did not participate in Wednesday's practice, Pat Leonard of the New York Daily News reports.",2026-12-03T03:01Z
 Abdul Carter,New York Giants,Questionable,"Carter (neck) did not participate in Wednesday's practice, Pat Leonard of the New York Daily News reports.",2026-12-03T00:54Z
@@ -192,7 +190,7 @@ Elijah Campbell,New York Giants,Questionable,questionable,2026-12-01T12:33Z
 Omar Cooper Jr.,New York Jets,Out,out,2026-12-01T12:34Z
 David Bailey,New York Jets,Questionable,"Bailey's MRI on his injured knee came back clean Monday, and he's not expected to miss any time, Adam Schefter of ESPN reports.",2026-12-01T00:14Z
 David Onyemata,New York Jets,Injured Reserve,"Onyemata (abdomen, IR) has been downgraded to out for for Sunday's Week 12 battle against the Broncos.",2026-11-29T00:43Z
-Dallas Goedert,Philadelphia Eagles,Out,out,2026-12-04T21:33Z
+Dallas Goedert,Philadelphia Eagles,Out,Goedert (shoulder) has been ruled out for Sunday's contest in Arizona.,2026-12-04T21:37Z
 DeVonta Smith,Philadelphia Eagles,Questionable,Smith (glute/elbow) is listed as questionable for Sunday's contest at Arizona.,2026-12-04T21:15Z
 Tank Bigsby,Philadelphia Eagles,Injured Reserve,Bigsby (abdomen) was a limited participant in Thursday's practice.,2026-12-03T23:39Z
 Jonathan Jones,Philadelphia Eagles,Questionable,Jones (ankle) didn't participate in Philadelphia's practice Wednesday.,2026-12-03T01:59Z
@@ -251,8 +249,6 @@ Fernando Carmona,Tennessee Titans,Injured Reserve,"Carmona (ankle) has been down
 Ale Kaho,Washington Commanders,Out,out,2026-12-04T17:54Z
 Amik Robertson,Washington Commanders,Out,Robertson (ankle) did not participate in practice Thursday.,2026-12-03T22:03Z
 Luke McCaffrey,Washington Commanders,Out,McCaffrey (neck) did not participate in practice Thursday.,2026-12-03T21:55Z
-Austin Ekeler,Washington Commanders,Questionable,Ekeler (knee/ankle) was a non-participant in Thursday's practice.,2026-12-03T21:37Z
-Treylon Burks,Washington Commanders,Questionable,Burks (hip) was a limited participant in Thursday's practice.,2026-12-03T21:35Z
 Dyami Brown,Washington Commanders,Injured Reserve,Brown (calf) was a full participant in Wednesday's practice.,2026-12-02T21:27Z
 Lucas Patrick,Washington Commanders,Questionable,questionable,2026-12-02T21:23Z
 Antonio Williams,Washington Commanders,Out,"Williams (knee) underwent meniscus surgery Tuesday, Nicki Jhabvala of The Athletic reports.",2026-12-02T17:42Z
