@@ -21,8 +21,8 @@ Olaivavega Ioane,Baltimore Ravens,Out,out,2026-12-01T12:35Z
 Jaylinn Hawkins,Baltimore Ravens,Out,out,2026-12-01T12:34Z
 Tyler Loop,Baltimore Ravens,Injured Reserve,"Head coach Jesse Minter told reporters Monday that the Ravens will make a decision after the Week 13 bye on whether to activate Loop (groin) from injured reserve, Jamison Hensley of ESPN.com reports.",2026-12-01T00:28Z
 Lamar Jackson,Baltimore Ravens,Injured Reserve,"GM Eric DeCosta said Monday that Jackson is in the ""early stages"" of his rehab process following right thumb surgery, and that the Ravens will evaluate the QB's chances of returning this season over the next three weeks, Ryan Mink of the team's official site reports.",2026-11-30T20:50Z
+T.J. Sanders,Buffalo Bills,Questionable,"Sanders (shoulder) is questionable for Sunday's game against the Bills, Katherine Fitzgerald of The Buffalo News reports.",2026-12-04T23:17Z
 Christian Benford,Buffalo Bills,Questionable,"Benford (groin) is listed as questionable for Sunday's game against the Patriots, Katherine Fitzgerald of The Buffalo News reports.",2026-12-04T23:14Z
-T.J. Sanders,Buffalo Bills,Questionable,Sanders (shoulder) was a limited participant in Wednesday's practice.,2026-12-03T01:38Z
 Joshua Palmer,Buffalo Bills,Injured Reserve,"Bills coach Joe Brady said Wednesday that Palmer (hamstring) will not practice this week and remains on injured reserve, Chris Brown of the Bills Radio Network reports.",2026-12-02T19:21Z
 Bobby Okereke,Carolina Panthers,Questionable,Okereke (foot) is questionable for Sunday's game against the Vikings.,2026-12-04T23:06Z
 Feleipe Franks,Carolina Panthers,Questionable,questionable,2026-12-04T17:52Z
@@ -35,9 +35,9 @@ Darnell Wright,Chicago Bears,Questionable,questionable,2026-12-03T20:36Z
 Hayden Large,Chicago Bears,Injured Reserve,Large (abdomen) was a full participant in Wednesday's walkthrough practice.,2026-12-03T00:46Z
 Coby Bryant,Chicago Bears,Injured Reserve,"Bears coach Ben Johnson said Tuesday that Bryant (knee) isn't ready to practice yet but still could return before the end of the season, Adam Hoge of AllCHGO.com reports.",2026-12-01T18:51Z
 Colston Loveland,Chicago Bears,Out,"Coach Ben Johnson said Monday that Loveland (knee) should be able to return to action at some point this season, Courtney Cronin of ESPN.com reports.",2026-11-30T18:01Z
-Tee Higgins,Cincinnati Bengals,Questionable,Higgins (hamstring) is listed as questionable for Sunday's game against the Browns after upgrading to full practice participation Friday.,2026-12-04T20:10Z
 Demetrius Knight Jr.,Cincinnati Bengals,Questionable,questionable,2026-12-04T20:09Z
 Joe Burrow,Cincinnati Bengals,Questionable,"Burrow (ankle) is expected to play Sunday against the Browns, Geoff Hobson of Bengals.com reports.",2026-12-04T17:34Z
+Tee Higgins,Cincinnati Bengals,Questionable,"Higgins (hamstring) is present for Friday's practice, Charlie Goldsmith of Charlie's Chalkboard reports.",2026-12-04T16:24Z
 Harold Fannin Jr.,Cleveland Browns,Questionable,"Fannin (concussion) is listed as questionable for Sunday's contest against the Bengals, Kelsey Russo of The Athletic reports.",2026-12-04T18:36Z
 Denzel Boston,Cleveland Browns,Questionable,"Boston (quadriceps) is questionable for Sunday's game against the Bengals after not practicing Friday, Kelsey Russo of The Athletic reports.",2026-12-04T18:30Z
 Malachi Corley,Cleveland Browns,Out,out,2026-12-04T18:23Z
@@ -91,6 +91,8 @@ Seth McGowan,Indianapolis Colts,Out,out,2026-12-01T12:37Z
 Arden Key,Indianapolis Colts,Questionable,Key (calf) is questionable to return to Sunday's game against the Giants.,2026-11-29T20:39Z
 Caden Curry,Indianapolis Colts,Injured Reserve,"Curry underwent surgery to repair a ligament tear in his wrist earlier this week and will be sidelined for the rest of the 2026 season, Jake Arthur of Roundtable.io reports.",2026-11-26T02:48Z
 Alec Pierce,Indianapolis Colts,Injured Reserve,"When addressing the press Wednesday, Pierce (heel) noted that the offseason procedure he underwent this past March was done because he was dealing with heel pain that impacted his Achilles, Kevin Bowen of 107.5 The Fan Indianapolis reports.",2026-11-25T18:36Z
+Walker Little,Jacksonville Jaguars,Injured Reserve,ir,2026-12-04T23:23Z
+Jarrian Jones,Jacksonville Jaguars,Injured Reserve,ir,2026-12-04T23:22Z
 Caleb Ransaw,Jacksonville Jaguars,Questionable,questionable,2026-12-04T21:26Z
 Patrick Mekari,Jacksonville Jaguars,Questionable,questionable,2026-12-04T21:25Z
 Bhayshul Tuten,Jacksonville Jaguars,Out,"Tuten (ankle/foot) has been ruled out for Sunday's game against the Bears, John Shipley of SI.com reports.",2026-12-04T21:23Z
@@ -98,8 +100,6 @@ Brenton Strange,Jacksonville Jaguars,Out,"Strange (concussion) has been ruled ou
 Parker Washington,Jacksonville Jaguars,Out,"Washington (shoulder) has been ruled out for Sunday's game against the Bears, SI.com's John Shipley reports.",2026-12-04T21:15Z
 Wyatt Milum,Jacksonville Jaguars,Out,out,2026-12-04T21:14Z
 B.J. Green II,Jacksonville Jaguars,Injured Reserve,Green (forearm) reverted to the Jaguars' injured reserve Wednesday.,2026-12-03T02:29Z
-Jarrian Jones,Jacksonville Jaguars,Out,"Jones (knee) sustained a season-ending ACL tear in the Jaguars' win over the Titans on Sunday, Ryan O'Halloran of The Florida Times-Union reports.",2026-12-03T00:10Z
-Walker Little,Jacksonville Jaguars,Out,"The Jaguars fear that Little sustained a season-ending knee injury in Sunday's 37-20 win over the Titans, Ian Rapoport and Mike Garafolo of NFL Network report.",2026-11-30T15:00Z
 R Mason Thomas,Kansas City Chiefs,Questionable,Thomas (ankle) has been ruled out for the remainder of Thursday night's contest against the Rams.,2026-12-04T03:04Z
 Joshua Ezeudu,Kansas City Chiefs,Out,Ezeudu (foot) is officially listed as inactive for Thursday's game against the Rams.,2026-12-04T00:20Z
 Harrison Butker,Kansas City Chiefs,Out,Butker (coach's decision) is inactive for Thursday's matchup against the Rams.,2026-12-04T00:18Z
@@ -158,11 +158,11 @@ Blake Cashman,Minnesota Vikings,Out,out,2026-12-04T19:21Z
 Jordan Addison,Minnesota Vikings,Questionable,Addison (thumb) is listed as questionable for Sunday's game against the Panthers.,2026-12-04T19:16Z
 Myles Price,Minnesota Vikings,Questionable,Price (groin) did not participate in practice Thursday.,2026-12-03T22:50Z
 Christian Darrisaw,Minnesota Vikings,Questionable,questionable,2026-12-01T12:33Z
+Christian Barmore,New England Patriots,Out,"Barmore (knee) has been ruled out for Sunday's game against the Bills, Evan Lazar of the Patriots' official site reports.",2026-12-04T23:25Z
+Carlton Davis III,New England Patriots,Out,"Davis (knee) has been ruled out for Sunday's game against the Bills, Evan Lazar of the Patriots' official site reports.",2026-12-04T23:22Z
 Christian Elliss,New England Patriots,Questionable,"Elliss (foot) is listed as questionable for Sunday's game against the Bills, Evan Lazar of the Patriots' official site reports.",2026-12-04T23:19Z
 Romeo Doubs,New England Patriots,Injured Reserve,"Doubs (shoulder), who is listed as questionable for Sunday's game against the Bills, per Evan Lazar of the Patriots' official site, upgraded to full practice participation Friday.",2026-12-04T22:12Z
 Charles Woods,New England Patriots,Questionable,questionable,2026-12-04T20:04Z
-Christian Barmore,New England Patriots,Out,out,2026-12-04T18:13Z
-Carlton Davis III,New England Patriots,Out,Davis (knee) was a limited participant at practice Thursday.,2026-12-04T00:49Z
 Jared Wilson,New England Patriots,Questionable,questionable,2026-12-03T22:16Z
 A.J. Brown,New England Patriots,Injured Reserve,"Patriots head coach Mike Vrabel was non-committal Wednesday when asked if Brown (hamstring) will return from injured reserve this season. ""We'll have to make decisions on that and see where he is and weigh who we feel can help us here down the stretch,"" Vrabel said.",2026-12-03T15:32Z
 Alijah Vera-Tucker,New England Patriots,Questionable,questionable,2026-12-02T22:09Z
@@ -172,6 +172,7 @@ Drake Maye,New England Patriots,Out,out,2026-11-30T16:30Z
 Martin Emerson Jr.,New Orleans Saints,Questionable,questionable,2026-12-03T22:08Z
 Tyler Shough,New Orleans Saints,Out,"Saints coach Kellen Moore said Wednesday that Shough (shoulder) is uncertain to return this season but won't be placed on injured reserve for now, Nick Underhill of NewOrleans.football reports.",2026-12-02T21:37Z
 Quincy Riley,New Orleans Saints,Questionable,"Riley (back) has been ruled out for the remainder of Sunday's game against the Bengals, Matthew Paras of The New Orleans Times-Picayune reports.",2026-11-29T19:48Z
+LaJohntay Wester,New York Giants,Out,out,2026-12-04T23:26Z
 Tavierre Thomas,New York Giants,Out,out,2026-12-04T22:19Z
 Tyrone Tracy Jr.,New York Giants,Injured Reserve,Tracy (hamstring) is listed as doubtful for Sunday's game against the 49ers.,2026-12-04T22:13Z
 Malik Nabers,New York Giants,Questionable,"Nabers (heel) is listed as questionable for Sunday's contest against the 49ers, Dan Salomone of the Giants' official site reports.",2026-12-04T21:25Z
