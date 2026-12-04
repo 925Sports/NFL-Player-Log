@@ -43,16 +43,17 @@ Colston Loveland,Chicago Bears,Out,"Coach Ben Johnson said Monday that Loveland 
 Tee Higgins,Cincinnati Bengals,Questionable,"Higgins (hamstring) was a limited participant in Thursday's practice, Chris Easterling of the Akron Beacon Journal reports.",2026-12-03T21:29Z
 B.J. Hill,Cincinnati Bengals,Questionable,questionable,2026-12-02T21:29Z
 Oren Burks,Cincinnati Bengals,Injured Reserve,The Bengals placed Burks (groin) on injured reserve Saturday.,2026-11-21T19:53Z
+Jerry Jeudy,Cleveland Browns,Questionable,Jeudy (hip) was a limited participant at the Browns' practice Thursday.,2026-12-04T00:29Z
 Mason Graham,Cleveland Browns,Questionable,"Graham (shoulder) was a limited participant in practice Thursday, Mary Kay Cabot of The Cleveland Plain Dealer reports.",2026-12-03T21:44Z
 KC Concepcion,Cleveland Browns,Questionable,"Concepcion (hamstring) was a limited participant in Thursday's practice, Chris Easterling of the Akron Beacon Journal reports.",2026-12-03T21:38Z
 Harold Fannin Jr.,Cleveland Browns,Questionable,"Fannin (concussion) was a limited participant in Thursday's practice, Chris Easterling of the Akron Beacon Journal reports.",2026-12-03T21:33Z
 Malachi Corley,Cleveland Browns,Questionable,"Corley (quadriceps) did not participate in practice Thursday, Scott Petrak of the Elyria Chronicle-Telegram reports.",2026-12-03T20:02Z
 Denzel Boston,Cleveland Browns,Questionable,"Boston (quadriceps) isn't practicing Thursday, Scott Petrak of the Elyria Chronicle-Telegram reports.",2026-12-03T18:28Z
-Jerry Jeudy,Cleveland Browns,Questionable,"Jeudy (hip) was limited in Wednesday's practice, Daniel Oyefusi of ESPN.com reports.",2026-12-02T21:58Z
 Elgton Jenkins,Cleveland Browns,Questionable,questionable,2026-12-02T21:34Z
 Austin Barber,Cleveland Browns,Questionable,questionable,2026-12-02T21:33Z
 Deshaun Watson,Cleveland Browns,Injured Reserve,The Browns placed Watson (knee) on injured reserve Tuesday.,2026-12-01T20:57Z
 Derek Barnett,Cleveland Browns,Questionable,questionable,2026-12-01T12:33Z
+Malachi Lawrence,Dallas Cowboys,Injured Reserve,"Lawrence (ankle) was a limited participant at the Cowboys' practice Thursday, Jon Machota of The Athletic reports.",2026-12-04T00:33Z
 Jake Ferguson,Dallas Cowboys,Questionable,"Ferguson (knee/ankle) was a non-participant in Thursday's practice, Jon Machota of The Athletic reports.",2026-12-03T22:06Z
 KaVontae Turpin,Dallas Cowboys,Questionable,questionable,2026-12-03T22:02Z
 LT Overton,Dallas Cowboys,Questionable,questionable,2026-12-03T22:00Z
@@ -61,7 +62,6 @@ Quinnen Williams,Dallas Cowboys,Questionable,"Williams (oblique) is expected to 
 P.J. Locke,Dallas Cowboys,Questionable,questionable,2026-12-01T12:33Z
 Jonathan Mingo,Dallas Cowboys,Questionable,questionable,2026-12-01T12:33Z
 Tyler Booker,Dallas Cowboys,Questionable,questionable,2026-12-01T12:33Z
-Malachi Lawrence,Dallas Cowboys,Injured Reserve,The Cowboys designated Lawrence (ankle) for return from injured reserve Monday.,2026-11-30T23:40Z
 RJ Harvey,Denver Broncos,Injured Reserve,Harvey (knee) practiced fully Wednesday.,2026-12-02T23:50Z
 Sai'vion Jones,Denver Broncos,Injured Reserve,The Broncos placed Jones (hamstring) on injured reserve Thursday.,2026-11-27T02:24Z
 Caleb Lohner,Denver Broncos,Injured Reserve,Lohner (foot) has been ruled out for Friday's game against the Steelers.,2026-11-26T23:03Z
@@ -114,10 +114,10 @@ Quintin Morris,Jacksonville Jaguars,Questionable,Morris (ankle) was a limited pa
 Jarrian Jones,Jacksonville Jaguars,Out,"Jones (knee) sustained a season-ending ACL tear in the Jaguars' win over the Titans on Sunday, Ryan O'Halloran of The Florida Times-Union reports.",2026-12-03T00:10Z
 Caleb Ransaw,Jacksonville Jaguars,Injured Reserve,The Jaguars designated Ransaw (knee) to return from injured reserve Wednesday.,2026-12-02T18:40Z
 Walker Little,Jacksonville Jaguars,Out,"The Jaguars fear that Little sustained a season-ending knee injury in Sunday's 37-20 win over the Titans, Ian Rapoport and Mike Garafolo of NFL Network report.",2026-11-30T15:00Z
+Joshua Ezeudu,Kansas City Chiefs,Out,Ezeudu (foot) is officially listed as inactive for Thursday's game against the Rams.,2026-12-04T00:20Z
+Harrison Butker,Kansas City Chiefs,Out,Butker (coach's decision) is inactive for Thursday's matchup against the Rams.,2026-12-04T00:18Z
 Peter Woods,Kansas City Chiefs,Out,Woods (ankle) is inactive for Thursday night's matchup with the Rams.,2026-12-04T00:16Z
 Garrett Nussmeier,Kansas City Chiefs,Out,inactive,2026-12-03T23:56Z
-Harrison Butker,Kansas City Chiefs,Out,inactive,2026-12-03T23:56Z
-Joshua Ezeudu,Kansas City Chiefs,Out,Ezeudu (foot) is listed as questionable for Thursday night's game against the Rams.,2026-12-03T02:54Z
 Jaylon Moore,Kansas City Chiefs,Out,Moore (ankle) has been ruled out for Thursday night's matchup with the Rams.,2026-12-03T02:45Z
 Trey Smith,Kansas City Chiefs,Out,Smith (ankle) has been ruled out ahead of Thursday night's game against the Rams.,2026-12-03T02:40Z
 Omarr Norman-Lott,Kansas City Chiefs,Out,Norman-Lott (knee) has been ruled out for Thursday night's matchup with the Rams.,2026-12-03T02:40Z
@@ -131,6 +131,7 @@ Jackson Powers-Johnson,Las Vegas Raiders,Injured Reserve,"Powers-Johnson suffere
 Jermod McCoy,Las Vegas Raiders,Questionable,"McCoy didn't play a single snap during Sunday's 16-13 win over the Browns after experiencing discomfort in his knee just before kickoff, Adam Hill of the Las Vegas Review-Journal reports.",2026-12-01T00:13Z
 Ian Thomas,Las Vegas Raiders,Questionable,Thomas (ankle) is questionable to return to Sunday's game against Cleveland.,2026-11-30T02:53Z
 Tim Keenan III,Las Vegas Raiders,Injured Reserve,The Raiders placed Keenan (knee) on injured reserve Saturday.,2026-11-29T01:46Z
+Keaton Mitchell,Los Angeles Chargers,Questionable,"Mitchell (knee) was a limited practice participant Thursday, Omar Navarro of the Chargers' official site reports.",2026-12-04T00:28Z
 David Njoku,Los Angeles Chargers,Questionable,"Njoku (shoulder) was a limited participant at the Chargers' practice Thursday, Omar Navarro of the team's official website reports.",2026-12-04T00:20Z
 Kimani Vidal,Los Angeles Chargers,Doubtful,"Vidal (knee) did not participate at the Chargers' practice Thursday, Omar Navarro of the team's official website reports.",2026-12-04T00:13Z
 Tre' Harris,Los Angeles Chargers,Questionable,Harris (back) remained limited at practice Thursday.,2026-12-03T23:12Z
@@ -142,7 +143,6 @@ Derius Davis,Los Angeles Chargers,Questionable,"Davis (concussion) did not parti
 Dalvin Tomlinson,Los Angeles Chargers,Questionable,questionable,2026-12-03T00:00Z
 Travis Burke,Los Angeles Chargers,Questionable,questionable,2026-12-03T00:00Z
 Bud Dupree,Los Angeles Chargers,Questionable,questionable,2026-12-02T23:59Z
-Keaton Mitchell,Los Angeles Chargers,Questionable,"Mitchell (knee) isn't participating in Wednesday's practice, Noah Furtado of The Athletic reports.",2026-12-02T20:33Z
 Tarheeb Still,Los Angeles Chargers,Questionable,questionable,2026-12-01T12:33Z
 Rashawn Slater,Los Angeles Chargers,Injured Reserve,"Coach Jim Harbaugh said Monday that he does not expect the Chargers to activate anyone off injured reserve for Week 13, but he did not rule out Slater (ankle) returning later in the season, Alex Insdorf of BoltBeat.com reports.",2026-12-01T01:45Z
 Isas Waxter,Los Angeles Chargers,Suspension,The Chargers placed Waxter (personal) on the reserve/suspended list Monday.,2026-12-01T01:40Z
@@ -155,6 +155,7 @@ Darryl Peterson III,Los Angeles Rams,Out,inactive,2026-12-03T23:54Z
 Bill Murray,Los Angeles Rams,Injured Reserve,The Rams placed Murray (Achilles) on injured reserve Saturday.,2026-11-29T01:39Z
 Davis Allen,Los Angeles Rams,Injured Reserve,The Rams placed Allen (ankle) on injured reserve Saturday.,2026-11-28T20:47Z
 Davante Adams,Los Angeles Rams,Injured Reserve,"The Rams are not expected to open the 21-day practice window for Adams (hamstring) ahead of the team's Week 13 game against the Chiefs, Nate Adkins of The Athletic reports.",2026-11-28T16:40Z
+Greg Dulcich,Miami Dolphins,Questionable,"Dulcich (knee) was a limited participant at practice Thursday, David Furones of the South Florida Sun Sentinel reports.",2026-12-04T00:26Z
 Austin Jackson,Miami Dolphins,Questionable,"Jackson (knee) didn't participate at the Dolphins' practice Wednesday, David Furones of the South Florida Sun Sentinel reports.",2026-12-03T02:34Z
 Jason Marshall Jr.,Miami Dolphins,Questionable,"Marshall (shoulder) was a limited participant in Miami's practice Wednesday, David Furones of the South Florida Sun Sentinel reports.",2026-12-03T02:11Z
 JuJu Brents,Miami Dolphins,Questionable,"Brents (neck/shoulder) was a limited participant at the Dolphins' practice Wednesday, David Furones of the South Florida Sun Sentinel reports.",2026-12-03T02:10Z
@@ -162,7 +163,6 @@ Chris Johnson,Miami Dolphins,Questionable,"Johnson (toe) was a limited participa
 Willie Gay Jr.,Miami Dolphins,Questionable,"Gay (neck) was a limited participant in Miami's practice Wednesday, David Furones of the South Florida Sun Sentinel reports.",2026-12-03T02:03Z
 Jacob Rodriguez,Miami Dolphins,Questionable,"Rodriguez (hand) was a limited participant in Wednesday's practice, David Furones of the South Florida Sun Sentinel reports.",2026-12-03T02:02Z
 Jared Wayne,Miami Dolphins,Questionable,"Wayne (quadriceps) did not participate in Wednesday's practice, David Furones of the South Florida Sun Sentinel reports.",2026-12-03T01:55Z
-Greg Dulcich,Miami Dolphins,Questionable,"Dulcich (knee) was limited at practice Wednesday, David Furones of the South Florida Sun Sentinel reports.",2026-12-02T23:40Z
 Jaylin Simpson,Miami Dolphins,Questionable,questionable,2026-12-02T23:28Z
 Dante Trader Jr.,Miami Dolphins,Questionable,questionable,2026-12-02T23:28Z
 Zayne Anderson,Miami Dolphins,Questionable,questionable,2026-12-02T23:28Z
@@ -176,13 +176,13 @@ Jordan Addison,Minnesota Vikings,Questionable,Addison (thumb) was listed as a li
 Isaiah Rodgers,Minnesota Vikings,Questionable,"Rodgers (thigh) did not participate in practice Wednesday, Ben Goessling of The Minnesota Star Tribune reports.",2026-12-02T20:41Z
 Blake Cashman,Minnesota Vikings,Questionable,"Cashman (back) did not participate in practice Wednesday, Dane Mizutani of the St. Paul Pioneer Press reports.",2026-12-02T20:28Z
 Christian Darrisaw,Minnesota Vikings,Questionable,questionable,2026-12-01T12:33Z
+Mack Hollins,New England Patriots,Questionable,Hollins (ankle) was a limited participant at the Patriots' practice Thursday.,2026-12-04T00:25Z
 Jared Wilson,New England Patriots,Questionable,questionable,2026-12-03T22:16Z
 A.J. Brown,New England Patriots,Injured Reserve,"Patriots head coach Mike Vrabel was non-committal Wednesday when asked if Brown (hamstring) will return from injured reserve this season. ""We'll have to make decisions on that and see where he is and weigh who we feel can help us here down the stretch,"" Vrabel said.",2026-12-03T15:32Z
 Carlton Davis III,New England Patriots,Questionable,Davis (knee) did not participate at the Patriots' practice Wednesday.,2026-12-03T01:32Z
 Christian Elliss,New England Patriots,Questionable,Elliss (foot) did not participate in Wednesday's practice.,2026-12-03T01:27Z
 Christian Barmore,New England Patriots,Questionable,Barmore (knee) did not participate in Wednesday's practice.,2026-12-03T01:23Z
 Romeo Doubs,New England Patriots,Injured Reserve,Doubs (shoulder) was a limited participant in Wednesday's practice.,2026-12-02T22:37Z
-Mack Hollins,New England Patriots,Questionable,Hollins (ankle) was limited at practice Wednesday.,2026-12-02T22:31Z
 Alijah Vera-Tucker,New England Patriots,Questionable,questionable,2026-12-02T22:09Z
 Morgan Moses,New England Patriots,Questionable,questionable,2026-12-02T22:09Z
 Reggie Gilliam,New England Patriots,Questionable,questionable,2026-12-02T22:09Z
@@ -200,7 +200,7 @@ Quincy Riley,New Orleans Saints,Questionable,"Riley (back) has been ruled out fo
 Tyrone Tracy Jr.,New York Giants,Injured Reserve,"Tracy (hamstring) was a limited participant in Thursday's practice, Matt Citak of the Giants' official site reports.",2026-12-03T21:28Z
 Jameis Winston,New York Giants,Questionable,"Winston (hamstring) was a limited participant in Thursday's practice, Matt Citak of the Giants' official site reports.",2026-12-03T21:24Z
 Jordan Stout,New York Giants,Questionable,questionable,2026-12-03T21:17Z
-Cam Skattebo,New York Giants,Questionable,Skattebo (calf) did not participate in Thursday's practice for a second straight day.,2026-12-03T21:14Z
+Cam Skattebo,New York Giants,Questionable,Skattebo (calf) didn't participate in Thursday's practice.,2026-12-03T21:14Z
 Malik Nabers,New York Giants,Questionable,"Nabers (heel) didn't practice Thursday, Matt Citak of the Giants' official site reports.",2026-12-03T21:06Z
 Korie Black,New York Giants,Injured Reserve,"The Giants opened Black's 21-day practice window Wednesday, Dan Salomone of the team's official website reports.",2026-12-03T03:18Z
 Tavierre Thomas,New York Giants,Questionable,"Thomas (hamstring) did not participate in Wednesday's practice, Pat Leonard of the New York Daily News reports.",2026-12-03T03:01Z
@@ -242,12 +242,12 @@ C.J. West,San Francisco 49ers,Questionable,questionable,2026-12-02T23:15Z
 Upton Stout,San Francisco 49ers,Questionable,questionable,2026-12-02T23:15Z
 De'Zhaun Stribling,San Francisco 49ers,Injured Reserve,"The 49ers are targeting Week 16 against the Chiefs as a return date for Stribling (ankle) from injured reserve, Harrison Rich of the San Francisco Chronicle reports.",2026-12-02T19:36Z
 Dominick Puni,San Francisco 49ers,Doubtful,"Puni is considered week-to-week after suffering a knee injury during Sunday's game versus the Seahawks, Jeremy Fowler of ESPN.com reports.",2026-12-01T01:17Z
+Cooper Kupp,Seattle Seahawks,Questionable,"Kupp (hip) was a limited participant at practice Thursday, John Boyle of the Seahawks' official site reports.",2026-12-04T00:31Z
 Jadarian Price,Seattle Seahawks,Questionable,"Price (knee) was a limited participant in Thursday's practice, John Boyle of the Seahawks' official site reports.",2026-12-03T23:50Z
 Leonard Williams,Seattle Seahawks,Questionable,questionable,2026-12-03T23:39Z
 Rylie Mills,Seattle Seahawks,Questionable,questionable,2026-12-03T23:39Z
 Uchenna Nwosu,Seattle Seahawks,Questionable,questionable,2026-12-03T23:39Z
 Ernest Jones IV,Seattle Seahawks,Questionable,questionable,2026-12-03T23:38Z
-Cooper Kupp,Seattle Seahawks,Questionable,questionable,2026-12-03T23:38Z
 DeMarcus Lawrence,Seattle Seahawks,Questionable,questionable,2026-12-03T23:38Z
 Anthony Bradford,Seattle Seahawks,Questionable,questionable,2026-12-03T23:37Z
 Drew Lock,Seattle Seahawks,Injured Reserve,"Head coach Mike Macdonald said Thursday that Lock (elbow) is unlikely to return from injured reserve before the end of the regular season or during the playoffs, John Boyle of the Seahawks' official site reports.",2026-12-03T20:43Z
