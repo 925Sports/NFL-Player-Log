@@ -119,9 +119,9 @@ Jackson Powers-Johnson,Las Vegas Raiders,Injured Reserve,"Powers-Johnson suffere
 Jermod McCoy,Las Vegas Raiders,Questionable,"McCoy didn't play a single snap during Sunday's 16-13 win over the Browns after experiencing discomfort in his knee just before kickoff, Adam Hill of the Las Vegas Review-Journal reports.",2026-12-01T00:13Z
 Ian Thomas,Las Vegas Raiders,Questionable,Thomas (ankle) is questionable to return to Sunday's game against Cleveland.,2026-11-30T02:53Z
 Tim Keenan III,Las Vegas Raiders,Injured Reserve,The Raiders placed Keenan (knee) on injured reserve Saturday.,2026-11-29T01:46Z
+Brenen Thompson,Los Angeles Chargers,Injured Reserve,ir,2026-12-05T21:03Z
 Justin Herbert,Los Angeles Chargers,Questionable,"Herbert (concussion) is expected to start Sunday's game against the Buccaneers, Adam Schefter of ESPN reports.",2026-12-05T17:51Z
 Logan Taylor,Los Angeles Chargers,Out,"Taylor (concussion) is out for Sunday's game at Tampa Bay, Noah Furtado of The Athletic reports.",2026-12-05T01:59Z
-Brenen Thompson,Los Angeles Chargers,Out,"Thompson (hamstring) has been ruled out for Sunday's game against the Bucs, Noah Furtado of The Athletic reports.",2026-12-05T00:20Z
 Daiyan Henley,Los Angeles Chargers,Out,"Henley (knee) has been ruled out for Sunday's game against the Bucs, Noah Furtado of The Athletic reports.",2026-12-05T00:18Z
 Derius Davis,Los Angeles Chargers,Out,"Davis (concussion) has been ruled out for Sunday's game against the Bucs, Noah Furtado of The Athletic reports.",2026-12-05T00:15Z
 Tarheeb Still,Los Angeles Chargers,Questionable,"Still (ankle) is questionable for Sunday's game against the Bucs, Noah Furtado of The Athletic reports.",2026-12-05T00:13Z
@@ -157,7 +157,7 @@ Isaiah Rodgers,Minnesota Vikings,Out,"Rodgers (thigh) has been ruled out ahead o
 Blake Cashman,Minnesota Vikings,Out,"Cashman (back) has been ruled out ahead of Sunday's game against the Panthers, Craig Peters of the Vikings' official site reports.",2026-12-05T00:20Z
 Myles Price,Minnesota Vikings,Questionable,"Price (groin) is listed as questionable for Sunday's game against the Panthers, Craig Peters of the Vikings' official site reports.",2026-12-05T00:15Z
 Jordan Addison,Minnesota Vikings,Questionable,Addison (thumb) is listed as questionable for Sunday's game against the Panthers.,2026-12-04T19:16Z
-Romeo Doubs,New England Patriots,Injured Reserve,"The Patriots are expected to activate Doubs (shoulder) from injured reserve Saturday, Tom Pelissero of Netflix reports.",2026-12-05T17:57Z
+Romeo Doubs,New England Patriots,Questionable,"The Patriots are expected to activate Doubs (shoulder) from injured reserve Saturday, Tom Pelissero of Netflix reports.",2026-12-05T17:57Z
 Christian Barmore,New England Patriots,Out,"Barmore (knee) has been ruled out for Sunday's game against the Bills, Evan Lazar of the Patriots' official site reports.",2026-12-04T23:25Z
 Carlton Davis III,New England Patriots,Out,"Davis (knee) has been ruled out for Sunday's game against the Bills, Evan Lazar of the Patriots' official site reports.",2026-12-04T23:22Z
 Christian Elliss,New England Patriots,Questionable,"Elliss (foot) is listed as questionable for Sunday's game against the Bills, Evan Lazar of the Patriots' official site reports.",2026-12-04T23:19Z
@@ -183,10 +183,10 @@ Korie Black,New York Giants,Injured Reserve,"Black (groin) was a full participan
 Omar Cooper Jr.,New York Jets,Out,out,2026-12-01T12:34Z
 David Bailey,New York Jets,Questionable,"Bailey's MRI on his injured knee came back clean Monday, and he's not expected to miss any time, Adam Schefter of ESPN reports.",2026-12-01T00:14Z
 David Onyemata,New York Jets,Injured Reserve,"Onyemata (abdomen, IR) has been downgraded to out for for Sunday's Week 12 battle against the Broncos.",2026-11-29T00:43Z
+Tank Bigsby,Philadelphia Eagles,Injured Reserve,Bigsby (abdomen) has been ruled out for Sunday's game at Arizona.,2026-12-05T21:16Z
 Jonathan Jones,Philadelphia Eagles,Out,Jones (ankle) is out for Sunday's game against the Cardinals.,2026-12-05T02:22Z
 Marcus Epps,Philadelphia Eagles,Out,Epps (foot) has been ruled out for Sunday's game against the Cardinals.,2026-12-05T01:09Z
 Jalen Hurts,Philadelphia Eagles,Injured Reserve,"The NFL and NFLPA have launched an independent review of how the Eagles handled Hurts' blood clot diagnosis, Brooks Kubena, Jonathan Jones and Zach Berman of The Athletic report.",2026-12-05T00:32Z
-Tank Bigsby,Philadelphia Eagles,Injured Reserve,Bigsby (abdomen) is listed as doubtful for Sunday's game at Arizona.,2026-12-04T22:05Z
 Dallas Goedert,Philadelphia Eagles,Out,Goedert (shoulder) has been ruled out for Sunday's contest in Arizona.,2026-12-04T21:37Z
 DeVonta Smith,Philadelphia Eagles,Questionable,Smith (glute/elbow) is listed as questionable for Sunday's contest at Arizona.,2026-12-04T21:15Z
 Gennings Dunker,Pittsburgh Steelers,Questionable,"The Steelers activated Dunker (knee) from injured reserve Saturday, Teresa Varley of the team's official site reports.",2026-12-05T20:54Z
@@ -214,21 +214,20 @@ Ernest Jones IV,Seattle Seahawks,Questionable,"Jones (knee) was a limited partic
 Leonard Williams,Seattle Seahawks,Questionable,questionable,2026-12-03T23:39Z
 Anthony Bradford,Seattle Seahawks,Questionable,questionable,2026-12-03T23:37Z
 Chris Stoll,Seattle Seahawks,Injured Reserve,"The Seahawks placed Stoll (neck) on injured reserve Thursday, John Boyle of the Seahawks' official site reports.",2026-12-03T20:22Z
-Jalen McMillan,Tampa Bay Buccaneers,Injured Reserve,"The Buccaneers are expected to active McMillan (knee/calf) from injured reserve ahead of Sunday's game against the Chargers, Tom Pelissero of Netflix reports.",2026-12-05T17:43Z
+Jalen McMillan,Tampa Bay Buccaneers,Questionable,"The Buccaneers activated McMillan (knee) from injured reserve Saturday, but he remains questionable for Sunday's game against the Chargers.",2026-12-05T21:11Z
 Josh Hayes,Tampa Bay Buccaneers,Injured Reserve,"Hayes (knee) will not return from injured reserve for Sunday's game against the Chargers, Scott Smith of the Buccaneers' official site reports.",2026-12-05T01:46Z
 Antoine Winfield Jr.,Tampa Bay Buccaneers,Out,Winfield (ankle) has been ruled out for Sunday's game against the Chargers.,2026-12-05T00:23Z
 Kenny Gainwell,Tampa Bay Buccaneers,Injured Reserve,"Gainwell (shoulder) was placed on injured reserve by the Buccaneers on Thursday, Greg Auman of Fox Sports reports.",2026-12-02T21:06Z
 Benjamin Morrison,Tampa Bay Buccaneers,Injured Reserve,The Buccaneers placed Morrison (hamstring) on injured reserve Saturday.,2026-11-29T00:07Z
+Chimere Dike,Tennessee Titans,Injured Reserve,"The Titans placed Dike (shoulder) on injured reserve Saturday, Jim Wyatt of the Titans' official site reports.",2026-12-05T21:15Z
 Jackson Slater,Tennessee Titans,Injured Reserve,"Slater (foot) is officially listed as out for Sunday's game versus the Commanders, Jim Wyatt of the Titans' official site reports.",2026-12-05T02:15Z
 Dan Moore Jr.,Tennessee Titans,Out,"Moore (biceps) has been ruled out ahead of Sunday's game against the Commanders, Jim Wyatt of the Titans' official site reports.",2026-12-05T01:57Z
 Chandler Zavala,Tennessee Titans,Out,Zavala (hamstring) is out for Sunday's game against the Commanders.,2026-12-05T01:53Z
 Alontae Taylor,Tennessee Titans,Questionable,"Taylor (neck) is listed as questionable for Sunday's game against the Commanders, Jim Wyatt of the Titans' official site reports.",2026-12-05T00:40Z
 John Franklin-Myers,Tennessee Titans,Questionable,"Franklin-Myers (back) is officially listed as questionable for Sunday's game versus the Commanders, Jim Wyatt of the Titans' official site reports.",2026-12-05T00:40Z
 Carnell Tate,Tennessee Titans,Questionable,Tate (shoulder/neck) is listed as questionable for Sunday's game against the Commanders after returning to a full practice Friday.,2026-12-04T21:03Z
-Chimere Dike,Tennessee Titans,Out,"Dike is slated to be placed on injured reserve due to a shoulder injury, Turron Davenport of ESPN.com reports.",2026-12-04T16:44Z
 Terrell Burgess,Tennessee Titans,Questionable,questionable,2026-12-01T12:33Z
-Fernando Carmona,Tennessee Titans,Injured Reserve,"Carmona (ankle) has been downgraded to out for Sunday's game against the Jaguars, Jim Wyatt of the Titans' official site reports.",2026-11-29T01:56Z
-Dyami Brown,Washington Commanders,Injured Reserve,"Brown (calf) is questionable for Sunday's game against the Titans but is expected to be activated from injured reserve by the Commanders on Saturday, Cameron Wolfe of NFL Network reports.",2026-12-05T18:07Z
+Dyami Brown,Washington Commanders,Questionable,questionable,2026-12-05T21:03Z
 Lucas Patrick,Washington Commanders,Questionable,"Patrick (back) is officially listed as questionable for Sunday's game at Tennessee, Zach Selby of the Commanders' official site reports.",2026-12-05T02:24Z
 Ale Kaho,Washington Commanders,Out,"Kaho (hamstring) has been ruled out ahead of Sunday's game against the Titans, John Keim of ESPN.com reports.",2026-12-05T01:51Z
 Luke McCaffrey,Washington Commanders,Out,"McCaffrey (neck) has been ruled out ahead of Sunday's game against the Titans, Zach Selby of the Commanders' official site reports.",2026-12-05T01:09Z
