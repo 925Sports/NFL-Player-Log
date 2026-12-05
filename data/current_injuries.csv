@@ -1,9 +1,9 @@
 player,team,status,comment,date
+Zaven Collins,Arizona Cardinals,Questionable,"Collins (groin) is officially listed as questionable for Sunday's game versus Philadelphia, Zach Gershman of the Cardinals' official site reports.",2026-12-05T01:21Z
 Jeremiyah Love,Arizona Cardinals,Injured Reserve,"Head coach Mike LaFleur said Friday that Love ""looked good"" in his return to practice this week, Josh Weinfuss of ESPN.com reports.",2026-12-05T00:46Z
 Bam Knight,Arizona Cardinals,Out,"Knight (back) has been ruled out for Sunday's game against Philadelphia, leaving Tyler Allgeier, Evan Hull and Jerome Ford as Arizona's healthy running backs, Darren Urban of the Cardinals' official site reports.",2026-12-04T18:11Z
 Carson Beck,Arizona Cardinals,Out,"Beck (back) is ruled out for Sunday's game against Philadelphia, but he'll do some throwing Friday and is expected back after a Week 14 bye, Darren Urban of the Cardinals' official site reports.",2026-12-04T17:43Z
 Max Melton,Arizona Cardinals,Questionable,questionable,2026-12-03T22:50Z
-Zaven Collins,Arizona Cardinals,Questionable,"Collins (groin) sat out of practice Thursday, Theo Mackie of The Arizona Republic reports.",2026-12-03T20:51Z
 Eku Leota,Arizona Cardinals,Questionable,questionable,2026-12-02T23:31Z
 Jon Gaines II,Arizona Cardinals,Questionable,questionable,2026-12-01T12:33Z
 Cody Simon,Arizona Cardinals,Out,"Simon (shoulder) has been ruled out ahead of Sunday's game against the Eagles, Dani Sureck of the Cardinals' official site reports.",2026-12-01T01:32Z
@@ -66,16 +66,16 @@ Ennis Rakestraw Jr.,Detroit Lions,Out,out,2026-12-04T20:35Z
 Tate Ratledge,Detroit Lions,Questionable,questionable,2026-12-02T21:08Z
 Jack Campbell,Detroit Lions,Injured Reserve,"Campbell (neck) continues to improve, but there is no set timetable for his return, Eric Woodyard of ESPN.com reported Monday.",2026-12-01T00:33Z
 Skyler Gill-Howard,Detroit Lions,Injured Reserve,The Lions placed Gill-Howard (knee) on injured reserve Wednesday.,2026-11-26T03:23Z
+Zaire Franklin,Green Bay Packers,Questionable,Franklin (shin) is questionable for Sunday's game against the Saints.,2026-12-05T01:31Z
+Jonnu Smith,Green Bay Packers,Questionable,Smith (glute) is questionable for Sunday's game against the Saints.,2026-12-05T01:19Z
 Matthew Golden,Green Bay Packers,Questionable,"Golden (ankle) is listed as questionable for Sunday's contest in New Orleans, Wes Hodkiewicz of the Packers' official site reports.",2026-12-04T21:30Z
 Josh Jacobs,Green Bay Packers,Questionable,Jacobs (finger) is listed as questionable for Sunday's game in New Orleans.,2026-12-04T21:24Z
 Christian Watson,Green Bay Packers,Questionable,"Watson (concussion/rib) is practicing Friday and appears on track to clear the protocol for head injuries before Sunday's game at New Orleans, Rob Demovsky of ESPN.com reports.",2026-12-04T17:55Z
-Jonnu Smith,Green Bay Packers,Questionable,Smith (lower back) did not participate at the Packers' practice Thursday.,2026-12-04T00:52Z
 Keisean Nixon,Green Bay Packers,Questionable,questionable,2026-12-03T22:18Z
 Javon Bullard,Green Bay Packers,Questionable,questionable,2026-12-03T22:16Z
 Jonathan Ford,Green Bay Packers,Injured Reserve,The Packers designated Ford (calf) to return from injured reserve Wednesday.,2026-12-03T01:12Z
 Kevin Zeitler,Green Bay Packers,Questionable,questionable,2026-12-02T21:51Z
 Lukas Van Ness,Green Bay Packers,Questionable,questionable,2026-12-02T21:51Z
-Zaire Franklin,Green Bay Packers,Questionable,questionable,2026-12-01T12:33Z
 Nikko Remigio,Houston Texans,Out,Remigio (concussion) has been ruled out for Sunday's game against the Steelers.,2026-12-05T01:18Z
 Danielle Hunter,Houston Texans,Out,Hunter (hamstring) is officially listed as out for Sunday's game at Pittsburgh.,2026-12-05T01:15Z
 Tank Dell,Houston Texans,Questionable,"Dell (shoulder) was added to Houston's injury report Friday, as he's listed as questionable for Sunday's game at Pittsburgh after logging a limited practice.",2026-12-04T22:28Z
@@ -173,6 +173,7 @@ Drake Maye,New England Patriots,Out,out,2026-11-30T16:30Z
 Quincy Riley,New Orleans Saints,Questionable,Riley (back) is questionable for Sunday's game against the Packers.,2026-12-05T01:14Z
 Martin Emerson Jr.,New Orleans Saints,Questionable,Emerson (shin) is questionable for Sunday's game against the Packers.,2026-12-05T00:30Z
 Tyler Shough,New Orleans Saints,Out,"Saints coach Kellen Moore said Wednesday that Shough (shoulder) is uncertain to return this season but won't be placed on injured reserve for now, Nick Underhill of NewOrleans.football reports.",2026-12-02T21:37Z
+Abdul Carter,New York Giants,Questionable,Carter (neck) is listed as questionable for Sunday's game against the 49ers.,2026-12-05T01:19Z
 Jaxson Dart,New York Giants,Injured Reserve,"Quarterbacks coach Brian Callahan said Friday that Dart is ""getting better"" in his recovery from MCL surgery on his left knee that he underwent in late September, Jordan Raanan of ESPN.com reports.",2026-12-05T00:19Z
 LaJohntay Wester,New York Giants,Out,out,2026-12-04T23:26Z
 Tavierre Thomas,New York Giants,Out,out,2026-12-04T22:19Z
@@ -181,7 +182,6 @@ Malik Nabers,New York Giants,Questionable,"Nabers (heel) isn't doing much at Fri
 Cam Skattebo,New York Giants,Out,"Skattebo (calf) isn't practicing Friday for the third straight day, Jordan Raanan of ESPN.com reports.",2026-12-04T17:10Z
 Francis Mauigoa,New York Giants,Questionable,"Mauigoa (neck) remained limited in practice Thursday, Matt Citak of the Giants' official site reports.",2026-12-04T01:09Z
 Korie Black,New York Giants,Injured Reserve,"Black (groin) was a full participant in Thursday's practice, Matt Citak of the Giants' official site reports.",2026-12-04T01:05Z
-Abdul Carter,New York Giants,Questionable,"Carter (neck) did not participate in Wednesday's practice, Pat Leonard of the New York Daily News reports.",2026-12-03T00:54Z
 Deonte Banks,New York Giants,Questionable,questionable,2026-12-02T21:46Z
 Omar Cooper Jr.,New York Jets,Out,out,2026-12-01T12:34Z
 David Bailey,New York Jets,Questionable,"Bailey's MRI on his injured knee came back clean Monday, and he's not expected to miss any time, Adam Schefter of ESPN reports.",2026-12-01T00:14Z
@@ -230,9 +230,9 @@ Chimere Dike,Tennessee Titans,Out,"Dike is slated to be placed on injured reserv
 Jackson Slater,Tennessee Titans,Injured Reserve,"The Titans designated Slater (foot) to return from injured reserve Wednesday, Terry McCormick of TitanInsider.com reports.",2026-12-03T02:41Z
 Terrell Burgess,Tennessee Titans,Questionable,questionable,2026-12-01T12:33Z
 Fernando Carmona,Tennessee Titans,Injured Reserve,"Carmona (ankle) has been downgraded to out for Sunday's game against the Jaguars, Jim Wyatt of the Titans' official site reports.",2026-11-29T01:56Z
+Luke McCaffrey,Washington Commanders,Out,"McCaffrey (neck) has been ruled out ahead of Sunday's game against the Titans, Zach Selby of the Commanders' official site reports.",2026-12-05T01:09Z
 Amik Robertson,Washington Commanders,Out,"Robertson (ankle) has been ruled out for Sunday's game against the Titans, Nicki Jhabvala of The Athletic reports.",2026-12-04T23:07Z
 Dyami Brown,Washington Commanders,Injured Reserve,Brown (calf) is listed as questionable for Sunday's matchup with Tennessee.,2026-12-04T22:11Z
 Ale Kaho,Washington Commanders,Out,out,2026-12-04T17:54Z
-Luke McCaffrey,Washington Commanders,Out,McCaffrey (neck) did not participate in practice Thursday.,2026-12-03T21:55Z
 Lucas Patrick,Washington Commanders,Questionable,questionable,2026-12-02T21:23Z
 Antonio Williams,Washington Commanders,Out,"Williams (knee) underwent meniscus surgery Tuesday, Nicki Jhabvala of The Athletic reports.",2026-12-02T17:42Z
