@@ -10,7 +10,7 @@ Cody Simon,Arizona Cardinals,Out,"Simon (shoulder) has been ruled out ahead of S
 Matthew Bergeron,Atlanta Falcons,Questionable,Bergeron (back) is questionable for Sunday's game against the Lions.,2026-12-05T01:58Z
 DeMarcco Hellams,Atlanta Falcons,Questionable,"Hellams (foot) is questionable for Sunday's game against the Lions, Tori McElhaney of the Falcons' official site reports.",2026-12-04T23:51Z
 Billy Bowman Jr.,Atlanta Falcons,Out,"Bowman (hamstring) has been ruled out for Sunday's game against the Lions, Tori McElhaney of the Falcons' official site reports.",2026-12-04T23:48Z
-Divine Deablo,Atlanta Falcons,Doubtful,"Deablo (hamstring) is listed as doubtful for Sunday's game against the Lions, Tori McElhaney of the Falcons' official site reports.",2026-12-04T23:45Z
+Divine Deablo,Atlanta Falcons,Injured Reserve,"Deablo (hamstring) is listed as doubtful for Sunday's game against the Lions, Tori McElhaney of the Falcons' official site reports.",2026-12-04T23:45Z
 Zachariah Branch,Atlanta Falcons,Questionable,Branch (hamstring) is listed as questionable for Sunday's game against the Lions.,2026-12-04T21:01Z
 Jahan Dotson,Atlanta Falcons,Out,Dotson (hamstring) has been ruled out for Sunday's game against the Lions.,2026-12-04T20:44Z
 Michael Penix Jr.,Atlanta Falcons,Questionable,"Head coach Kevin Stefanski said Friday that Penix is questionable for Sunday's game against the Lions due to a back injury, Marc Raimondi of ESPN.com reports.",2026-12-04T18:43Z
@@ -53,7 +53,7 @@ Jonathan Mingo,Dallas Cowboys,Questionable,"Mingo (ankle) did not participate at
 Malachi Lawrence,Dallas Cowboys,Injured Reserve,"Lawrence (ankle) was a limited participant at the Cowboys' practice Thursday, Jon Machota of The Athletic reports.",2026-12-04T00:33Z
 LT Overton,Dallas Cowboys,Questionable,questionable,2026-12-03T22:00Z
 T.J. Bass,Dallas Cowboys,Out,"Bass will undergo arthroscopic surgery on his left knee Thursday and is likely to miss the rest of the regular season, Todd Archer of ESPN.com reports.",2026-12-03T02:33Z
-RJ Harvey,Denver Broncos,Questionable,questionable,2026-12-05T21:30Z
+RJ Harvey,Denver Broncos,Questionable,"The Broncos activated Harvey (knee) from injured reserve Saturday, Mike Klis of 9News Denver reports.",2026-12-05T21:32Z
 Caleb Lohner,Denver Broncos,Injured Reserve,"Lohner (foot) has been ruled out ahead of Sunday's game against the Dolphins, Aric DiLalla of the Broncos' official site reports.",2026-12-05T01:01Z
 Sai'vion Jones,Denver Broncos,Injured Reserve,The Broncos placed Jones (hamstring) on injured reserve Thursday.,2026-11-27T02:24Z
 Isiah Pacheco,Detroit Lions,Injured Reserve,"The Lions didn't activate Pacheco (back) from injured reserve Saturday ahead of Sunday's game in Atlanta, Tim Twentyman of the Lions' official site reports.",2026-12-05T21:21Z
@@ -157,7 +157,7 @@ Isaiah Rodgers,Minnesota Vikings,Out,"Rodgers (thigh) has been ruled out ahead o
 Blake Cashman,Minnesota Vikings,Out,"Cashman (back) has been ruled out ahead of Sunday's game against the Panthers, Craig Peters of the Vikings' official site reports.",2026-12-05T00:20Z
 Myles Price,Minnesota Vikings,Questionable,"Price (groin) is listed as questionable for Sunday's game against the Panthers, Craig Peters of the Vikings' official site reports.",2026-12-05T00:15Z
 Jordan Addison,Minnesota Vikings,Questionable,Addison (thumb) is listed as questionable for Sunday's game against the Panthers.,2026-12-04T19:16Z
-Romeo Doubs,New England Patriots,Questionable,"The Patriots are expected to activate Doubs (shoulder) from injured reserve Saturday, Tom Pelissero of Netflix reports.",2026-12-05T17:57Z
+Romeo Doubs,New England Patriots,Questionable,"The Patriots activated Doubs (shoulder) from injured reserve Saturday, Mike Reiss of ESPN.com reports.",2026-12-05T21:42Z
 Christian Barmore,New England Patriots,Out,"Barmore (knee) has been ruled out for Sunday's game against the Bills, Evan Lazar of the Patriots' official site reports.",2026-12-04T23:25Z
 Carlton Davis III,New England Patriots,Out,"Davis (knee) has been ruled out for Sunday's game against the Bills, Evan Lazar of the Patriots' official site reports.",2026-12-04T23:22Z
 Christian Elliss,New England Patriots,Questionable,"Elliss (foot) is listed as questionable for Sunday's game against the Bills, Evan Lazar of the Patriots' official site reports.",2026-12-04T23:19Z
@@ -203,16 +203,12 @@ DeForest Buckner,San Francisco 49ers,Questionable,"Buckner (neck) is listed as q
 Deebo Samuel Sr.,San Francisco 49ers,Out,"Samuel (shoulder) has been ruled out for Sunday's game against the Giants, Adam Schefter of ESPN reports.",2026-12-04T21:12Z
 Mike Evans,San Francisco 49ers,Questionable,"Evans (Achilles) is listed as questionable for Sunday's game against the Giants, Matt Maiocco of NBC Sports Bay Area reports.",2026-12-04T20:59Z
 De'Zhaun Stribling,San Francisco 49ers,Injured Reserve,"The 49ers are targeting Week 16 against the Chiefs as a return date for Stribling (ankle) from injured reserve, Harrison Rich of the San Francisco Chronicle reports.",2026-12-02T19:36Z
+Jarran Reed,Seattle Seahawks,Out,out,2026-12-05T21:37Z
+Anthony Bradford,Seattle Seahawks,Out,out,2026-12-05T21:35Z
 Jadarian Price,Seattle Seahawks,Out,"Price tore the ACL in his knee during Thursday's practice and is out for the rest of the season, Tom Pelissero of Netflix reports.",2026-12-05T20:06Z
-Abraham Lucas,Seattle Seahawks,Questionable,"Lucas (ankle) did not practice Friday, John Boyle of the Seahawks' official site reports.",2026-12-05T02:40Z
+Abraham Lucas,Seattle Seahawks,Out,"Lucas (ankle) did not practice Friday, John Boyle of the Seahawks' official site reports.",2026-12-05T02:40Z
 Cooper Kupp,Seattle Seahawks,Questionable,"Kupp (hip) did not participate in Friday's practice, John Boyle of the Seahawks' official site reports.",2026-12-05T00:21Z
 Drew Lock,Seattle Seahawks,Injured Reserve,"Lock is scheduled to have season-ending surgery on his right throwing elbow next week, Adam Schefter of ESPN reports.",2026-12-04T19:38Z
-Uchenna Nwosu,Seattle Seahawks,Questionable,"Nwosu (ankle) was a limited participant at the Seahawks' practice Thursday, Gregg Bell of Sports Radio 93.3 KJR Seattle reports.",2026-12-04T01:04Z
-DeMarcus Lawrence,Seattle Seahawks,Questionable,"Lawrence (shoulder) was a limited participant at practice Thursday, Gregg Bell of Sports Radio 93.3 KJR Seattle reports.",2026-12-04T01:03Z
-Jarran Reed,Seattle Seahawks,Questionable,"Reed (toe) did not participate at practice Thursday, Gregg Bell of Sports Radio 93.3 KJR Seattle reports.",2026-12-04T00:59Z
-Ernest Jones IV,Seattle Seahawks,Questionable,"Jones (knee) was a limited participant at the Seahawks' practice Thursday, Gregg Bell of Sports Radio 93.3 KJR Seattle reports.",2026-12-04T00:59Z
-Leonard Williams,Seattle Seahawks,Questionable,questionable,2026-12-03T23:39Z
-Anthony Bradford,Seattle Seahawks,Questionable,questionable,2026-12-03T23:37Z
 Chris Stoll,Seattle Seahawks,Injured Reserve,"The Seahawks placed Stoll (neck) on injured reserve Thursday, John Boyle of the Seahawks' official site reports.",2026-12-03T20:22Z
 Jalen McMillan,Tampa Bay Buccaneers,Questionable,"The Buccaneers activated McMillan (knee) from injured reserve Saturday, but he remains questionable for Sunday's game against the Chargers.",2026-12-05T21:11Z
 Josh Hayes,Tampa Bay Buccaneers,Injured Reserve,"Hayes (knee) will not return from injured reserve for Sunday's game against the Chargers, Scott Smith of the Buccaneers' official site reports.",2026-12-05T01:46Z
