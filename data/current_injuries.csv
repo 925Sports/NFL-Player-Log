@@ -29,8 +29,8 @@ Bobby Okereke,Carolina Panthers,Questionable,Okereke (foot) is questionable for 
 Feleipe Franks,Carolina Panthers,Questionable,questionable,2026-12-04T17:52Z
 Xavier Legette,Carolina Panthers,Injured Reserve,"The Panthers placed Legette on injured reserve Wednesday due to a knee issue, Darin Gantt of the team's official site reports.",2026-12-02T19:59Z
 Jaycee Horn,Carolina Panthers,Injured Reserve,"Panthers head coach Dave Canales said Tuesday that he is hopeful that Horn (quadriceps) can return to practice soon, Alex Zietlow of The Charlotte Observer reports.",2026-12-01T20:12Z
+Case Keenum,Chicago Bears,Out,Keenum (coach's decision) is inactive but will serve as Chicago's emergency third quarterback Sunday versus the Jaguars.,2026-12-06T17:03Z
 Kyler Gordon,Chicago Bears,Out,Gordon (shoulder) is inactive for Sunday's game against the Jaguars.,2026-12-06T17:01Z
-Case Keenum,Chicago Bears,Out,inactive,2026-12-06T16:44Z
 Colston Loveland,Chicago Bears,Out,inactive,2026-12-06T16:44Z
 Jayden Loving,Chicago Bears,Out,inactive,2026-12-06T16:44Z
 Jordan McFadden,Chicago Bears,Out,inactive,2026-12-06T16:44Z
@@ -43,14 +43,14 @@ Brian Parker II,Cincinnati Bengals,Out,inactive,2026-12-06T16:35Z
 Landon Robinson,Cincinnati Bengals,Out,inactive,2026-12-06T16:35Z
 Jalen Davis,Cincinnati Bengals,Out,inactive,2026-12-06T16:35Z
 Demetrius Knight Jr.,Cincinnati Bengals,Out,Knight (knee) has been downgraded from questionable to out for Sunday's game against the Browns.,2026-12-05T20:57Z
+Taylen Green,Cleveland Browns,Out,"Green (coach's decision) is inactive but will serve as the emergency third quarterback against the Bengals on Sunday, Kelsey Russo of the Browns' official site reports.",2026-12-06T17:16Z
 Malachi Corley,Cleveland Browns,Out,inactive,2026-12-06T16:33Z
-Taylen Green,Cleveland Browns,Out,inactive,2026-12-06T16:33Z
-Jimmy Horn Jr.,Cleveland Browns,Out,inactive,2026-12-06T16:33Z
 Noah Igbinoghene,Cleveland Browns,Out,inactive,2026-12-06T16:33Z
 Justin Jefferson,Cleveland Browns,Out,inactive,2026-12-06T16:33Z
 Derek Barnett,Cleveland Browns,Out,inactive,2026-12-06T16:33Z
 Parker Brailsford,Cleveland Browns,Out,inactive,2026-12-06T16:33Z
 Deshaun Watson,Cleveland Browns,Injured Reserve,"Watson, who underwent surgery Monday to repair a tibial plateau fracture and a torn LCL in his left knee, is slated to have a second operation in March to repair the torn ACL in his knee, Ian Rapoport and Adam Schefter of ESPN report.",2026-12-06T15:21Z
+Jimmy Horn Jr.,Cleveland Browns,Out,The Browns elevated Horn from the practice squad to the active roster Saturday.,2026-12-05T19:47Z
 Tyler Booker,Dallas Cowboys,Questionable,"Booker (ankle) is listed as questionable for Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports.",2026-12-06T02:24Z
 LT Overton,Dallas Cowboys,Out,"Overton (shoulder) has been ruled out for Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports.",2026-12-06T02:20Z
 Malachi Lawrence,Dallas Cowboys,Injured Reserve,"Lawrence (ankle) is listed as questionable for Monday's game against the Seahawks, Tommy Yarrish of the Cowboys' official site reports.",2026-12-06T01:44Z
@@ -62,19 +62,19 @@ T.J. Bass,Dallas Cowboys,Out,"Bass will undergo arthroscopic surgery on his left
 RJ Harvey,Denver Broncos,Questionable,"The Broncos activated Harvey (knee) from injured reserve Saturday, Mike Klis of 9News Denver reports.",2026-12-05T21:32Z
 Caleb Lohner,Denver Broncos,Injured Reserve,"Lohner (foot) has been ruled out ahead of Sunday's game against the Dolphins, Aric DiLalla of the Broncos' official site reports.",2026-12-05T01:01Z
 Sai'vion Jones,Denver Broncos,Injured Reserve,The Broncos placed Jones (hamstring) on injured reserve Thursday.,2026-11-27T02:24Z
+Derrick Moore,Detroit Lions,Out,Moore (ankle) is inactive for Sunday's game in Atlanta.,2026-12-06T17:08Z
 Nick Whiteside,Detroit Lions,Out,inactive,2026-12-06T16:39Z
 Ennis Rakestraw Jr.,Detroit Lions,Out,inactive,2026-12-06T16:39Z
-Derrick Moore,Detroit Lions,Out,inactive,2026-12-06T16:39Z
 Keith Abney II,Detroit Lions,Out,inactive,2026-12-06T16:39Z
 Malcolm Rodriguez,Detroit Lions,Injured Reserve,"Detroit placed Rodriguez (ankle) on injured reserve Saturday, Tim Twentyman of the Lions' official site reports.",2026-12-06T01:33Z
 Isiah Pacheco,Detroit Lions,Injured Reserve,"The Lions didn't activate Pacheco (back) from injured reserve Saturday ahead of Sunday's game in Atlanta, Tim Twentyman of the Lions' official site reports.",2026-12-05T21:21Z
 Jack Campbell,Detroit Lions,Injured Reserve,"Campbell (neck) continues to improve, but there is no set timetable for his return, Eric Woodyard of ESPN.com reported Monday.",2026-12-01T00:33Z
 Skyler Gill-Howard,Detroit Lions,Injured Reserve,The Lions placed Gill-Howard (knee) on injured reserve Wednesday.,2026-11-26T03:23Z
+MarShawn Lloyd,Green Bay Packers,Out,"Lloyd (coach's decision) is a inactive for Sunday's game against the Saints, Mike Spofford of the Packers' official site reports.",2026-12-06T17:06Z
 Kevin Zeitler,Green Bay Packers,Out,inactive,2026-12-06T16:44Z
 Jordon Riley,Green Bay Packers,Out,inactive,2026-12-06T16:44Z
 Benjamin St-Juste,Green Bay Packers,Out,inactive,2026-12-06T16:44Z
 Donovan Jennings,Green Bay Packers,Out,inactive,2026-12-06T16:44Z
-MarShawn Lloyd,Green Bay Packers,Out,inactive,2026-12-06T16:44Z
 Mekhi Becton,Green Bay Packers,Out,inactive,2026-12-06T16:44Z
 Jonathan Ford,Green Bay Packers,Injured Reserve,Ford (calf) has been downgraded to out for Sunday's game against the Saints.,2026-12-06T02:29Z
 Tank Dell,Houston Texans,Questionable,"Dell (shoulder) is expected to play Sunday night against the Steelers, Ian Rapoport of NFL Network reports.",2026-12-06T13:38Z
@@ -172,12 +172,12 @@ Easton Kilty,New Orleans Saints,Out,inactive,2026-12-06T16:41Z
 Asim Richards,New Orleans Saints,Out,inactive,2026-12-06T16:41Z
 Martin Emerson Jr.,New Orleans Saints,Out,inactive,2026-12-06T16:41Z
 Jaylan Ford,New Orleans Saints,Out,inactive,2026-12-06T16:41Z
+Abdul Carter,New York Giants,Out,"Carter (neck) is inactive for Sunday's game against the 49ers, Dan Salomone of the Giants' official site reports.",2026-12-06T17:10Z
+Theo Johnson,New York Giants,Out,"Johnson (coach's decision) is inactive for Sunday's game against the 49ers, Dan Salomone of the Giants' official site reports.",2026-12-06T17:06Z
 Cam Skattebo,New York Giants,Out,inactive,2026-12-06T16:42Z
 Tavierre Thomas,New York Giants,Out,inactive,2026-12-06T16:42Z
-Theo Johnson,New York Giants,Out,inactive,2026-12-06T16:42Z
 Francis Mauigoa,New York Giants,Out,inactive,2026-12-06T16:42Z
 J.C. Davis,New York Giants,Out,inactive,2026-12-06T16:42Z
-Abdul Carter,New York Giants,Out,"Carter (neck), who is listed as questionable for Sunday's game against the 49ers, is expected to go through a pregame workout before the Giants decide on his status, Ian Rapoport of NFL Network reports.",2026-12-06T14:32Z
 Korie Black,New York Giants,Injured Reserve,"Black (groin) has been ruled out for Sunday's game against the 49ers, Dan Salomone and Matt Citak of the Giants' official site report.",2026-12-06T02:41Z
 Tyrone Tracy Jr.,New York Giants,Injured Reserve,The Giants didn't activate Tracy (hamstring) from injured reserve Saturday ahead of Sunday's game versus the 49ers.,2026-12-05T23:08Z
 Jaxson Dart,New York Giants,Injured Reserve,"Quarterbacks coach Brian Callahan said Friday that Dart is ""getting better"" in his recovery from MCL surgery on his left knee that he underwent in late September, Jordan Raanan of ESPN.com reports.",2026-12-05T00:19Z
@@ -232,4 +232,3 @@ Tanoa Togiai,Washington Commanders,Out,inactive,2026-12-06T16:36Z
 Luke McCaffrey,Washington Commanders,Out,inactive,2026-12-06T16:36Z
 Esa Pole,Washington Commanders,Out,inactive,2026-12-06T16:36Z
 Ale Kaho,Washington Commanders,Injured Reserve,The Commanders placed Kaho (hamstring) on injured reserve Saturday.,2026-12-06T02:02Z
-Lucas Patrick,Washington Commanders,Questionable,"Patrick (back) is officially listed as questionable for Sunday's game at Tennessee, Zach Selby of the Commanders' official site reports.",2026-12-05T02:24Z
