@@ -72,6 +72,7 @@ Will Mallory,Indianapolis Colts,Out,out,2026-12-01T12:37Z
 Seth McGowan,Indianapolis Colts,Out,out,2026-12-01T12:37Z
 Arden Key,Indianapolis Colts,Questionable,Key (calf) is questionable to return to Sunday's game against the Giants.,2026-11-29T20:39Z
 Caden Curry,Indianapolis Colts,Injured Reserve,"Curry underwent surgery to repair a ligament tear in his wrist earlier this week and will be sidelined for the rest of the 2026 season, Jake Arthur of Roundtable.io reports.",2026-11-26T02:48Z
+Matt Dickerson,Jacksonville Jaguars,Injured Reserve,ir,2026-12-07T22:00Z
 Brenton Strange,Jacksonville Jaguars,Out,out,2026-12-07T16:24Z
 Bhayshul Tuten,Jacksonville Jaguars,Out,out,2026-12-07T16:24Z
 Parker Washington,Jacksonville Jaguars,Out,out,2026-12-07T16:24Z
@@ -82,7 +83,6 @@ Jalen McLeod,Jacksonville Jaguars,Questionable,"McLeod has entered the league's 
 Kaevon Merriweather,Jacksonville Jaguars,Out,Merriweather (foot) is inactive for Sunday's game against the Bears.,2026-12-06T16:56Z
 Walker Little,Jacksonville Jaguars,Injured Reserve,The Jaguars placed Little (knee) on injured reserve Friday.,2026-12-05T02:42Z
 Jarrian Jones,Jacksonville Jaguars,Injured Reserve,The Jaguars placed Jones on injured reserve Friday.,2026-12-05T02:38Z
-B.J. Green II,Jacksonville Jaguars,Injured Reserve,Green (forearm) reverted to the Jaguars' injured reserve Wednesday.,2026-12-03T02:29Z
 Tyquan Thornton,Kansas City Chiefs,Injured Reserve,"Chiefs coach Andy Reid said Monday that Thornton is ""doing good"" in his recovery from a dislocated left ankle, Charles Goldman of AToZSports.com reports.",2026-12-07T18:41Z
 Peter Woods,Kansas City Chiefs,Out,out,2026-12-07T16:26Z
 Trey Smith,Kansas City Chiefs,Out,out,2026-12-07T16:26Z
@@ -123,6 +123,7 @@ Willie Gay Jr.,Miami Dolphins,Out,out,2026-12-07T16:38Z
 Austin Jackson,Miami Dolphins,Out,out,2026-12-07T16:38Z
 JuJu Brents,Miami Dolphins,Out,out,2026-12-07T16:38Z
 Rodney McGraw,Miami Dolphins,Out,McGraw (ankle) has been ruled out for the remainder of Sunday's game against the Broncos.,2026-12-06T23:47Z
+Andrew Van Ginkel,Minnesota Vikings,Questionable,Van Ginkel (shoulder) did not participate in Monday's estimated practice.,2026-12-08T00:21Z
 Blake Cashman,Minnesota Vikings,Out,Cashman (back) was a limited participant in Monday's estimated practice.,2026-12-08T00:14Z
 Myles Price,Minnesota Vikings,Out,Price (groin) did not participate in Monday's estimated practice.,2026-12-08T00:10Z
 Charles Demmings,Minnesota Vikings,Questionable,questionable,2026-12-07T23:24Z
@@ -130,7 +131,6 @@ Joe Huber,Minnesota Vikings,Questionable,questionable,2026-12-07T23:24Z
 Christian Darrisaw,Minnesota Vikings,Questionable,questionable,2026-12-07T23:23Z
 Jordan Addison,Minnesota Vikings,Questionable,Addison (thumb) was listed as a limited participant on Monday's estimated injury report.,2026-12-07T23:22Z
 Isaiah Rodgers,Minnesota Vikings,Out,out,2026-12-07T16:39Z
-Andrew Van Ginkel,Minnesota Vikings,Questionable,Van Ginkel (shoulder) is questionable to return to Sunday's contest against the Panthers.,2026-12-06T23:30Z
 DeMario Douglas,New England Patriots,Questionable,"Douglas (ankle) was listed as 'limited' in Monday's walk-through, Chad Graff of The Athletic reports.",2026-12-07T23:54Z
 Charles Woods,New England Patriots,Questionable,questionable,2026-12-07T23:44Z
 Morgan Moses,New England Patriots,Questionable,questionable,2026-12-07T23:44Z
@@ -170,9 +170,9 @@ Jack Sawyer,Pittsburgh Steelers,Out,out,2026-12-07T16:44Z
 Brandin Echols,Pittsburgh Steelers,Out,out,2026-12-07T16:44Z
 DeShon Elliott,Pittsburgh Steelers,Injured Reserve,The Steelers placed Elliott (knee) on injured reserve Thursday.,2026-12-03T19:46Z
 Derrick Harmon,Pittsburgh Steelers,Injured Reserve,"The Steelers placed Harmon (foot) on injured reserve Tuesday, Teresa Varley of the team's official site reports.",2026-12-01T17:40Z
+Malik Mustapha,San Francisco 49ers,Out,"Head coach Kyle Shanahan stated Mustapha is expected to be sidelined for 4-6 weeks, David Lombardi of SFStandard.com reports.",2026-12-08T00:12Z
 Deebo Samuel Sr.,San Francisco 49ers,Out,"Head coach Kyle Shanahan said Monday that it's ""too early to tell"" if Samuel (shoulder) practices his week, Nick Wagoner of ESPN reports.",2026-12-07T23:13Z
 C.J. West,San Francisco 49ers,Out,out,2026-12-07T23:06Z
-Malik Mustapha,San Francisco 49ers,Out,"Head coach Kyle Shanahan said that Mustapha sustained a right forearm fracture during Sunday's 33-23 win over the Giants and will require surgery, Nick Wagoner of ESPN.com reports.",2026-12-06T21:36Z
 Dominick Puni,San Francisco 49ers,Out,"Puni (knee) is inactive for Sunday's game against the Giants, Brooke Evans reports.",2026-12-06T17:29Z
 De'Zhaun Stribling,San Francisco 49ers,Injured Reserve,"The 49ers are targeting Week 16 against the Chiefs as a return date for Stribling (ankle) from injured reserve, Harrison Rich of the San Francisco Chronicle reports.",2026-12-02T19:36Z
 Nick Mullens,Seattle Seahawks,Out,Mullens (coach's decision) is inactive for Monday's game against Dallas but will serve as the emergency quarterback.,2026-12-08T00:02Z
