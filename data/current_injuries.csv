@@ -6,6 +6,7 @@ Jon Gaines II,Arizona Cardinals,Out,out,2026-12-08T12:18Z
 Carson Beck,Arizona Cardinals,Out,out,2026-12-08T12:18Z
 Jeremiyah Love,Arizona Cardinals,Injured Reserve,"Head coach Mike LaFleur said Monday that Love is ""looking good"" to return from injured reserve following Arizona's Week 14 bye, Dani Sureck of the Cardinals' official site reports.",2026-12-07T22:02Z
 Bam Knight,Arizona Cardinals,Out,out,2026-12-07T16:06Z
+Beaux Collins,Atlanta Falcons,Questionable,"Collins (concussion) did not participate in Wednesday's practice, Tori McElhaney of the Falcons' official site reports.",2026-12-10T00:22Z
 Zachariah Branch,Atlanta Falcons,Questionable,Branch (hamstring) was listed as a limited participant in Wednesday's practice.,2026-12-09T21:08Z
 Jahan Dotson,Atlanta Falcons,Questionable,Dotson (hamstring) was a limited practice participant Wednesday.,2026-12-09T21:02Z
 DeMarcco Hellams,Atlanta Falcons,Questionable,questionable,2026-12-09T20:56Z
@@ -17,9 +18,8 @@ Samson Ebukam,Atlanta Falcons,Injured Reserve,"The Falcons designated Ebukam (ha
 Brian Robinson Jr.,Atlanta Falcons,Injured Reserve,"Head coach Kevin Stefanski said Wednesday that Robinson (hamstring) won't be activated from injured reserve in Week 14 but should return before the end of the season, Tori McElhaney of the Falcons' official site reports.",2026-12-09T18:27Z
 Michael Penix Jr.,Atlanta Falcons,Injured Reserve,"Atlanta placed Penix (shoulder) on injured reserve Wednesday, Will McFadden of the Falcons' official site reports.",2026-12-09T16:40Z
 Billy Bowman Jr.,Atlanta Falcons,Questionable,questionable,2026-12-08T12:17Z
-Beaux Collins,Atlanta Falcons,Questionable,"Collins (concussion) has been ruled out for the rest of Sunday's game against the Lions, William McFadden of the Falcons' official site reports.",2026-12-06T19:54Z
+Trey Hendrickson,Baltimore Ravens,Questionable,"Hendrickson (elbow) did not practice Wednesday, Sam Cohn of The Baltimore Sun reports.",2026-12-10T00:08Z
 Tyler Loop,Baltimore Ravens,Injured Reserve,Loop (groin) was listed as a limited participant in Wednesday's practice.,2026-12-09T21:34Z
-Trey Hendrickson,Baltimore Ravens,Questionable,questionable,2026-12-09T20:08Z
 Rashod Bateman,Baltimore Ravens,Questionable,"Ravens head coach Jesse Minter said that Bateman didn't practice Wednesday due to an illness, Jonas Shaffer of TheBaltimoreBanner.com reports.",2026-12-09T20:07Z
 Nnamdi Madubuike,Baltimore Ravens,Questionable,questionable,2026-12-08T12:17Z
 Jaylinn Hawkins,Baltimore Ravens,Questionable,questionable,2026-12-08T12:17Z
@@ -146,9 +146,9 @@ Willie Gay Jr.,Miami Dolphins,Questionable,questionable,2026-12-08T12:17Z
 Austin Jackson,Miami Dolphins,Questionable,questionable,2026-12-08T12:17Z
 JuJu Brents,Miami Dolphins,Questionable,questionable,2026-12-08T12:17Z
 Trey Moore,Miami Dolphins,Injured Reserve,"Dolphins coach Jeff Hafley said Monday that Moore (ankle) will be designated for return from injured reserve this week but will not play next Sunday against the Bears, Marcel Louis-Jacques of ESPN.com reports.",2026-12-07T20:29Z
+Isaiah Rodgers,Minnesota Vikings,Out,Rodgers (thigh) has been ruled out for Thursday's game against the Patriots.,2026-12-10T00:15Z
+Blake Cashman,Minnesota Vikings,Questionable,Cashman (back) is questionable for Thursday's game against the Patriots.,2026-12-10T00:12Z
 Myles Price,Minnesota Vikings,Out,The Vikings ruled out Price (groin) for Thursday's game against the Patriots.,2026-12-09T20:47Z
-Blake Cashman,Minnesota Vikings,Questionable,Cashman (back) was a limited participant in Tuesday's walkthrough practice.,2026-12-09T00:34Z
-Isaiah Rodgers,Minnesota Vikings,Out,Rodgers (thigh) did not participate in Tuesday's walkthrough practice.,2026-12-09T00:27Z
 Andrew Van Ginkel,Minnesota Vikings,Out,"Van Ginkel will undergo surgery on his right shoulder next week and will miss the remainder of the season, Tom Pelissero of Netflix reports.",2026-12-08T16:09Z
 Drake Maye,New England Patriots,Out,"Patriots head coach Mike Vrabel said Wednesday that Maye (fibula) remains ""quite a ways away"" from playing in games, Chad Graff of The Athletic reports.",2026-12-09T19:52Z
 Charlie Smyth,New Orleans Saints,Questionable,Smyth was listed as a limited participant in Wednesday's walkthrough practice due to a hip injury.,2026-12-09T23:01Z
@@ -158,7 +158,7 @@ Martin Emerson Jr.,New Orleans Saints,Questionable,questionable,2026-12-08T12:17
 CJ Donaldson,New Orleans Saints,Questionable,"Saints coach Kellen Moore said Monday that Donaldson's knee injury isn't believed to be a long-term issue, but he could miss some time, Katherine Terrell of ESPN.com reports.",2026-12-07T21:07Z
 Barion Brown,New Orleans Saints,Doubtful,"Brown (knee) is expected to miss time after being injured in Sunday's loss to the Packers, Nick Underhill of NewOrleans.Football reports.",2026-12-07T20:37Z
 Tyler Shough,New Orleans Saints,Out,out,2026-12-07T16:41Z
-Jermaine Eluemunor,New York Giants,Questionable,questionable,2026-12-10T00:15Z
+Jermaine Eluemunor,New York Giants,Questionable,questionable,2026-12-10T00:23Z
 Tyrone Tracy Jr.,New York Giants,Injured Reserve,"Tracy (hamstring) practiced in a limited capacity Wednesday, Dan Salomone of the Giants' official site reports.",2026-12-09T21:30Z
 Malik Nabers,New York Giants,Questionable,Nabers (heel) was listed as a limited participant on Wednesday's injury report.,2026-12-09T21:19Z
 Cam Skattebo,New York Giants,Questionable,"Skattebo (calf) didn't practice Wednesday, Dan Salomone of the Giants' official site reports.",2026-12-09T21:18Z
@@ -194,6 +194,8 @@ Brandin Echols,Pittsburgh Steelers,Questionable,questionable,2026-12-08T12:17Z
 Rico Dowdle,Pittsburgh Steelers,Questionable,"Steelers head coach Mike McCarthy confirmed Monday that Dowdle is in ""good spirits"" after entering concussion protocol following Sunday's 13-10 win over the Texans, Nick Farabaugh of PennLive.com reports.",2026-12-07T20:42Z
 DeShon Elliott,Pittsburgh Steelers,Injured Reserve,The Steelers placed Elliott (knee) on injured reserve Thursday.,2026-12-03T19:46Z
 Derrick Harmon,Pittsburgh Steelers,Injured Reserve,"The Steelers placed Harmon (foot) on injured reserve Tuesday, Teresa Varley of the team's official site reports.",2026-12-01T17:40Z
+Upton Stout,San Francisco 49ers,Questionable,questionable,2026-12-10T00:23Z
+Siran Neal,San Francisco 49ers,Questionable,questionable,2026-12-10T00:23Z
 C.J. West,San Francisco 49ers,Injured Reserve,The 49ers placed West (knee) on injured reserve Wednesday.,2026-12-10T00:18Z
 Mac Jones,San Francisco 49ers,Questionable,"Jones (ankle) was a limited participant in Wednesday's practice, Nick Wagoner of ESPN.com reports.",2026-12-09T23:04Z
 Mike Evans,San Francisco 49ers,Questionable,"Head coach Kyle Shanahan said Evans (Achilles) won't practice Wednesday, Matt Barrows of The Athletic reports.",2026-12-09T19:41Z
