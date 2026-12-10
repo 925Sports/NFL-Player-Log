@@ -6,6 +6,8 @@ Jon Gaines II,Arizona Cardinals,Out,out,2026-12-08T12:18Z
 Carson Beck,Arizona Cardinals,Out,out,2026-12-08T12:18Z
 Jeremiyah Love,Arizona Cardinals,Injured Reserve,"Head coach Mike LaFleur said Monday that Love is ""looking good"" to return from injured reserve following Arizona's Week 14 bye, Dani Sureck of the Cardinals' official site reports.",2026-12-07T22:02Z
 Bam Knight,Arizona Cardinals,Out,out,2026-12-07T16:06Z
+Michael Penix Jr.,Atlanta Falcons,Injured Reserve,"Penix said he has a Grade 2 AC sprain and expects to play by Week 18, Josh Kendall of The Athletic reports.",2026-12-10T20:49Z
+Gervon Dexter Sr.,Atlanta Falcons,Questionable,"Dexter (knee) didn't practice Thursday, Tori McElhaney of the Falcons' official site reports.",2026-12-10T20:48Z
 Zachariah Branch,Atlanta Falcons,Questionable,"Branch (hamstring) was a limited participant in Thursday's practice, Tori McElhaney of the Falcons' official site reports.",2026-12-10T20:37Z
 Jahan Dotson,Atlanta Falcons,Questionable,"Dotson (hamstring) was listed as a limited participant in Thursday's practice, Tori McElhaney of the Falcons' official site reports.",2026-12-10T20:33Z
 Kyle Pitts Sr.,Atlanta Falcons,Questionable,"Pitts (foot) was downgraded to a non-participant on Thursday's injury report, Tori McElhaney of the Falcons' official site reports.",2026-12-10T20:31Z
@@ -14,12 +16,10 @@ Matthew Bergeron,Atlanta Falcons,Questionable,questionable,2026-12-10T20:30Z
 Beaux Collins,Atlanta Falcons,Questionable,"Collins (concussion) wasn't spotted at Thursday's practice, Daniel Flick of The Atlanta Journal-Constitution reports.",2026-12-10T19:18Z
 Kendal Daniels,Atlanta Falcons,Questionable,Daniels recorded four tackles (two solo) during Sunday's 20-12 loss versus the Lions.,2026-12-10T03:26Z
 DeMarcco Hellams,Atlanta Falcons,Questionable,questionable,2026-12-09T20:56Z
-Gervon Dexter Sr.,Atlanta Falcons,Questionable,questionable,2026-12-09T20:55Z
 LaCale London,Atlanta Falcons,Questionable,questionable,2026-12-09T20:54Z
 Sydney Brown,Atlanta Falcons,Questionable,"The Falcons signed Brown (calf) to a two-year contract extension Wednesday, Tori McElhaney of the Falcons' official site reports.",2026-12-09T20:49Z
 Samson Ebukam,Atlanta Falcons,Injured Reserve,"The Falcons designated Ebukam (hamstring) to return from injured reserve Wednesday, Will McFadden of the Falcons' official site reports.",2026-12-09T20:04Z
 Brian Robinson Jr.,Atlanta Falcons,Injured Reserve,"Head coach Kevin Stefanski said Wednesday that Robinson (hamstring) won't be activated from injured reserve in Week 14 but should return before the end of the season, Tori McElhaney of the Falcons' official site reports.",2026-12-09T18:27Z
-Michael Penix Jr.,Atlanta Falcons,Injured Reserve,"Atlanta placed Penix (shoulder) on injured reserve Wednesday, Will McFadden of the Falcons' official site reports.",2026-12-09T16:40Z
 Billy Bowman Jr.,Atlanta Falcons,Questionable,questionable,2026-12-08T12:17Z
 Rashod Bateman,Baltimore Ravens,Questionable,"Bateman (illness) remained a non-participant at practice Thursday, Brian Wacker of The Baltimore Sun reports.",2026-12-10T18:34Z
 Bilhal Kone,Baltimore Ravens,Injured Reserve,The Ravens designated Kone (quadriceps) to return from injured reserve Wednesday.,2026-12-10T01:52Z
@@ -96,9 +96,9 @@ Kayshon Boutte,Houston Texans,Questionable,Boutte (hip) didn't practice Wednesda
 David Montgomery,Houston Texans,Injured Reserve,Montgomery (foot) was placed on injured reserve by the Texans on Wednesday.,2026-12-09T16:55Z
 Jake Hansen,Houston Texans,Questionable,questionable,2026-12-08T12:17Z
 Jake Hummel,Houston Texans,Injured Reserve,The Texans placed Hummel (abdomen) on injured reserve Saturday.,2026-12-05T19:54Z
+Seth McGowan,Indianapolis Colts,Questionable,McGowan (hamstring) was deemed a non-participant in Thursday's practice.,2026-12-10T20:50Z
 Drew Ogletree,Indianapolis Colts,Questionable,questionable,2026-12-10T20:44Z
 Will Mallory,Indianapolis Colts,Questionable,"Mallory (hamstring) doesn't appear to be practicing Thursday, Nathan Brown of The Indianapolis Star reports.",2026-12-10T19:30Z
-Seth McGowan,Indianapolis Colts,Questionable,"McGowan (hamstring) didn't appear to be participating in the early portion of Thursday's practice, Jake Arthur of Roundtable.io reports.",2026-12-10T18:26Z
 Micheal Clemons,Indianapolis Colts,Injured Reserve,"The Colts designated Clemons (toe) to return from injured reserve Wednesday, Abby Halpin of the Colts' official site reports.",2026-12-10T02:12Z
 Arden Key,Indianapolis Colts,Questionable,Key (calf) did not participate in Wednesday's practice.,2026-12-10T00:28Z
 Alec Pierce,Indianapolis Colts,Injured Reserve,"Colts head coach Shane Steichen said Monday that Pierce (heel) isn't expected to practice during Week 14, Jake Arthur of Roundtable.io reports.",2026-12-07T19:55Z
@@ -155,19 +155,19 @@ Seydou Traore,Miami Dolphins,Injured Reserve,Traore (calf) was placed on injured
 Chris Johnson,Miami Dolphins,Injured Reserve,The Dolphins placed Johnson (shoulder) on injured reserve Tuesday.,2026-12-08T22:28Z
 Willie Gay Jr.,Miami Dolphins,Questionable,questionable,2026-12-08T12:17Z
 Austin Jackson,Miami Dolphins,Questionable,questionable,2026-12-08T12:17Z
-Blake Cashman,Minnesota Vikings,Questionable,"Cashman (back) is trending in the right direction ahead of Thursday night's game against the Patriots, Jeremy Fowler of ESPN reports.",2026-12-10T19:56Z
+Blake Cashman,Minnesota Vikings,Questionable,"Cashman (back) remains listed as questionable but is ""trending up"" for Thursday's game against the Patriots, Jeremy Fowler of ESPN.com reports.",2026-12-10T19:56Z
 Isaiah Rodgers,Minnesota Vikings,Out,Rodgers (thigh) has been ruled out for Thursday's game against the Patriots.,2026-12-10T00:15Z
 Myles Price,Minnesota Vikings,Out,The Vikings ruled out Price (groin) for Thursday's game against the Patriots.,2026-12-09T20:47Z
 Andrew Van Ginkel,Minnesota Vikings,Out,"Van Ginkel will undergo surgery on his right shoulder next week and will miss the remainder of the season, Tom Pelissero of Netflix reports.",2026-12-08T16:09Z
 Drake Maye,New England Patriots,Out,"Patriots head coach Mike Vrabel said Wednesday that Maye (fibula) remains ""quite a ways away"" from playing in games, Chad Graff of The Athletic reports.",2026-12-09T19:52Z
+Barion Brown,New Orleans Saints,Out,out,2026-12-10T20:59Z
 Charlie Smyth,New Orleans Saints,Questionable,Smyth was listed as a limited participant in Wednesday's walkthrough practice due to a hip injury.,2026-12-09T23:01Z
 David Edwards,New Orleans Saints,Questionable,questionable,2026-12-09T22:43Z
 Quincy Riley,New Orleans Saints,Questionable,questionable,2026-12-08T12:17Z
 Martin Emerson Jr.,New Orleans Saints,Questionable,questionable,2026-12-08T12:17Z
 CJ Donaldson,New Orleans Saints,Questionable,"Saints coach Kellen Moore said Monday that Donaldson's knee injury isn't believed to be a long-term issue, but he could miss some time, Katherine Terrell of ESPN.com reports.",2026-12-07T21:07Z
-Barion Brown,New Orleans Saints,Doubtful,"Brown (knee) is expected to miss time after being injured in Sunday's loss to the Packers, Nick Underhill of NewOrleans.Football reports.",2026-12-07T20:37Z
 Tyler Shough,New Orleans Saints,Out,out,2026-12-07T16:41Z
-Jermaine Eluemunor,New York Giants,Questionable,questionable,2026-12-10T20:31Z
+Jermaine Eluemunor,New York Giants,Questionable,questionable,2026-12-10T20:55Z
 Malik Nabers,New York Giants,Questionable,"Nabers (heel) is practicing again Thursday, Connor Hughes of SportsNet New York reports.",2026-12-10T18:54Z
 Cam Skattebo,New York Giants,Questionable,"Skattebo (calf) participated in the portion of Thursday's practice available to the media, Dan Duggan of The Athletic reports.",2026-12-10T18:47Z
 Abdul Carter,New York Giants,Questionable,"Carter (neck) was a limited participant at the Giants' practice Wednesday, Dan Salomone of the team's official site reports.",2026-12-10T00:47Z
