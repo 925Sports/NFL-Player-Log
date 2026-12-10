@@ -72,9 +72,9 @@ Ennis Rakestraw Jr.,Detroit Lions,Questionable,questionable,2026-12-08T12:17Z
 Penei Sewell,Detroit Lions,Out,"Lions coach Dan Campbell said Monday there's a ""chance"" Sewell (knee) is able to return in six weeks and be available for the playoffs, Dave Birkett of the Detroit Free Press reports.",2026-12-07T19:25Z
 Malcolm Rodriguez,Detroit Lions,Injured Reserve,"Detroit placed Rodriguez (ankle) on injured reserve Saturday, Tim Twentyman of the Lions' official site reports.",2026-12-06T01:33Z
 Jack Campbell,Detroit Lions,Injured Reserve,"Campbell (neck) continues to improve, but there is no set timetable for his return, Eric Woodyard of ESPN.com reported Monday.",2026-12-01T00:33Z
-Micah Parsons,Green Bay Packers,Questionable,questionable,2026-12-09T22:47Z
+Micah Parsons,Green Bay Packers,Questionable,Parsons (knee) was a limited participant at the Packers' walkthrough practice Wednesday.,2026-12-10T01:08Z
+Skyy Moore,Green Bay Packers,Questionable,Moore (ribs) was listed as a non-participant at the Packers' walkthrough practice Wednesday.,2026-12-10T01:04Z
 Lukas Van Ness,Green Bay Packers,Questionable,questionable,2026-12-09T22:47Z
-Skyy Moore,Green Bay Packers,Questionable,questionable,2026-12-09T22:47Z
 Matthew Golden,Green Bay Packers,Questionable,"Golden (ankle) was limited at Wednesday's walkthrough, Matt Schneidman of The Athletic reports.",2026-12-09T22:30Z
 Josh Jacobs,Green Bay Packers,Questionable,"Jacobs (finger/ankle) was limited at Wednesday's walkthrough, Matt Schneidman of The Athletic reports.",2026-12-09T22:23Z
 Christian Watson,Green Bay Packers,Questionable,"Watson (ribs) was limited at Wednesday's walkthrough, Matt Schneidman of The Athletic reports.",2026-12-09T22:17Z
@@ -132,6 +132,7 @@ Ethan Evans,Los Angeles Rams,Injured Reserve,The Rams placed Evans (kneecap) on 
 Omar Speights,Los Angeles Rams,Doubtful,"Speights (knee) isn't expected to practice during Week 14 prep, Adam Grosbard of The Orange County Register reported Monday.",2026-12-08T01:00Z
 Coleman Shelton,Los Angeles Rams,Questionable,"Head coach Sean McVay told reporters Monday that he expects Shelton (hamstring) to return to practice during Week 14 prep, Greg Beacham of the Associated Press reports.",2026-12-08T00:57Z
 Davante Adams,Los Angeles Rams,Injured Reserve,"Rams head coach Sean McVay said that Adams (hamstring) won't have his 21-day practice window opened during Week 14, Greg Beacham of the Associated Press reports.",2026-12-07T17:30Z
+JuJu Brents,Miami Dolphins,Questionable,"Brents (neck/shoulder) was a limited participant in Wednesday's practice, David Furones of the South Florida Sun Sentinel reports.",2026-12-10T01:05Z
 Malik Willis,Miami Dolphins,Injured Reserve,"Willis (groin) returned to a limited practice Wednesday, David Furones of the South Florida Sun Sentinel reports.",2026-12-09T23:07Z
 Jackson Woodard,Miami Dolphins,Questionable,questionable,2026-12-09T22:53Z
 Dante Trader Jr.,Miami Dolphins,Questionable,questionable,2026-12-09T22:53Z
@@ -144,7 +145,6 @@ Seydou Traore,Miami Dolphins,Injured Reserve,Traore (calf) was placed on injured
 Chris Johnson,Miami Dolphins,Injured Reserve,The Dolphins placed Johnson (shoulder) on injured reserve Tuesday.,2026-12-08T22:28Z
 Willie Gay Jr.,Miami Dolphins,Questionable,questionable,2026-12-08T12:17Z
 Austin Jackson,Miami Dolphins,Questionable,questionable,2026-12-08T12:17Z
-JuJu Brents,Miami Dolphins,Questionable,questionable,2026-12-08T12:17Z
 Trey Moore,Miami Dolphins,Injured Reserve,"Dolphins coach Jeff Hafley said Monday that Moore (ankle) will be designated for return from injured reserve this week but will not play next Sunday against the Bears, Marcel Louis-Jacques of ESPN.com reports.",2026-12-07T20:29Z
 Isaiah Rodgers,Minnesota Vikings,Out,Rodgers (thigh) has been ruled out for Thursday's game against the Patriots.,2026-12-10T00:15Z
 Blake Cashman,Minnesota Vikings,Questionable,Cashman (back) is questionable for Thursday's game against the Patriots.,2026-12-10T00:12Z
@@ -173,16 +173,16 @@ Malachi Moore,New York Jets,Questionable,questionable,2026-12-09T22:04Z
 Harrison Phillips,New York Jets,Questionable,questionable,2026-12-09T22:04Z
 Blake Freeland,New York Jets,Questionable,questionable,2026-12-09T22:04Z
 Anez Cooper,New York Jets,Injured Reserve,"The Jets opened Cooper's (shoulder) 21-day practice window Monday, Amanda Vogt of the Jets' official site reports.",2026-12-08T01:24Z
+Byron Young,Philadelphia Eagles,Questionable,Young (knee) was a limited participant in Wednesday's estimated practice.,2026-12-10T01:15Z
+Quinyon Mitchell,Philadelphia Eagles,Questionable,Mitchell (quadriceps) was a limited participant in Wednesday's estimated practice.,2026-12-10T01:10Z
+Jihaad Campbell,Philadelphia Eagles,Questionable,Campbell (knee) was a limited participant in Wednesday's estimated practice.,2026-12-10T01:03Z
 Riq Woolen,Philadelphia Eagles,Questionable,Woolen (undisclosed) did not participate in Wednesday's estimated practice.,2026-12-10T00:55Z
 Jeremiah Trotter Jr.,Philadelphia Eagles,Questionable,Trotter (concussion) did not participate in Wednesday's estimated practice.,2026-12-10T00:50Z
 Tank Bigsby,Philadelphia Eagles,Injured Reserve,Bigsby (abdomen) was a full participant in Wednesday's practice.,2026-12-09T22:01Z
-Byron Young,Philadelphia Eagles,Questionable,questionable,2026-12-09T21:53Z
-Quinyon Mitchell,Philadelphia Eagles,Questionable,questionable,2026-12-09T21:53Z
 Kenny Moore II,Philadelphia Eagles,Questionable,questionable,2026-12-09T21:53Z
 Jalyx Hunt,Philadelphia Eagles,Questionable,questionable,2026-12-09T21:52Z
 Drew Kendall,Philadelphia Eagles,Questionable,questionable,2026-12-09T21:52Z
 Jordan Mailata,Philadelphia Eagles,Questionable,questionable,2026-12-09T21:52Z
-Jihaad Campbell,Philadelphia Eagles,Questionable,questionable,2026-12-09T21:51Z
 Kelee Ringo,Philadelphia Eagles,Questionable,questionable,2026-12-09T21:50Z
 Elijah Moore,Philadelphia Eagles,Questionable,questionable,2026-12-09T21:50Z
 DeVonta Smith,Philadelphia Eagles,Questionable,Smith (glute/elbow) was listed as a limited participant on Wednesday's injury report.,2026-12-09T21:35Z
@@ -221,13 +221,13 @@ Terrell Burgess,Tennessee Titans,Questionable,questionable,2026-12-08T12:17Z
 Truman Jones,Tennessee Titans,Questionable,Jones (hamstring) is questionable to return against the Commanders Sunday.,2026-12-06T18:40Z
 Chimere Dike,Tennessee Titans,Injured Reserve,"The Titans placed Dike (shoulder) on injured reserve Saturday, Jim Wyatt of the Titans' official site reports.",2026-12-05T21:15Z
 Jackson Slater,Tennessee Titans,Injured Reserve,"Slater (foot) is officially listed as out for Sunday's game versus the Commanders, Jim Wyatt of the Titans' official site reports.",2026-12-05T02:15Z
+Amik Robertson,Washington Commanders,Questionable,Robertson (ankle) did not practice Wednesday.,2026-12-10T01:12Z
+Frankie Luvu,Washington Commanders,Questionable,Luvu (illness) did not practice Wednesday.,2026-12-10T01:10Z
+Luke McCaffrey,Washington Commanders,Questionable,McCaffrey (neck) did not participate in Wednesday's practice.,2026-12-10T01:08Z
 Lucas Patrick,Washington Commanders,Questionable,questionable,2026-12-09T22:56Z
-Frankie Luvu,Washington Commanders,Questionable,questionable,2026-12-09T22:55Z
 Jordan Magee,Washington Commanders,Questionable,questionable,2026-12-09T22:55Z
 Sam Cosmi,Washington Commanders,Questionable,questionable,2026-12-09T22:54Z
 Laremy Tunsil,Washington Commanders,Injured Reserve,"Commanders head coach Dan Quinn confirmed Wednesday that Tunsil (triceps) won't be activated from injured reserve before the end of the regular season, Tashan Reed of The Washington Post reports.",2026-12-09T19:44Z
 Antonio Williams,Washington Commanders,Out,"Commanders head coach Dan Quinn said that Williams (knee) won't be available for Sunday's game against the Texans but will avoid a stint on injured reserve, Tashan Reed of The Washington Post reports.",2026-12-09T18:08Z
 Jayden Daniels,Washington Commanders,Questionable,"Commanders head coach Dan Quinn said that Daniels (ankle) will be a limited participant in Wednesday's practice but is expected to practice fully Thursday and Friday, Tashan Reed of The Washington Post reports.",2026-12-09T17:56Z
-Amik Robertson,Washington Commanders,Questionable,questionable,2026-12-08T12:17Z
-Luke McCaffrey,Washington Commanders,Questionable,questionable,2026-12-08T12:17Z
 Ale Kaho,Washington Commanders,Injured Reserve,The Commanders placed Kaho (hamstring) on injured reserve Saturday.,2026-12-06T02:02Z
