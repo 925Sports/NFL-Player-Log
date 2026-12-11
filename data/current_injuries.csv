@@ -6,7 +6,7 @@ Jon Gaines II,Arizona Cardinals,Out,out,2026-12-08T12:18Z
 Carson Beck,Arizona Cardinals,Out,out,2026-12-08T12:18Z
 Jeremiyah Love,Arizona Cardinals,Injured Reserve,"Head coach Mike LaFleur said Monday that Love is ""looking good"" to return from injured reserve following Arizona's Week 14 bye, Dani Sureck of the Cardinals' official site reports.",2026-12-07T22:02Z
 Bam Knight,Arizona Cardinals,Out,out,2026-12-07T16:06Z
-Kyle Pitts Sr.,Atlanta Falcons,Questionable,"Pitts (foot) was spotted at practice Friday after not practicing Thursday, Daniel Flick of The Atlanta Journal-Constitution reports.",2026-12-11T17:19Z
+Kyle Pitts Sr.,Atlanta Falcons,Questionable,"Pitts (foot) is listed as questionable for Sunday's game at Cleveland, Daniel Flick of The Atlanta Journal-Constitution reports.",2026-12-11T18:16Z
 Michael Penix Jr.,Atlanta Falcons,Injured Reserve,"Penix said he has a Grade 2 AC sprain and expects to play by Week 18, Josh Kendall of The Athletic reports.",2026-12-10T20:49Z
 Gervon Dexter Sr.,Atlanta Falcons,Questionable,"Dexter (knee) didn't practice Thursday, Tori McElhaney of the Falcons' official site reports.",2026-12-10T20:48Z
 Zachariah Branch,Atlanta Falcons,Questionable,"Branch (hamstring) was a limited participant in Thursday's practice, Tori McElhaney of the Falcons' official site reports.",2026-12-10T20:37Z
@@ -27,7 +27,7 @@ Nnamdi Madubuike,Baltimore Ravens,Questionable,Madubuike (hamstring) was a limit
 Trey Hendrickson,Baltimore Ravens,Questionable,"Hendrickson (elbow) did not practice Wednesday, Sam Cohn of The Baltimore Sun reports.",2026-12-10T00:08Z
 Tyler Loop,Baltimore Ravens,Injured Reserve,Loop (groin) was listed as a limited participant in Wednesday's practice.,2026-12-09T21:34Z
 Lamar Jackson,Baltimore Ravens,Injured Reserve,"GM Eric DeCosta said Monday that Jackson is in the ""early stages"" of his rehab process following right thumb surgery, and that the Ravens will evaluate the QB's chances of returning this season over the next three weeks, Ryan Mink of the team's official site reports.",2026-11-30T20:50Z
-Greg Rousseau,Buffalo Bills,Questionable,"Rousseau (knee) did not participate in practice Wednesday, Chris Brown of the Bills Radio Network reports.",2026-12-09T20:40Z
+Greg Rousseau,Buffalo Bills,Out,out,2026-12-11T18:09Z
 Joshua Palmer,Buffalo Bills,Injured Reserve,"Palmer's (hamstring) practice window won't be opened this week, Chris Brown of the Bills Radio Network reports.",2026-12-09T18:56Z
 Patrick Jones II,Carolina Panthers,Out,out,2026-12-11T17:38Z
 Feleipe Franks,Carolina Panthers,Questionable,Franks (wrist) was a limited participant at Thursday's practice.,2026-12-10T20:33Z
@@ -88,19 +88,19 @@ Aireontae Ersery,Houston Texans,Doubtful,"Ersery could miss at least two weeks d
 David Montgomery,Houston Texans,Injured Reserve,Montgomery (foot) was placed on injured reserve by the Texans on Wednesday.,2026-12-09T16:55Z
 Jake Hansen,Houston Texans,Questionable,questionable,2026-12-08T12:17Z
 Jake Hummel,Houston Texans,Injured Reserve,The Texans placed Hummel (abdomen) on injured reserve Saturday.,2026-12-05T19:54Z
+Arden Key,Indianapolis Colts,Out,out,2026-12-11T18:17Z
 Seth McGowan,Indianapolis Colts,Questionable,"McGowan (hamstring) isn't participating in Friday's practice, James Boyd of The Athletic reports.",2026-12-11T17:17Z
 Drew Ogletree,Indianapolis Colts,Questionable,questionable,2026-12-10T20:44Z
-Will Mallory,Indianapolis Colts,Questionable,"Mallory (hamstring) doesn't appear to be practicing Thursday, Nathan Brown of The Indianapolis Star reports.",2026-12-10T19:30Z
+Will Mallory,Indianapolis Colts,Out,"Mallory (hamstring) doesn't appear to be practicing Thursday, Nathan Brown of The Indianapolis Star reports.",2026-12-10T19:30Z
 Micheal Clemons,Indianapolis Colts,Injured Reserve,"The Colts designated Clemons (toe) to return from injured reserve Wednesday, Abby Halpin of the Colts' official site reports.",2026-12-10T02:12Z
-Arden Key,Indianapolis Colts,Questionable,Key (calf) did not participate in Wednesday's practice.,2026-12-10T00:28Z
 Alec Pierce,Indianapolis Colts,Injured Reserve,"Colts head coach Shane Steichen said Monday that Pierce (heel) isn't expected to practice during Week 14, Jake Arthur of Roundtable.io reports.",2026-12-07T19:55Z
 Caden Curry,Indianapolis Colts,Injured Reserve,"Curry underwent surgery to repair a ligament tear in his wrist earlier this week and will be sidelined for the rest of the 2026 season, Jake Arthur of Roundtable.io reports.",2026-11-26T02:48Z
+Parker Washington,Jacksonville Jaguars,Questionable,"After initially going inside following warmups, per Demetrius Harvey of The Florida Times-Union, Washington (shoulder) returned to the field before the end of the media-access portion of Friday's practice.",2026-12-11T18:00Z
 Bhayshul Tuten,Jacksonville Jaguars,Questionable,"Tuten (ankle/foot) wasn't wearing a helmet during the initial stage of Friday's practice, Ryan O'Halloran of the Florida Times-Union reports.",2026-12-11T17:25Z
 Dennis Gardeck,Jacksonville Jaguars,Questionable,questionable,2026-12-11T16:46Z
 Quintin Morris,Jacksonville Jaguars,Questionable,Morris (ankle) was a limited participant at the Jaguars' practice Thursday.,2026-12-11T01:26Z
 Antonio Johnson,Jacksonville Jaguars,Questionable,Johnson (shoulder) was limited in Thursday's practice.,2026-12-11T01:21Z
 Jakobi Meyers,Jacksonville Jaguars,Questionable,Meyers (ankle) was a limited participant in Thursday's practice.,2026-12-10T23:10Z
-Parker Washington,Jacksonville Jaguars,Questionable,Washington (shoulder) was listed as a limited participant in Thursday's practice.,2026-12-10T22:36Z
 Matt Dickerson,Jacksonville Jaguars,Injured Reserve,"Head coach Liam Coen revealed Thursday that Dickerson was placed on injured reserve due to a neck injury, Ray O'Halloran of The Florida Times-Union reports.",2026-12-10T16:14Z
 L'Jarius Sneed,Kansas City Chiefs,Injured Reserve,"The Chiefs designated Sneed (knee) for return from injured reserve Tuesday, Mike Garafolo of NFL Network reports.",2026-12-09T00:22Z
 Omarr Norman-Lott,Kansas City Chiefs,Questionable,questionable,2026-12-08T12:17Z
@@ -142,7 +142,7 @@ Seydou Traore,Miami Dolphins,Injured Reserve,Traore (calf) was placed on injured
 Chris Johnson,Miami Dolphins,Injured Reserve,The Dolphins placed Johnson (shoulder) on injured reserve Tuesday.,2026-12-08T22:28Z
 Willie Gay Jr.,Miami Dolphins,Questionable,questionable,2026-12-08T12:17Z
 Austin Jackson,Miami Dolphins,Questionable,questionable,2026-12-08T12:17Z
-Gavin Bartholomew,Minnesota Vikings,Questionable,Bartholomew (knee) has been ruled out for the remainder of Thursday night's matchup with the Patriots.,2026-12-11T03:39Z
+Gavin Bartholomew,Minnesota Vikings,Questionable,"Bartholomew is set to undergo further tests on a knee injury Friday, Ben Goessling of The Minnesota Star Tribune reports.",2026-12-11T18:09Z
 Carson Wentz,Minnesota Vikings,Out,Wentz (coach's decision) is inactive as the Vikings' emergency No. 3 quarterback for Thursday's game at New England.,2026-12-11T00:35Z
 Myles Price,Minnesota Vikings,Out,inactive,2026-12-10T23:48Z
 Isaiah Rodgers,Minnesota Vikings,Out,inactive,2026-12-10T23:48Z
@@ -163,7 +163,7 @@ Barion Brown,New Orleans Saints,Out,"Special-teams coach Phil Galiano said Thurs
 CJ Donaldson,New Orleans Saints,Questionable,Donaldson (knee) did not participate at the Saints' practice Thursday.,2026-12-11T00:22Z
 Charlie Smyth,New Orleans Saints,Questionable,Smyth (hip) was a limited participant in Thursday's practice.,2026-12-10T21:54Z
 Tyler Shough,New Orleans Saints,Out,out,2026-12-07T16:41Z
-Jermaine Eluemunor,New York Giants,Questionable,questionable,2026-12-11T17:50Z
+Jermaine Eluemunor,New York Giants,Questionable,questionable,2026-12-11T18:09Z
 Malik Nabers,New York Giants,Questionable,"Nabers (heel) didn't participate in Friday's practice but may still play Sunday at Seattle, Jordan Raanan of ESPN reports.",2026-12-11T17:32Z
 Colton Hood,New York Giants,Questionable,"Hood (concussion) was a limited participant at the Giants' practice Thursday, Matt Citak of the team's official site reports.",2026-12-11T00:34Z
 Tyrone Tracy Jr.,New York Giants,Injured Reserve,"Tracy (hamstring) was a limited participant in Thursday's practice, Matt Citak of the Giants' official site reports.",2026-12-10T21:26Z
