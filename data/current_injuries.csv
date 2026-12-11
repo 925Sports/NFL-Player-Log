@@ -45,12 +45,12 @@ T.J. Bass,Dallas Cowboys,Injured Reserve,The Cowboys placed Bass (knee) on injur
 LT Overton,Dallas Cowboys,Injured Reserve,The Cowboys placed Overton (shoulder) on injured reserve Monday.,2026-12-08T01:06Z
 Eyioma Uwazurike,Denver Broncos,Injured Reserve,"The Broncos designated Uwazurike (shoulder) to return from injured reserve Wednesday, Aric DiLalla reports.",2026-12-10T01:28Z
 Caleb Lohner,Denver Broncos,Injured Reserve,"The 21-day practice window of Lohner (foot) expired Wednesday, which means the second-year tight end will stay on injured reserve for the rest of the 2026 season, Mike Klis of 9News Denver reports.",2026-12-10T00:06Z
+Isiah Pacheco,Detroit Lions,Injured Reserve,Pacheco (back) and Jahmyr Gibbs (ankle) are listed as questionable for Sunday's game against Tennessee.,2026-12-11T21:43Z
 Tyler Lacy,Detroit Lions,Out,out,2026-12-11T21:24Z
 Seth McLaughlin,Detroit Lions,Questionable,questionable,2026-12-11T21:24Z
 Joe Bachie,Detroit Lions,Out,out,2026-12-11T21:24Z
 Jahmyr Gibbs,Detroit Lions,Questionable,Gibbs (ankle) is listed as questionable for Sunday's game against the Titans.,2026-12-11T21:03Z
 Derrick Moore,Detroit Lions,Questionable,"Moore (ankle) was a limited participant at the Lions' practice Thursday, Tim Twentyman of the team's official site reports.",2026-12-11T00:27Z
-Isiah Pacheco,Detroit Lions,Injured Reserve,"Pacheco (back) was a full participant in Thursday's practice, Tim Twentyman of the Lions' official site reports.",2026-12-10T21:08Z
 Ennis Rakestraw Jr.,Detroit Lions,Questionable,questionable,2026-12-08T12:17Z
 Penei Sewell,Detroit Lions,Out,"Lions coach Dan Campbell said Monday there's a ""chance"" Sewell (knee) is able to return in six weeks and be available for the playoffs, Dave Birkett of the Detroit Free Press reports.",2026-12-07T19:25Z
 Malcolm Rodriguez,Detroit Lions,Injured Reserve,"Detroit placed Rodriguez (ankle) on injured reserve Saturday, Tim Twentyman of the Lions' official site reports.",2026-12-06T01:33Z
@@ -85,7 +85,7 @@ Omarr Norman-Lott,Kansas City Chiefs,Out,out,2026-12-11T20:15Z
 L'Jarius Sneed,Kansas City Chiefs,Injured Reserve,"The Chiefs designated Sneed (knee) for return from injured reserve Tuesday, Mike Garafolo of NFL Network reports.",2026-12-09T00:22Z
 Tyquan Thornton,Kansas City Chiefs,Injured Reserve,"Chiefs coach Andy Reid said Monday that Thornton is ""doing good"" in his recovery from a dislocated left ankle, Charles Goldman of AToZSports.com reports.",2026-12-07T18:41Z
 Brock Bowers,Las Vegas Raiders,Questionable,"Bowers (ankle) will be listed as questionable for Sunday's game against the Chargers, but Raiders coach Klint Kubiak expects the tight end to play, Sam Warren of The Athletic reports.",2026-12-11T20:09Z
-JJ Pegues,Las Vegas Raiders,Questionable,Pegues (elbow) did not practice Thursday.,2026-12-11T02:15Z
+JJ Pegues,Las Vegas Raiders,Out,Pegues (elbow) did not practice Thursday.,2026-12-11T02:15Z
 Maxx Crosby,Las Vegas Raiders,Questionable,Crosby (back) was a limited participant at practice Thursday.,2026-12-11T01:14Z
 Darrell Luter Jr.,Las Vegas Raiders,Questionable,questionable,2026-12-08T12:17Z
 Jackson Powers-Johnson,Las Vegas Raiders,Injured Reserve,"Powers-Johnson suffered a ruptured Achilles at practice Friday and will miss the rest of the season, Sam Warren of The Athletic reports.",2026-12-01T01:51Z
@@ -140,15 +140,15 @@ Carl Granderson,New Orleans Saints,Questionable,questionable,2026-12-11T19:43Z
 Barion Brown,New Orleans Saints,Out,"Special-teams coach Phil Galiano said Thursday that Brown (knee) is out for Sunday's game at Carolina, Katherine Terrell of ESPN.com reports.",2026-12-11T00:24Z
 Charlie Smyth,New Orleans Saints,Questionable,Smyth (hip) was a limited participant in Thursday's practice.,2026-12-10T21:54Z
 Tyler Shough,New Orleans Saints,Out,out,2026-12-07T16:41Z
-Jermaine Eluemunor,New York Giants,Questionable,questionable,2026-12-11T21:30Z
+Jermaine Eluemunor,New York Giants,Questionable,questionable,2026-12-11T21:44Z
 Tyrone Tracy Jr.,New York Giants,Injured Reserve,"Head coach John Harbaugh said Friday that Tracy (hamstring) and Cam Skattebo (calf) will play in Sunday's game at Seattle, Dan Duggan of The Athletic reports.",2026-12-11T19:24Z
 Colton Hood,New York Giants,Questionable,"Hood (concussion) was a limited participant at the Giants' practice Thursday, Matt Citak of the team's official site reports.",2026-12-11T00:34Z
 Tyler Nubin,New York Giants,Questionable,questionable,2026-12-10T21:23Z
 Abdul Carter,New York Giants,Questionable,"Carter (neck) was a limited participant at the Giants' practice Wednesday, Dan Salomone of the team's official site reports.",2026-12-10T00:47Z
 Korie Black,New York Giants,Injured Reserve,"Black (groin) has been ruled out for Sunday's game against the 49ers, Dan Salomone and Matt Citak of the Giants' official site report.",2026-12-06T02:41Z
+Blake Freeland,New York Jets,Out,out,2026-12-11T21:32Z
 Jamien Sherwood,New York Jets,Questionable,Sherwood (toe) was estimated to be a limited participant during Wednesday's walkthrough practice.,2026-12-10T00:50Z
 Malachi Moore,New York Jets,Questionable,questionable,2026-12-09T22:04Z
-Blake Freeland,New York Jets,Questionable,questionable,2026-12-09T22:04Z
 Anez Cooper,New York Jets,Injured Reserve,"The Jets opened Cooper's (shoulder) 21-day practice window Monday, Amanda Vogt of the Jets' official site reports.",2026-12-08T01:24Z
 Dallas Goedert,Philadelphia Eagles,Out,Goedert (shoulder) has been ruled out for Sunday's game against the Colts after he did not practice Friday.,2026-12-11T20:56Z
 Marcus Epps,Philadelphia Eagles,Questionable,Epps (foot) was a limited participant at the Eagles' practice Thursday.,2026-12-11T01:16Z
@@ -165,7 +165,6 @@ Kelee Ringo,Philadelphia Eagles,Questionable,questionable,2026-12-09T21:50Z
 Jonathan Jones,Philadelphia Eagles,Questionable,questionable,2026-12-08T12:17Z
 Jalen Hurts,Philadelphia Eagles,Injured Reserve,"Hurts' agent, Nicole Lynn, announced Monday via social media that the quarterback underwent additional routine testing last week that showed ""positive progress in his recovery,"" including a decrease in his number of blood clots.",2026-12-07T22:11Z
 Rico Dowdle,Pittsburgh Steelers,Questionable,"Dowdle (concussion) was a full participant at Friday's practice, Nick Farabaugh of PennLive.com reports.",2026-12-11T20:29Z
-Darnell Washington,Pittsburgh Steelers,Questionable,"Washington (knee) was present for practice Friday, per DK Pittsburgh Sports.",2026-12-11T18:14Z
 Donte Kent,Pittsburgh Steelers,Out,Kent (knee) was a limited participant at the Steelers' practice Thursday.,2026-12-11T02:25Z
 Robert Tonyan,Pittsburgh Steelers,Questionable,Tonyan (illness) did not participate at the Steelers' practice Thursday.,2026-12-11T01:39Z
 Jack Sawyer,Pittsburgh Steelers,Questionable,questionable,2026-12-08T12:17Z
@@ -198,7 +197,6 @@ Kenny Gainwell,Tampa Bay Buccaneers,Injured Reserve,"Gainwell (shoulder) was pla
 Micah Robinson,Tennessee Titans,Questionable,questionable,2026-12-11T16:40Z
 Truman Jones,Tennessee Titans,Out,out,2026-12-11T16:39Z
 Dan Moore Jr.,Tennessee Titans,Out,out,2026-12-11T16:39Z
-Cor'Dale Flott,Tennessee Titans,Questionable,"Flott (illness) did not participate at the Titans' practice Thursday, Turron Davenport of ESPN.com reports.",2026-12-11T00:30Z
 John Franklin-Myers,Tennessee Titans,Questionable,"Franklin-Myers (back) did not participate in Wednesday's practice, John Glennon of NashvillePost.com reports.",2026-12-10T00:25Z
 Chandler Zavala,Tennessee Titans,Questionable,questionable,2026-12-08T12:17Z
 Chimere Dike,Tennessee Titans,Injured Reserve,"The Titans placed Dike (shoulder) on injured reserve Saturday, Jim Wyatt of the Titans' official site reports.",2026-12-05T21:15Z
