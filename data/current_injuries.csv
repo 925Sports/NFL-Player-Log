@@ -6,7 +6,7 @@ Jon Gaines II,Arizona Cardinals,Out,out,2026-12-08T12:18Z
 Carson Beck,Arizona Cardinals,Out,out,2026-12-08T12:18Z
 Jeremiyah Love,Arizona Cardinals,Injured Reserve,"Head coach Mike LaFleur said Monday that Love is ""looking good"" to return from injured reserve following Arizona's Week 14 bye, Dani Sureck of the Cardinals' official site reports.",2026-12-07T22:02Z
 Bam Knight,Arizona Cardinals,Out,out,2026-12-07T16:06Z
-Samson Ebukam,Atlanta Falcons,Injured Reserve,"Ebukam (hamstring) is listed as questionable for Sunday's game against the Browns, Will McFadden of the Falcons' official site reports.",2026-12-11T20:46Z
+Samson Ebukam,Atlanta Falcons,Questionable,questionable,2026-12-12T21:46Z
 Billy Bowman Jr.,Atlanta Falcons,Out,"The Falcons ruled out Bowman (hamstring) for Sunday's matchup against the Browns, Will McFadden of the Falcons' official site reports.",2026-12-11T20:33Z
 Gervon Dexter Sr.,Atlanta Falcons,Questionable,"The Falcons list Dexter (knee) as questionable for Sunday's matchup versus the Browns, Will McFadden of the Falcons' official site reports.",2026-12-11T20:24Z
 LaCale London,Atlanta Falcons,Out,"The Falcons ruled out London (hip) for Sunday's matchup against the Browns, Will McFadden of the Falcons' official site reports.",2026-12-11T20:16Z
@@ -47,15 +47,15 @@ LT Overton,Dallas Cowboys,Injured Reserve,The Cowboys placed Overton (shoulder) 
 Eyioma Uwazurike,Denver Broncos,Injured Reserve,Uwazurike (shoulder) is listed as questionable for Sunday's game against the Jets.,2026-12-12T01:57Z
 Taylor Rapp,Denver Broncos,Questionable,questionable,2026-12-12T01:17Z
 Caleb Lohner,Denver Broncos,Injured Reserve,"The 21-day practice window of Lohner (foot) expired Wednesday, which means the second-year tight end will stay on injured reserve for the rest of the 2026 season, Mike Klis of 9News Denver reports.",2026-12-10T00:06Z
+Penei Sewell,Detroit Lions,Injured Reserve,ir,2026-12-12T21:44Z
 Isiah Pacheco,Detroit Lions,Questionable,"The Lions activated Pacheco (back) from injured reserve Saturday, but he remains questionable for Sunday's game versus the Titans.",2026-12-12T21:25Z
 DeAndre Carter,Detroit Lions,Questionable,Carter was added to the injury report Saturday with an abdominal injury and is questionable for Sunday's game against the Titans.,2026-12-12T18:15Z
 Tyler Lacy,Detroit Lions,Out,Lacy (shoulder) has been ruled out ahead of Sunday's game against the Titans.,2026-12-12T02:09Z
-Joe Bachie,Detroit Lions,Out,Bachie (knee) has been ruled out ahead of Sunday's game against the Titans.,2026-12-12T02:08Z
+Joe Bachie,Detroit Lions,Injured Reserve,Bachie (knee) has been ruled out ahead of Sunday's game against the Titans.,2026-12-12T02:08Z
 Ennis Rakestraw Jr.,Detroit Lions,Questionable,Rakestraw (shoulder) is listed as questionable for Sunday's game against the Titans.,2026-12-12T02:01Z
 Derrick Moore,Detroit Lions,Questionable,Moore (ankle) is listed as questionable for Sunday's game against the Titans.,2026-12-11T23:24Z
 Seth McLaughlin,Detroit Lions,Questionable,questionable,2026-12-11T21:24Z
 Jahmyr Gibbs,Detroit Lions,Questionable,Gibbs (ankle) is listed as questionable for Sunday's game against the Titans.,2026-12-11T21:03Z
-Penei Sewell,Detroit Lions,Out,"Lions coach Dan Campbell said Monday there's a ""chance"" Sewell (knee) is able to return in six weeks and be available for the playoffs, Dave Birkett of the Detroit Free Press reports.",2026-12-07T19:25Z
 Malcolm Rodriguez,Detroit Lions,Injured Reserve,"Detroit placed Rodriguez (ankle) on injured reserve Saturday, Tim Twentyman of the Lions' official site reports.",2026-12-06T01:33Z
 Jacob Monk,Green Bay Packers,Injured Reserve,"Monk (quadriceps, IR) is listed as questionable for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",2026-12-12T01:50Z
 Sean Rhyan,Green Bay Packers,Questionable,"Rhyan (ankle) is listed as questionable for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",2026-12-12T01:46Z
@@ -101,11 +101,11 @@ Josh Wallace,Los Angeles Rams,Doubtful,"Wallace (hamstring) is listed as doubtfu
 Myles Garrett,Los Angeles Rams,Questionable,"Head coach Sean McVay said Friday that Garrett (hamstring) will be listed as questionable for Sunday's game at San Francisco, but the pass rusher has ""a good chance to play,"" Nate Atkins of The Athletic reports.",2026-12-11T19:22Z
 Ethan Evans,Los Angeles Rams,Injured Reserve,The Rams placed Evans (kneecap) on injured reserve Tuesday.,2026-12-08T19:40Z
 Davante Adams,Los Angeles Rams,Injured Reserve,"Rams head coach Sean McVay said that Adams (hamstring) won't have his 21-day practice window opened during Week 14, Greg Beacham of the Associated Press reports.",2026-12-07T17:30Z
+Malik Willis,Miami Dolphins,Injured Reserve,The Dolphins didn't activate Willis (groin) from injured reserve Saturday.,2026-12-12T22:00Z
 Jared Wayne,Miami Dolphins,Out,out,2026-12-12T01:13Z
 Austin Jackson,Miami Dolphins,Doubtful,"Jackson (elbow) is listed as doubtful ahead of Sunday's game against the Bears, David Furones of the South Florida Sun Sentinel reports.",2026-12-12T01:13Z
 Dante Trader Jr.,Miami Dolphins,Questionable,"Trader (groin/quadriceps) is listed as questionable for Sunday's game against Chicago, David Furones of the South Florida Sun Sentinel reports.",2026-12-11T22:40Z
 Ollie Gordon II,Miami Dolphins,Doubtful,"Gordon (ankle) is listed as doubtful for Sunday's game against the Bears, David Furones of the South Florida Sun Sentinel reports.",2026-12-11T20:35Z
-Malik Willis,Miami Dolphins,Injured Reserve,"Willis (groin) is listed as questionable for Sunday's game against the Bears, David Furones of the South Florida Sun Sentinel reports.",2026-12-11T20:29Z
 Trey Moore,Miami Dolphins,Injured Reserve,"The Dolphins designated Moore (ankle) to return from injured reserve Wednesday, per the NFL's transaction log.",2026-12-10T02:10Z
 Bradley Pinion,Miami Dolphins,Injured Reserve,Miami placed Pinion (groin) on injured reserve Tuesday.,2026-12-09T01:12Z
 Rodney McGraw,Miami Dolphins,Injured Reserve,The Dolphins placed McGraw (ankle) on injured reserve Tuesday.,2026-12-09T01:09Z
@@ -133,7 +133,7 @@ Charlie Smyth,New Orleans Saints,Questionable,Smyth (hip) is listed as questiona
 CJ Donaldson,New Orleans Saints,Injured Reserve,"The Saints are placing Donaldson (knee) on injured reserve, Mike Triplett of NewOrleans.Football reports.",2026-12-11T19:48Z
 Barion Brown,New Orleans Saints,Out,"Special-teams coach Phil Galiano said Thursday that Brown (knee) is out for Sunday's game at Carolina, Katherine Terrell of ESPN.com reports.",2026-12-11T00:24Z
 Tyler Shough,New Orleans Saints,Out,out,2026-12-07T16:41Z
-Tyrone Tracy Jr.,New York Giants,Questionable,questionable,2026-12-12T21:50Z
+Tyrone Tracy Jr.,New York Giants,Questionable,"Tracy (hamstring) was activated from injured reserve Saturday, but he remains questionable for Sunday's game at Seattle, Dan Salomone of the Giants' official site reports.",2026-12-12T21:54Z
 Jaxson Dart,New York Giants,Injured Reserve,"Giants head coach John Harbaugh said Friday that it would ""be a stretch"" for Dart (knee) to return for the playoffs, Dan Duggan of The Athletic reports.",2026-12-11T22:03Z
 Korie Black,New York Giants,Injured Reserve,"Black (groin) has been ruled out for Sunday's game against the 49ers, Dan Salomone and Matt Citak of the Giants' official site report.",2026-12-06T02:41Z
 Blake Freeland,New York Jets,Out,Freeland (back) has been ruled out for Sunday's game against the Broncos.,2026-12-12T02:05Z
@@ -181,7 +181,7 @@ John Franklin-Myers,Tennessee Titans,Questionable,"Franklin-Myers (back/foot) is
 Chimere Dike,Tennessee Titans,Injured Reserve,"The Titans placed Dike (shoulder) on injured reserve Saturday, Jim Wyatt of the Titans' official site reports.",2026-12-05T21:15Z
 Jackson Slater,Tennessee Titans,Injured Reserve,"Slater (foot) is officially listed as out for Sunday's game versus the Commanders, Jim Wyatt of the Titans' official site reports.",2026-12-05T02:15Z
 Charles Omenihu,Washington Commanders,Out,"Omenihu (calf) has been ruled out ahead of Sunday's game against the Texans, Zach Selby of the Commanders' official site reports.",2026-12-12T00:35Z
-Luke McCaffrey,Washington Commanders,Out,"McCaffrey (neck) has been ruled out ahead of Sunday's game against the Texans, Zach Selby of the Commanders' official site reports.",2026-12-12T00:17Z
+Luke McCaffrey,Washington Commanders,Injured Reserve,"McCaffrey (neck) has been ruled out ahead of Sunday's game against the Texans, Zach Selby of the Commanders' official site reports.",2026-12-12T00:17Z
 Jordan Magee,Washington Commanders,Questionable,questionable,2026-12-09T22:55Z
 Laremy Tunsil,Washington Commanders,Injured Reserve,"Commanders head coach Dan Quinn confirmed Wednesday that Tunsil (triceps) won't be activated from injured reserve before the end of the regular season, Tashan Reed of The Washington Post reports.",2026-12-09T19:44Z
 Antonio Williams,Washington Commanders,Out,"Commanders head coach Dan Quinn said that Williams (knee) won't be available for Sunday's game against the Texans but will avoid a stint on injured reserve, Tashan Reed of The Washington Post reports.",2026-12-09T18:08Z
