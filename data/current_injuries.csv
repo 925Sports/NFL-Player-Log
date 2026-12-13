@@ -15,6 +15,8 @@ Jamal Hill,Atlanta Falcons,Out,inactive,2026-12-13T16:35Z
 Billy Bowman Jr.,Atlanta Falcons,Out,inactive,2026-12-13T16:35Z
 Michael Penix Jr.,Atlanta Falcons,Injured Reserve,"Penix said he has a Grade 2 AC sprain and expects to play by Week 18, Josh Kendall of The Athletic reports.",2026-12-10T20:49Z
 Brian Robinson Jr.,Atlanta Falcons,Injured Reserve,"Head coach Kevin Stefanski said Wednesday that Robinson (hamstring) won't be activated from injured reserve in Week 14 but should return before the end of the season, Tori McElhaney of the Falcons' official site reports.",2026-12-09T18:27Z
+Nate Wiggins,Baltimore Ravens,Questionable,Wiggins is being evaluated for a concussion and is questionable to return to Sunday's game against the Buccaneers.,2026-12-13T20:56Z
+Keyon Martin,Baltimore Ravens,Questionable,questionable,2026-12-13T20:56Z
 Chuma Edoga,Baltimore Ravens,Questionable,Edoga sustained a knee injury during Sunday's game against the Buccaneers.,2026-12-13T20:43Z
 Devontez Walker,Baltimore Ravens,Questionable,Walker (knee) is questionable to return to Sunday's game against the Buccaneers.,2026-12-13T20:32Z
 Olaivavega Ioane,Baltimore Ravens,Out,Ioane (hand) is inactive for Sunday's game against the Buccaneers.,2026-12-13T17:55Z
@@ -37,6 +39,7 @@ TeRah Edwards,Carolina Panthers,Out,inactive,2026-12-13T16:43Z
 Sam Hecht,Carolina Panthers,Out,inactive,2026-12-13T16:43Z
 Ikem Ekwonu,Carolina Panthers,Out,"The Panthers didn't activate Ekwonu (knee) from the reserve/PUP list Saturday, per the NFL's transaction log.",2026-12-13T01:41Z
 Jaycee Horn,Carolina Panthers,Injured Reserve,"Panthers head coach Dave Canales said Wednesday that Horn (quadriceps) won't be designated for return from injured reserve this week, Steve Reed of the Associated Press reports.",2026-12-09T20:14Z
+Austin Booker,Chicago Bears,Questionable,questionable,2026-12-13T20:53Z
 Devin Bush,Chicago Bears,Questionable,Bush (knee) has been ruled out for the remainder of Sunday's game against the Dolphins.,2026-12-13T20:00Z
 Cam Lewis,Chicago Bears,Questionable,Lewis (ankle) has been ruled out for the remainder of Sunday's game against the Dolphins.,2026-12-13T19:48Z
 Stephen Carlson,Chicago Bears,Doubtful,Carlson (knee) is doubtful to return to Sunday's game against the Dolphins.,2026-12-13T18:21Z
@@ -76,7 +79,7 @@ Kage Casey,Denver Broncos,Out,inactive,2026-12-13T16:42Z
 Dallen Bentley,Denver Broncos,Out,inactive,2026-12-13T16:42Z
 Taylor Rapp,Denver Broncos,Out,"Rapp (personal) has been ruled out ahead of Sunday's game against the Jets, Parker Gabriel of The Denver Post reports.",2026-12-13T14:55Z
 Caleb Lohner,Denver Broncos,Injured Reserve,"The 21-day practice window of Lohner (foot) expired Wednesday, which means the second-year tight end will stay on injured reserve for the rest of the 2026 season, Mike Klis of 9News Denver reports.",2026-12-10T00:06Z
-Sione Vaki,Detroit Lions,Questionable,Vaki (ribs/neck) is questionable to return to Sunday's game against the Titans.,2026-12-13T20:13Z
+Sione Vaki,Detroit Lions,Out,out,2026-12-13T20:58Z
 Blake Miller,Detroit Lions,Questionable,Miller (knee) has been ruled out for the remainder of Sunday's game against the Titans.,2026-12-13T20:07Z
 Seth McLaughlin,Detroit Lions,Out,McLaughlin (back) is inactive for Sunday's game against the Titans.,2026-12-13T17:51Z
 Ennis Rakestraw Jr.,Detroit Lions,Out,Rakestraw (shoulder) is inactive for Sunday's game against the Titans.,2026-12-13T17:31Z
@@ -93,6 +96,7 @@ Sean Rhyan,Green Bay Packers,Questionable,"Rhyan (ankle) is listed as questionab
 Aaron Banks,Green Bay Packers,Questionable,"Banks (elbow) is listed as questionable for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",2026-12-12T01:42Z
 Collin Oliver,Green Bay Packers,Injured Reserve,"Oliver (Achilles/calf, IR) has been ruled out ahead of Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",2026-12-12T01:37Z
 Skyy Moore,Green Bay Packers,Out,"Moore (ribs) has been ruled out for Sunday's game against the Bills, Wes Hodkiewicz of the Packers' official site reports.",2026-12-11T23:04Z
+Blake Fisher,Houston Texans,Questionable,questionable,2026-12-13T21:00Z
 Ed Ingram,Houston Texans,Questionable,Ingram suffered an ankle injury during Sunday's game at Washington.,2026-12-13T20:45Z
 Marlin Klein,Houston Texans,Questionable,Klein is being evaluated for a concussion and is questionable to return to Sunday's game against the Commanders.,2026-12-13T19:40Z
 Wyatt Teller,Houston Texans,Out,inactive,2026-12-13T16:33Z
@@ -103,7 +107,7 @@ Kayshon Boutte,Houston Texans,Out,inactive,2026-12-13T16:33Z
 Trent Brown,Houston Texans,Out,inactive,2026-12-13T16:33Z
 Josh Kelly,Houston Texans,Out,Kelly was elevated from the practice squad Saturday for Sunday's game against the Commanders.,2026-12-12T18:11Z
 David Montgomery,Houston Texans,Injured Reserve,Montgomery (foot) was placed on injured reserve by the Texans on Wednesday.,2026-12-09T16:55Z
-Ashton Dulin,Indianapolis Colts,Questionable,questionable,2026-12-13T20:34Z
+Ashton Dulin,Indianapolis Colts,Questionable,Dulin was forced out of Sunday's game against the Eagles due to a toe injury.,2026-12-13T20:52Z
 Sauce Gardner,Indianapolis Colts,Questionable,"Gardner (neck) has been ruled out for the remainder of Sunday's game against the Eagles, James Boyd of The Athletic reports.",2026-12-13T19:51Z
 Shane Buechele,Indianapolis Colts,Out,Buechele (coach's decision) is inactive but will serve as the emergency third quarterback against the Eagles.,2026-12-13T17:43Z
 Arden Key,Indianapolis Colts,Out,inactive,2026-12-13T16:37Z
@@ -151,8 +155,9 @@ Desjuan Johnson,Los Angeles Rams,Out,inactive,2026-12-13T20:01Z
 Larrell Murchison,Los Angeles Rams,Out,inactive,2026-12-13T20:01Z
 Davante Adams,Los Angeles Rams,Injured Reserve,"Ian Rapoport of NFL Network noted Sunday on NFL GameDay Morning that ""there's a chance"" Adams  (hamstring), who remains on IR ahead of Week 14, practices this coming week.",2026-12-13T15:59Z
 Ethan Evans,Los Angeles Rams,Injured Reserve,The Rams placed Evans (kneecap) on injured reserve Tuesday.,2026-12-08T19:40Z
+Will Kacmarek,Miami Dolphins,Questionable,questionable,2026-12-13T20:54Z
+Jaylin Simpson,Miami Dolphins,Questionable,Simpson (illness) is questionable to return to Sunday's game against the Bears.,2026-12-13T20:44Z
 Caleb Douglas,Miami Dolphins,Questionable,"Douglas (quad) is questionable to return to Sunday's game against the Bears, David Furones of the South Florida Sun Sentinel reports.",2026-12-13T20:26Z
-Jaylin Simpson,Miami Dolphins,Questionable,questionable,2026-12-13T20:26Z
 Chukwuebuka Godrick,Miami Dolphins,Questionable,Godrick (elbow) has been ruled out for the remainder of Sunday's game against the Bears.,2026-12-13T19:45Z
 Austin Jackson,Miami Dolphins,Out,Jackson (elbow) is inactive for Sunday's game against the Bears.,2026-12-13T17:43Z
 Ollie Gordon II,Miami Dolphins,Out,Gordon (ankle) is inactive for Sunday's game against the Bears.,2026-12-13T16:39Z
@@ -161,7 +166,6 @@ Marcellas Dial Jr.,Miami Dolphins,Out,inactive,2026-12-13T16:34Z
 Christian Haynes,Miami Dolphins,Out,inactive,2026-12-13T16:34Z
 Malik Willis,Miami Dolphins,Injured Reserve,The Dolphins didn't activate Willis (groin) from injured reserve Saturday.,2026-12-12T22:00Z
 Trey Moore,Miami Dolphins,Injured Reserve,"The Dolphins designated Moore (ankle) to return from injured reserve Wednesday, per the NFL's transaction log.",2026-12-10T02:10Z
-Bradley Pinion,Miami Dolphins,Injured Reserve,Miami placed Pinion (groin) on injured reserve Tuesday.,2026-12-09T01:12Z
 Josh Oliver,Minnesota Vikings,Injured Reserve,"Oliver (biceps) will have a follow-up meeting with a surgeon to determine whether he has progressed enough in his recovery to return by the end of the season, Kevin Seifert of ESPN.com reports.",2026-12-11T22:07Z
 Gavin Bartholomew,Minnesota Vikings,Out,"Vikings head coach Kevin O'Connell said Friday that Bartholomew will miss ""extended time"" with a knee injury, Alec Lewis of The Athletic reports.",2026-12-11T20:53Z
 Carson Wentz,Minnesota Vikings,Out,Wentz (coach's decision) is inactive as the Vikings' emergency No. 3 quarterback for Thursday's game at New England.,2026-12-11T00:35Z
@@ -178,7 +182,8 @@ Kyle Williams,New England Patriots,Out,"Williams is inactive for Thursday night'
 Drake Maye,New England Patriots,Out,inactive,2026-12-10T23:51Z
 Marcus Bryant,New England Patriots,Out,inactive,2026-12-10T23:51Z
 Channing Canada,New England Patriots,Out,inactive,2026-12-10T23:51Z
-Jalen Moreno-Cropper,New Orleans Saints,Out,out,2026-12-13T20:44Z
+Jalen Moreno-Cropper,New Orleans Saints,Out,out,2026-12-13T21:02Z
+Pete Werner,New Orleans Saints,Questionable,questionable,2026-12-13T20:57Z
 Bryce Lance,New Orleans Saints,Out,Lance (coach's decision) is inactive for Sunday's game against the Panthers.,2026-12-13T17:37Z
 Asim Richards,New Orleans Saints,Out,inactive,2026-12-13T16:38Z
 Nathan Shepherd,New Orleans Saints,Out,inactive,2026-12-13T16:38Z
@@ -238,7 +243,7 @@ Justin Skule,Tampa Bay Buccaneers,Out,inactive,2026-12-13T16:45Z
 DeMonte Capehart,Tampa Bay Buccaneers,Out,inactive,2026-12-13T16:45Z
 Chris Godwin Jr.,Tampa Bay Buccaneers,Out,"Godwin, who is listed as questionable for Sunday's game against the Ravens, is dealing with renewed soreness in his shoulder and may be inactive as a result, Jeremy Fowler of ESPN.com reports.",2026-12-13T15:15Z
 Kenny Gainwell,Tampa Bay Buccaneers,Injured Reserve,"Gainwell (shoulder) was placed on injured reserve by the Buccaneers on Thursday, Greg Auman of Fox Sports reports.",2026-12-02T21:06Z
-JC Latham,Tennessee Titans,Questionable,Latham (shoulder) is questionable to return to Sunday's game against the Lions.,2026-12-13T20:41Z
+JC Latham,Tennessee Titans,Questionable,Latham (shoulder) has been ruled out for the remainder of Sunday's game against the Lions.,2026-12-13T20:46Z
 Tony Adams,Tennessee Titans,Questionable,Adams (hand) is questionable to return to Sunday's game against the Lions.,2026-12-13T19:37Z
 Dorian Mausi,Tennessee Titans,Out,Mausi (illness) is inactive for Sunday's game against the Lions.,2026-12-13T17:49Z
 Corey Thornton,Tennessee Titans,Out,inactive,2026-12-13T16:46Z
