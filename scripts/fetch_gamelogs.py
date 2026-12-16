@@ -28,8 +28,10 @@ def pull_injuries(year):
     if not raw or len(raw) < 50:
         print("no injuries file for", year)
         return
-    Path(DATA / "injuries.csv").write_bytes(raw)
+    # One file per season so the prior-year pull can't overwrite the current one.
+    Path(DATA / f"injuries_{year}.csv").write_bytes(raw)
     print("injuries saved", year)
+    return raw
 
 def main():
     frames = []
@@ -42,8 +44,12 @@ def main():
     out = pd.concat(frames, ignore_index=True)
     out.to_csv(DATA / "gamelogs.csv", index=False)
     print("combined gamelogs", len(out))
-    pull_injuries(YEAR)
-    pull_injuries(YEAR - 1)
+    prev = pull_injuries(YEAR - 1)
+    cur = pull_injuries(YEAR)
+    # data/injuries.csv stays as the latest season for existing readers.
+    latest = cur or prev
+    if latest:
+        Path(DATA / "injuries.csv").write_bytes(latest)
 
 if __name__ == "__main__":
     main()

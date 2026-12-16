@@ -1,0 +1,44 @@
+name: Injuries
+
+# Own workflow so a news failure can't skip injuries.
+# Game windows (UTC): Thu night, Sun, Mon night -> every 15 min. Otherwise hourly.
+on:
+  schedule:
+    - cron: "*/15 0-5 * * 1,2,5"     # Thu/Sun/Mon night games (UTC Fri/Mon/Tue 00-05)
+    - cron: "*/15 13-23 * * 0"       # Sunday 7am-6pm CT
+    - cron: "*/15 20-23 * * 1,4"     # Mon/Thu evening pre-game
+    - cron: "7 * * * *"              # hourly otherwise
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: injuries
+  cancel-in-progress: false
+
+jobs:
+  injuries:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Fetch current injuries (ESPN + nflverse backup)
+        run: python scripts/fetch_current_injuries.py
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/current_injuries.csv
+          if git diff --cached --quiet; then echo "No changes"; exit 0; fi
+          git commit -m "injuries refresh $(date -u +%F-%H%M)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main || { git rebase --abort || true; git pull --rebase -X theirs origin main || true; }
+            if git push origin HEAD:main; then exit 0; fi
+            echo "Push rejected, retry $i"; sleep $((i * 4))
+          done
+          exit 1
