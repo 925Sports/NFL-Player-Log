@@ -31,6 +31,7 @@ Darren Waller,Carolina Panthers,Questionable,questionable,2026-12-15T12:03Z
 Patrick Jones II,Carolina Panthers,Questionable,questionable,2026-12-15T12:03Z
 Jaycee Horn,Carolina Panthers,Injured Reserve,"Panthers coach Dave Canales said Monday that Horn (quadriceps) will return to practice this week, Mike Kaye of ESPN.com reports.",2026-12-14T20:44Z
 Ikem Ekwonu,Carolina Panthers,Out,"The Panthers didn't activate Ekwonu (knee) from the reserve/PUP list Saturday, per the NFL's transaction log.",2026-12-13T01:41Z
+Hayden Large,Chicago Bears,Injured Reserve,Large (abdomen) was estimated to be a full participant at the Bears' walkthrough practice Tuesday.,2026-12-16T01:13Z
 Clark Phillips III,Chicago Bears,Questionable,Phillips (knee) did not participate in Tuesday's walkthrough practice.,2026-12-16T01:05Z
 Austin Booker,Chicago Bears,Questionable,Booker (oblique) was estimated as a DNP on Tuesday's injury report.,2026-12-16T00:59Z
 Ozzy Trapilo,Chicago Bears,Questionable,questionable,2026-12-16T00:37Z
@@ -38,7 +39,6 @@ Stephen Carlson,Chicago Bears,Injured Reserve,"The Bears placed Carlson (knee) o
 Devin Bush,Chicago Bears,Injured Reserve,"The Bears placed Bush (knee) on injured reserve Tuesday, Larry Mayer of the Bears' official site reports.",2026-12-15T22:18Z
 Colston Loveland,Chicago Bears,Out,"Bears head coach Ben Johnson said Tuesday that Loveland (knee) won't practice this week, Courtney Cronin of ESPN.com reports.",2026-12-15T19:44Z
 Cam Lewis,Chicago Bears,Doubtful,"Lewis is considered week-to-week with a high-ankle sprain, Jeremy Fowler of ESPN.com reports.",2026-12-14T20:32Z
-Hayden Large,Chicago Bears,Injured Reserve,Large (abdomen) has been downgraded from questionable to out ahead of Sunday's game in Miami.,2026-12-12T20:18Z
 Josh Blackwell,Chicago Bears,Injured Reserve,The Bears placed Blackwell (ankle) on injured reserve Friday.,2026-12-12T01:22Z
 Quinshon Judkins,Cleveland Browns,Questionable,questionable,2026-12-15T12:03Z
 Denzel Boston,Cleveland Browns,Questionable,"Boston (concussion) has been ruled out for the remainder of Sunday's game against the Falcons, Kelsey Russo of The Athletic reports.",2026-12-13T19:23Z
@@ -97,13 +97,13 @@ JJ Pegues,Las Vegas Raiders,Questionable,questionable,2026-12-15T12:03Z
 Darrell Luter Jr.,Las Vegas Raiders,Questionable,questionable,2026-12-15T12:03Z
 Spencer Burford,Las Vegas Raiders,Questionable,"Burford has entered the NFL's concussion protocol following Sunday's loss to the Chargers, Ryan McFadden of ESPN.com reports.",2026-12-15T01:10Z
 Jack Bech,Las Vegas Raiders,Questionable,"Bech suffered a concussion during Sunday's 41-18 loss to the Chargers, Sam Warren of The Athletic reports.",2026-12-14T00:32Z
+Kimani Vidal,Los Angeles Chargers,Doubtful,Vidal (knee) did not participate at the Chargers' practice Tuesday.,2026-12-16T01:20Z
+David Njoku,Los Angeles Chargers,Questionable,Njoku (shoulder) was a limited participant in Tuesday's practice.,2026-12-16T01:19Z
+Tre' Harris,Los Angeles Chargers,Questionable,Harris (back) was a limited participant in Tuesday's practice.,2026-12-16T01:14Z
 Scott Matlock,Los Angeles Chargers,Questionable,questionable,2026-12-16T01:00Z
-Kimani Vidal,Los Angeles Chargers,Doubtful,"Vidal (knee) isn't participating in Tuesday's practice, Alex Insdorf of BoltBeat.com reports.",2026-12-15T22:39Z
 Daiyan Henley,Los Angeles Chargers,Questionable,questionable,2026-12-15T12:03Z
 Denzel Perryman,Los Angeles Chargers,Injured Reserve,The Chargers placed Perryman (undisclosed) on injured reserve Monday.,2026-12-15T01:58Z
 Derwin James Jr.,Los Angeles Chargers,Injured Reserve,James (hamstring) was designated to return from injured reserve Monday.,2026-12-15T00:15Z
-David Njoku,Los Angeles Chargers,Questionable,The Chargers listed Njoku (shoulder) as a limited participant for Monday's walkthrough.,2026-12-14T22:12Z
-Tre' Harris,Los Angeles Chargers,Questionable,The Chargers listed Harris (back) as a limited participant in Monday's walkthrough.,2026-12-14T22:08Z
 Travis Burke,Los Angeles Chargers,Questionable,questionable,2026-12-14T22:01Z
 Omar Speights,Los Angeles Rams,Doubtful,doubtful,2026-12-15T12:03Z
 Josh Wallace,Los Angeles Rams,Questionable,questionable,2026-12-15T12:03Z
@@ -141,8 +141,9 @@ Jevon Holland,New York Giants,Questionable,"Holland said Sunday that he's workin
 Darnell Mooney,New York Giants,Questionable,"Mooney is scheduled to undergo further testing Monday after sustaining a knee injury in Sunday's 38-10 loss to the Seahawks, Art Stapleton of The Bergen Record reports.",2026-12-14T15:58Z
 Chauncey Golston,New York Giants,Injured Reserve,"Golston was ruled out for the season after sustaining a neck injury in the Giants' Week 4 win over the Cardinals, Jordan Raanan of ESPN.com reports.",2026-12-13T20:00Z
 Jaxson Dart,New York Giants,Injured Reserve,"Giants head coach John Harbaugh said Friday that it would ""be a stretch"" for Dart (knee) to return for the playoffs, Dan Duggan of The Athletic reports.",2026-12-11T22:03Z
-Blake Freeland,New York Jets,Injured Reserve,ir,2026-12-15T21:12Z
+Blake Freeland,New York Jets,Injured Reserve,"The Jets placed Freeland (back) on injured reserve Tuesday, Eric Allen of the team's official site reports.",2026-12-16T01:31Z
 Anez Cooper,New York Jets,Injured Reserve,The Jets didn't activate Cooper (shoulder) from injured reserve Saturday.,2026-12-13T00:41Z
+Dallas Goedert,Philadelphia Eagles,Questionable,Goedert (shoulder) was deemed a limited participant in Tuesday's practice walkthrough.,2026-12-16T01:10Z
 Jonathan Jones,Philadelphia Eagles,Questionable,Jones (ankle) was estimated as a limited practice participant on Tuesday's injury report.,2026-12-16T00:56Z
 Jalen Carter,Philadelphia Eagles,Questionable,Carter (neck) was estimated as a limited practice participant on Tuesday's injury report.,2026-12-16T00:51Z
 Jeremiah Trotter Jr.,Philadelphia Eagles,Questionable,Trotter (concussion) was listed as a limited participant at the Eagles' walkthrough practice Tuesday.,2026-12-16T00:49Z
@@ -153,7 +154,6 @@ Drew Kendall,Philadelphia Eagles,Questionable,questionable,2026-12-16T00:24Z
 Jalyx Hunt,Philadelphia Eagles,Injured Reserve,The Eagles placed Hunt (hand) on injured reserve Tuesday.,2026-12-16T00:16Z
 Jonathan Greenard,Philadelphia Eagles,Injured Reserve,Greenard (ankle) was placed on injured reserve by the Eagles on Tuesday.,2026-12-16T00:10Z
 Kelee Ringo,Philadelphia Eagles,Questionable,questionable,2026-12-15T12:03Z
-Dallas Goedert,Philadelphia Eagles,Doubtful,doubtful,2026-12-15T12:03Z
 Michael Carter II,Philadelphia Eagles,Questionable,"Carter (ribs) has been ruled out for the remainder of Sunday's game against the Colts, Dave Zangaro of NBC Sports Philadelphia reports.",2026-12-13T20:09Z
 Jack Sawyer,Pittsburgh Steelers,Questionable,questionable,2026-12-15T12:03Z
 Brandin Echols,Pittsburgh Steelers,Questionable,questionable,2026-12-15T12:03Z
