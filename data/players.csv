@@ -52,7 +52,7 @@ espn_id,gsis_id,sleeper_id,pfr_id,yahoo_id,rotowire_id,full_name,first_name,last
 17378,00-0031156,,OttxTy00,,,Tyler Ott,Tyler,Ott,LS,LS,WAS,69,ACT,Active,12,Harvard,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qlrzepni32ykh7rjkdcy",2026
 17427,00-0031203,2020,SantCa01,28227,9633,Cairo Santos,Cairo,Santos,K,K,CHI,8,ACT,Active,12,Tulane,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vtk4cn0bfnqv0cnh79an",2026
 16733,00-0031235,2078,BeckOd00,27540,9255,Odell Beckham Jr.,Odell,Beckham,WR,WR,MIN,9,DEV,Practice Squad,12,LSU,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ffmalg3wr7lwnsz59i7v",2026
-16731,00-0031236,2197,CookBr00,27548,9260,Brandin Cooks,Brandin,Cooks,WR,WR,SF,84,ACT,Active,12,Oregon State,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ll2yngutrbgdrjop5kp8",2026
+16731,00-0031236,2197,CookBr00,27548,9260,Brandin Cooks,Brandin,Cooks,WR,WR,SF,84,INA,Inactive,12,Oregon State,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ll2yngutrbgdrjop5kp8",2026
 16728,00-0031237,2152,BridTe00,27560,9245,Teddy Bridgewater,Theodore,Bridgewater,QB,QB,DET,5,RET,Retired,12,Louisville,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vwtggtoroccnjv3h0niq",2026
 16837,00-0031270,2033,HarrSh00,27763,9785,Shelby Harris,Shelby,Harris,DL,DT,NYG,93,ACT,Active,12,Illinois State; Wisconsin,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wrvovblsvupxj1bxv4xf",2026
 16713,00-0031279,,MattJa00,,,Jake Matthews,Jacob,Matthews,OL,T,ATL,70,ACT,Active,12,Texas A&M,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cwgpafrmgfydri6xmwxt",2026
@@ -319,7 +319,7 @@ espn_id,gsis_id,sleeper_id,pfr_id,yahoo_id,rotowire_id,full_name,first_name,last
 3122797,00-0034780,5048,YiadIs00,31069,12778,Isaac Yiadom,Isaac,Yiadom,DB,CB,CHI,16,ACT,Active,8,Boston College,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/l0aghmu7qiijou8e1aiv",2026
 3117255,00-0034782,5049,PhilHa00,31066,12551,Harrison Phillips,Harrison,Phillips,DL,DT,NYJ,97,ACT,Active,8,Stanford,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/znophhdzukalwuwsx6vx",2026
 3925345,00-0034789,4963,FitzMi00,30981,12624,Minkah Fitzpatrick,Minkah,Fitzpatrick,DB,FS,NYJ,29,ACT,Active,8,Alabama,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/orrzxxpgzzvt03i4dcrw",2026
-3691739,00-0034790,4971,JameDe00,30987,12464,Derwin James,Derwin,James,DB,SS,LAC,3,RES,Reserve/IR,8,Florida State,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/z9au0ajgcwoeozfdu0ec",2026
+3691739,00-0034790,4971,JameDe00,30987,12464,Derwin James,Derwin,James,DB,SS,LAC,3,ACT,Active,8,Florida State,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/z9au0ajgcwoeozfdu0ec",2026
 3124679,00-0034794,5119,SandJa00,31199,13007,Jason Sanders,Jason,Sanders,K,K,NYJ,19,ACT,Active,8,New Mexico,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t8xrcrcuttghirqbc1bu",2026
 3916387,00-0034796,4881,JackLa00,31002,12561,Lamar Jackson,Lamar,Jackson,QB,QB,BAL,8,RES,Reserve/IR,8,Louisville,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/eno6s5qzl9grbfbfwhoa",2026
 3052897,00-0034798,5008,SmytDu00,31093,12807,Durham Smythe,Durham,Smythe,TE,TE,BAL,80,RES,Reserve/IR,8,Notre Dame,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pwcuy1ntmris98x8xmxi",2026
@@ -372,7 +372,7 @@ espn_id,gsis_id,sleeper_id,pfr_id,yahoo_id,rotowire_id,full_name,first_name,last
 4249030,00-0035045,6453,MontDJ01,32283,14129,D.J. Montgomery,Dewery,Montgomery,WR,WR,IND,3,RES,Reserve/IR,7,Austin Peay; Holmes County JC,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tpo0g9pqvia4lh2noq33",2026
 3129307,00-0035062,,MustSa01,,,Sam Mustipher,Samuel,Mustipher,OL,C,JAX,69,RES,Reserve/IR,7,Notre Dame,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ghiqo5rhzli500a8unry",2026
 4422407,00-0035073,6467,HarrJo05,32254,14144,Jonathan Harris,Jonathan,Harris,DL,DE,MIN,93,CUT,Cut,7,Lindenwood,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cp345mijudr0kvwiesbu",2026
-3886812,00-0035100,6111,BrowJa08,32138,13504,Jake Browning,Jake,Browning,QB,QB,LAC,13,ACT,Active,7,Washington,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/isw3v1hnu2vogyayxlmy",2026
+3886812,00-0035100,6111,BrowJa08,32138,13504,Jake Browning,Jake,Browning,QB,QB,LAC,13,INA,Inactive,7,Washington,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/isw3v1hnu2vogyayxlmy",2026
 3863820,00-0035112,,MekaPa00,,,Patrick Mekari,Patrick,Mekari,OL,G,JAX,65,ACT,Active,7,California,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zexcgdqu1lea3ecum5vl",2026
 4422336,00-0035118,6461,OrzeMa00,32306,14127,Matthew Orzech,Matt,Orzech,LS,LS,GB,42,ACT,Active,7,Azusa Pacific,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kfuljmbcfkwx1quqoklv",2026
 3917668,00-0035125,6109,IngoAl01,32344,13806,Alec Ingold,Alec,Ingold,RB,FB,LAC,30,RES,Reserve/IR,7,Wisconsin,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/saqgxmq3xrr68byket0r",2026
@@ -620,7 +620,7 @@ espn_id,gsis_id,sleeper_id,pfr_id,yahoo_id,rotowire_id,full_name,first_name,last
 4259181,00-0036337,6858,LyncJa00,32800,14499,James Lynch,James,Lynch,DL,DE,CHI,97,ACT,Active,6,Baylor,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qs3ngnzqgcc4tpz5clh5",2026
 4038946,00-0036338,6941,DyexTr00,32802,14740,Troy Dye,Troy,Dye,LB,ILB,LAC,43,ACT,Active,6,Oregon,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gfdhupqzscbwdyhvowq4",2026
 3917599,00-0036339,,DotsKe00,,,Kevin Dotson,Kevin,Dotson,OL,G,LA,69,ACT,Active,6,Louisiana-Lafayette,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bpsw4ieqbgop8jnqalw9",2026
-4039029,00-0036341,6864,KareKh00,32817,14684,Khalid Kareem,Khalid,Kareem,DL,DE,SF,47,ACT,Active,6,Notre Dame,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nwpg39gki6cqnwtl2s39",2026
+4039029,00-0036341,6864,KareKh00,32817,14684,Khalid Kareem,Khalid,Kareem,DL,DE,SF,47,INA,Inactive,6,Notre Dame,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/nwpg39gki6cqnwtl2s39",2026
 3916566,00-0036345,7066,OsboKJ00,32846,14641,K.J. Osborn,K.J.,Osborn,WR,WR,TEN,8,DEV,Practice Squad,6,Miami; Buffalo,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ytgf9lftpnc3hqg81vhj",2026
 3930270,00-0036347,,BranBl00,,,Blake Brandel,Blake,Brandel,OL,C,MIN,64,ACT,Active,6,Oregon State,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/odagwbftgcrgwjdful8y",2026
 4046537,00-0036348,6901,MeteJo00,32875,14479,Josh Metellus,Joshua,Metellus,DB,SS,MIN,44,ACT,Active,6,Michigan,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gmb2ahv4eq0jphammw2h",2026
@@ -693,7 +693,7 @@ espn_id,gsis_id,sleeper_id,pfr_id,yahoo_id,rotowire_id,full_name,first_name,last
 4043041,00-0036557,,MoorJa04,,,Jaylon Moore,Jaylon,Moore,OL,T,KC,77,ACT,Active,5,Western Michigan,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cpsudx7fxgxdjmtfvahj",2026
 4241995,00-0036559,7830,WadeSh00,33548,15193,Shaun Wade,Shaun,Wade,DB,CB,PHI,30,DEV,Practice Squad,5,Ohio State,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pqt6kpecarjlibgm23g6",2026
 4243332,00-0036561,7824,TaylKe03,33554,15486,Keith Taylor,Keith,Taylor,DB,CB,JAX,32,DEV,Practice Squad,5,Washington,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dag6regaijwshj8f1uyn",2026
-4242488,00-0036563,7819,LenoDe00,33560,15192,Deommodore Lenoir,Deommodore,Lenoir,DB,CB,SF,2,ACT,Active,5,Oregon,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ozfx4033owzfliip24v2",2026
+4242488,00-0036563,7819,LenoDe00,33560,15192,Deommodore Lenoir,Deommodore,Lenoir,DB,CB,SF,2,INA,Inactive,5,Oregon,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ozfx4033owzfliip24v2",2026
 4360853,00-0036564,7811,HufaTa00,33568,15317,Talanoa Hufanga,Sione Leti,Hufanga,DB,SS,DEN,9,ACT,Active,5,USC,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/i1jjyltv64sihzzrr04t",2026
 4241555,00-0036567,7561,MitcEl00,33582,15379,Elijah Mitchell,Elijah,Mitchell,RB,RB,PHI,49,CUT,Cut,5,Louisiana-Lafayette,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gqupeqvrzpqeubx6p04o",2026
 4040805,00-0036568,7799,LopeRo00,33583,15610,Roy Lopez,Roy,Lopez,DL,NT,ARI,51,ACT,Active,5,Arizona,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xpaoovz7dmco8nzhtxh4",2026
@@ -1180,7 +1180,7 @@ espn_id,gsis_id,sleeper_id,pfr_id,yahoo_id,rotowire_id,full_name,first_name,last
 4243545,00-0038360,,WardAl00,,,Alex Ward,Alex,Ward,LS,LS,LV,47,ACT,Active,3,UCF,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/libjdgzvuq7q57noway9",2026
 4361651,00-0038366,,InglTa00,,17474,Tanner Ingle,Tanner,Ingle,DB,SS,LA,34,DEV,Practice Squad,3,N.C. State,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vzeuylllstdp5udwxgzq",2026
 4371731,00-0038368,11150,JohnQu01,,17344,Quindell Johnson,Quindell,Johnson,DB,SS,WAS,40,CUT,Cut,3,Memphis,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uga90lawcfxjcqna7opb",2026
-4427695,00-0038381,10976,BluxKy00,40187,16958,Kyu Blu Kelly,Kyu Blu,Kelly,DB,CB,LAC,38,ACT,Active,3,Stanford,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jmwlrbcsuzckrohnwgdu",2026
+4427695,00-0038381,10976,BluxKy00,40187,16958,Kyu Blu Kelly,Kyu Blu,Kelly,DB,CB,LAC,38,INA,Inactive,3,Stanford,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jmwlrbcsuzckrohnwgdu",2026
 4243220,00-0038383,,VorhAn00,,,Andrew Vorhees,Andrew,Vorhees,OL,G,ATL,74,ACT,Active,3,USC,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/svbcpu80smbthhzqxvnx",2026
 4685759,00-0038386,10888,CartJa05,40035,16865,Jalen Carter,Jalen,Carter,DL,DT,PHI,98,ACT,Active,3,Georgia,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lzctlmzr184bc1mix5qs",2026
 4567224,00-0038387,10952,WoodCo01,40132,17180,Colby Wooden,Colby,Wooden,DL,DT,NO,50,ACT,Active,3,Auburn,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/h0afdfwuynhrlzwlj9ua",2026
@@ -1252,7 +1252,7 @@ espn_id,gsis_id,sleeper_id,pfr_id,yahoo_id,rotowire_id,full_name,first_name,last
 4240858,00-0038550,9998,HookHe00,40096,16905,Hendon Hooker,Hendon,Hooker,QB,QB,TEN,16,DEV,Practice Squad,3,Tennessee; Virginia Tech,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uxc09aqi0jnsqierdiub",2026
 4599739,00-0038551,9757,MillKe01,40108,16898,Kendre Miller,Kendre,Miller,RB,RB,DAL,31,DEV,Practice Squad,3,TCU,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ugutum81zflympu9jlv1",2026
 4382401,00-0038552,10930,MossRi00,40112,17104,Riley Moss,Riley,Moss,DB,CB,DEN,21,ACT,Active,3,Iowa,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/o8jxuxi7vqa9kxt0rawn",2026
-4241597,00-0038553,10914,HenlDa00,40113,16948,Daiyan Henley,Daiyan,Henley,LB,ILB,LAC,0,ACT,Active,3,Washington State; Nevada,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jl1rn08ci17wub2xok8a",2026
+4241597,00-0038553,10914,HenlDa00,40113,16948,Daiyan Henley,Daiyan,Henley,LB,ILB,LAC,0,INA,Inactive,3,Washington State; Nevada,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jl1rn08ci17wub2xok8a",2026
 4693644,00-0038554,10936,BrowJi01,40106,17199,Ji'Ayir Brown,Ji'Ayir,Brown,DB,SS,SF,27,ACT,Active,3,Penn State; Lackawanna JC,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gmgewszcsvxdb63dmqby",2026
 4429013,00-0038555,9225,BigsTa00,40095,16705,Tank Bigsby,Cartavious,Bigsby,RB,RB,PHI,8,ACT,Active,3,Auburn,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vfkdjfpiyrcuzahrmfvn",2026
 4362088,00-0038556,10933,OverDe00,40099,16940,DeMarvion Overshown,DeMarvion,Overshown,LB,ILB,DAL,0,ACT,Active,3,Texas,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/dxo0ebmthyvvgwfqqbbj",2026
@@ -1376,7 +1376,7 @@ espn_id,gsis_id,sleeper_id,pfr_id,yahoo_id,rotowire_id,full_name,first_name,last
 4689674,00-0038788,11440,GreeAr01,,17360,Art Green,Art,Green,DB,CB,SF,23,DEV,Practice Squad,3,Houston,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yzw5rqxkwzaie0emohhy",2026
 4714157,00-0038791,11441,IncoTh00,40698,17101,Thomas Incoom,Thomas,Incoom,LB,OLB,CAR,48,ACT,Active,3,Central Michigan; Valdosta State,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rcrh2zr9mxex16czv1eo",2026
 4250935,00-0038792,,JacoDe00,,,Demontrey Jacobs,Demontrey,Jacobs,OL,T,ARI,67,DEV,Practice Squad,3,South Florida Community College; Grambling State,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bokzqx8xmgb9dwylrz0i",2026
-4722893,00-0038794,11439,McLaJa00,40696,17319,Jaleel McLaughlin,Jaleel,McLaughlin,RB,RB,LAC,42,ACT,Active,3,Youngstown State,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fqxfibzrwgg3xutf71fx",2026
+4722893,00-0038794,11439,McLaJa00,40696,17319,Jaleel McLaughlin,Jaleel,McLaughlin,RB,RB,LAC,42,CUT,Cut,3,Youngstown State,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fqxfibzrwgg3xutf71fx",2026
 4361421,00-0038795,11436,MustPJ00,40693,17175,PJ Mustipher,P.J.,Mustipher,DL,NT,NYG,90,DEV,Practice Squad,3,Penn State,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/i4ezo2duizbzysd8gmpv",2026
 4240551,00-0038796,,PalcAl00,,,Alex Palczewski,Alex,Palczewski,OL,T,DEN,63,ACT,Active,3,Illinois,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tiyl83okzrfi50hqyzid",2026
 4887558,00-0038797,11435,WilsEm00,40707,17593,Emanuel Wilson,Emanuel,Wilson,RB,RB,SEA,23,ACT,Active,3,Fort Valley State College,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uorruvczsxzvffpbxu8z",2026
@@ -1597,7 +1597,7 @@ espn_id,gsis_id,sleeper_id,pfr_id,yahoo_id,rotowire_id,full_name,first_name,last
 5209589,00-0039362,,ManuGi00,,,Giovanni Manu,Giovanni,Manu,OL,T,DET,59,RES,Reserve/IR,2,University of British Columbia,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cjakbqctg8tjtt0lfgh2",2026
 4372561,00-0039363,11651,GuerIs00,40998,17947,Isaac Guerendo,Isaac,Guerendo,RB,RB,SF,31,RES,Reserve/IR,2,Louisville; Wisconsin,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uy1bdu0dokosyzl4ohmi",2026
 4912274,00-0039364,11729,VakiSi00,41006,17760,Sione Vaki,Sione,Vaki,RB,RB,DET,33,ACT,Active,2,Utah,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/abqcluf2gbejhiyjjtoz",2026
-4575665,00-0039365,11616,CowiJa00,40996,17008,Jacob Cowing,Jacob,Cowing,WR,WR,SF,4,ACT,Active,2,Arizona; Texas-El Paso,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uarciagmnzmyzs102dv6",2026
+4575665,00-0039365,11616,CowiJa00,40996,17008,Jacob Cowing,Jacob,Cowing,WR,WR,SF,4,INA,Inactive,2,Arizona; Texas-El Paso,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uarciagmnzmyzs102dv6",2026
 4432571,00-0039366,11779,StilTa00,,17936,Tarheeb Still,Tarheeb,Still,DB,CB,LAC,4,ACT,Active,2,Maryland,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q1y35mhd4laqikbiuq5e",2026
 4568617,00-0039368,11778,MageJo00,,17882,Jordan Magee,Jordan,Magee,LB,ILB,WAS,58,ACT,Active,2,Temple,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/smdokbnjckcbpc9yfxwt",2026
 4427404,00-0039369,11749,HartCa00,,17843,Cam Hart,Cam,Hart,DB,CB,LAC,20,ACT,Active,2,Notre Dame,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/khd8lmp7idmluahgvk3u",2026
@@ -1621,7 +1621,7 @@ espn_id,gsis_id,sleeper_id,pfr_id,yahoo_id,rotowire_id,full_name,first_name,last
 4566088,00-0039388,11747,FordJa02,,17864,Jaylan Ford,Jaylan,Ford,LB,ILB,NO,53,ACT,Active,2,Texas,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/opp2bx0oqgzh4cnim9zy",2026
 4569474,00-0039389,11811,LeexLo00,,17935,Logan Lee,Logan,Lee,DL,DT,PIT,91,RES,Reserve/IR,2,Iowa,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/py0b0ngp7hcrt4asr9fr",2026
 4875079,00-0039390,11809,DialMa00,,17984,Marcellas Dial Jr.,Marcellas,Dial,DB,CB,MIA,24,ACT,Active,2,South Carolina; Georgia Military,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/sd19tsaalr9tvdakispn",2026
-4430968,00-0039391,11647,VidaKi00,41052,17821,Kimani Vidal,Kimani,Vidal,RB,RB,LAC,28,ACT,Active,2,Troy,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tqdctdun0bv60d5ziwtl",2026
+4430968,00-0039391,11647,VidaKi00,41052,17821,Kimani Vidal,Kimani,Vidal,RB,RB,LAC,28,INA,Inactive,2,Troy,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tqdctdun0bv60d5ziwtl",2026
 4427575,00-0039392,11808,JackJh00,41065,17972,Jha'Quan Jackson,Jha'quan,Jackson,WR,WR,TB,39,CUT,Cut,2,Tulane,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xzqucxk9wawtcmyocqr9",2026
 4428796,00-0039394,11806,WashCa01,41074,18044,Casey Washington,Casey,Washington,WR,WR,CAR,85,DEV,Practice Squad,2,Illinois,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ws0dpx1zoxskllcj5u9x",2026
 4427479,00-0039395,11805,HillJa02,,18059,Jamal Hill,Jamal,Hill,LB,OLB,ATL,45,ACT,Active,2,Oregon,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/c3votm6qjpc1vbxvxuv4",2026
@@ -1831,7 +1831,7 @@ espn_id,gsis_id,sleeper_id,pfr_id,yahoo_id,rotowire_id,full_name,first_name,last
 4683553,00-0039840,11760,BookAu00,,17839,Austin Booker,Austin,Booker,DL,DE,CHI,94,ACT,Active,2,Kansas; Minnesota,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/acnzo62lzoif48nax5s9",2026
 4682618,00-0039841,11678,DeJeCo00,,17705,Cooper DeJean,Cooper,DeJean,DB,CB,PHI,33,ACT,Active,2,Iowa,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/aifrssmqxtoiydq9r1uo",2026
 5209093,00-0039842,,JerrMi00,,,Michael Jerrell,Michael,Jerrell,OL,T,ATL,72,RES,Reserve/IR,2,Findlay,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jlx2lcxznqcfy6qdrlko",2026
-4379769,00-0039843,,IsmaQa01,,18407,Qadir Ismail,Qadir,Ismail,TE,TE,CHI,80,ACT,Active,2,Samford; Villanova,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/twyopxrjsmlmp0xg0gfi",2026
+4379769,00-0039843,12267,IsmaQa01,,18407,Qadir Ismail,Qadir,Ismail,TE,TE,CHI,80,ACT,Active,2,Samford; Villanova,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/twyopxrjsmlmp0xg0gfi",2026
 4431595,00-0039844,,SuamKi00,,,Kingsley Suamataia,Kingsley,Suamataia,OL,G,KC,76,ACT,Active,2,BYU; Oregon,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qsrtrpvdbnrhjgoqck5x",2026
 4428522,00-0039846,11705,SmitTy05,,17770,Tykee Smith,Tykee,Smith,DB,SS,TB,23,ACT,Active,2,Georgia; West Virginia,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/thib1riuixa3whhe6ohv",2026
 4429148,00-0039847,11597,JohnTh00,41003,17021,Theo Johnson,Theodore,Johnson,TE,TE,NYG,84,ACT,Active,2,Penn State,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fv2jbzlocr1o3ahkru43",2026
@@ -1950,7 +1950,7 @@ espn_id,gsis_id,sleeper_id,pfr_id,yahoo_id,rotowire_id,full_name,first_name,last
 4605491,00-0040061,,OTooCo00,,18971,Connor O'Toole,Connor,O'Toole,LB,OLB,SEA,57,ACT,Active,1,Utah,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fvrgej9ifncdq5ywexos",2026
 4686447,00-0040063,,SingJR00,,,J.R. Singleton,J.R.,Singleton,DL,DT,KC,98,DEV,Practice Squad,1,Iowa State,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/xj6kwzkuejml3io1x4qe",2026
 4428657,00-0040064,,ThomWy00,,,Wy'Kevious Thomas,Wy'Kevious,Thomas,DL,NT,SEA,69,CUT,Cut,1,South Alabama,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oze4dwftg5cerptvolzb",2026
-4574105,00-0040065,,WaxtIs00,,18613,Isas Waxter,Isas,Waxter,DB,CB,LAC,37,ACT,Active,1,Villanova,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t95edoropxwx1zlmwt9m",2026
+4574105,00-0040065,,WaxtIs00,,18613,Isas Waxter,Isas,Waxter,DB,CB,LAC,37,INA,Inactive,1,Villanova,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/t95edoropxwx1zlmwt9m",2026
 4685637,00-0040066,13130,WoodJa02,,18726,Jackson Woodard,Jackson,Woodard,LB,MLB,MIA,42,ACT,Active,1,UNLV; Arkansas,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pkho5nxhuraes4z5dqmi",2026
 4428943,00-0040067,13047,WrigJa05,,18864,Jacardia Wright,Jacardia,Wright,RB,RB,SEA,31,DEV,Practice Squad,1,Missouri State; Kansas State,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tp3d97gujpw7fkvn7gno",2026
 4685736,00-0040068,,JoneEm02,,,Emery Jones Jr.,Emery,Jones,OL,G,BAL,51,ACT,Active,1,LSU,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/bteu559usxxvvs2duvvv",2026
@@ -2225,7 +2225,7 @@ espn_id,gsis_id,sleeper_id,pfr_id,yahoo_id,rotowire_id,full_name,first_name,last
 4432772,00-0040457,,,,,Jermaine Terry,Jermaine,Terry,TE,TE,CLE,85,CUT,Cut,1,,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ftxn0lo1wuw7cw4jbqmr",2026
 4431077,00-0040458,,EdwaTe01,,18843,TeRah Edwards,TeRah,Edwards,DL,DT,CAR,93,ACT,Active,1,Illinois; Northwestern,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kmlrbebwbksnogrboyo0",2026
 4431467,00-0040460,12835,WaxxMa00,,18855,Marlowe Wax,Marlowe,Wax,LB,ILB,LAC,58,ACT,Active,1,Syracuse,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jolfhevlffwbwy6xbmu3",2026
-4433830,00-0040461,12803,GrimLu00,,18838,Luke Grimm,Luke,Grimm,WR,WR,LAC,87,DEV,Practice Squad,1,Kansas,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/msl5b0uckldeci4bztpl",2026
+4433830,00-0040461,12803,GrimLu00,,18838,Luke Grimm,Luke,Grimm,WR,WR,LAC,87,ACT,Active,1,Kansas,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/msl5b0uckldeci4bztpl",2026
 4429020,00-0040464,12773,UiagDJ00,,18448,DJ Uiagalelei,David,Uiagalelei,QB,QB,LAC,7,ACT,Active,1,Florida State; Oregon State; Clemson,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uxkbvrw5eu41udzsesnu",2026
 4601080,00-0040466,12472,SandRa00,,18526,Raheim Sanders,Raheim,Sanders,RB,RB,CLE,23,ACT,Active,1,South Carolina; Arkansas,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ctackzywfc6vahyqwo4f",2026
 4430114,00-0040467,,KaltJo00,,,Josh Kaltenberger,Josh,Kaltenberger,OL,C,LAC,68,DEV,Practice Squad,1,Maryland; Purdue,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yrqrzkdqrkcftqx9f581",2026
@@ -2303,7 +2303,7 @@ espn_id,gsis_id,sleeper_id,pfr_id,yahoo_id,rotowire_id,full_name,first_name,last
 4685279,00-0040586,12457,BlueJa01,,18499,Jaydon Blue,Jaydon,Blue,RB,RB,NO,30,DEV,Practice Squad,1,Texas,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/unb7f3lnt0ggohvovjpw",2026
 4567802,00-0040587,,KendDr00,,,Drew Kendall,Andrew,Kendall,OL,C,PHI,66,ACT,Active,1,Boston College,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/l9iy9p3yufggrfo1zojz",2026
 4602943,00-0040588,12659,PaulCh01,,18493,Pooh Paul Jr.,Chris,Paul,LB,ILB,SEA,49,CUT,Cut,1,Mississippi,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/psmpytneuttddqhfswhj",2026
-4430431,00-0040589,12477,RourKu01,,18565,Kurtis Rourke,Kurtis,Rourke,QB,QB,SF,14,ACT,Active,1,Indiana,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rq4swf5c2ar45ljuc0w2",2026
+4430431,00-0040589,12477,RourKu01,,18565,Kurtis Rourke,Kurtis,Rourke,QB,QB,SF,14,INA,Inactive,1,Indiana,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rq4swf5c2ar45ljuc0w2",2026
 4710855,00-0040590,12718,MumpKo00,,17081,Konata Mumpfield,Konata,Mumpfield,WR,WR,LA,4,ACT,Active,1,Pittsburgh; Akron,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/cehkowkvb4aujslmppbj",2026
 4880087,00-0040593,,ButlMe00,,,Mehki Butler,Mehki,Butler,OL,G,NE,63,CUT,Cut,1,Arkansas State; Iowa Western CC,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ybglujklleo4mjd4wio9",2026
 4430211,00-0040594,,MuhaJa01,,,Jamil Muhammad,Jamil,Muhammad,DL,DE,CLE,67,CUT,Cut,1,USC; Georgia State; Vanderbilt,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wbzfffhzpxeqllass1cq",2026
@@ -2348,7 +2348,7 @@ espn_id,gsis_id,sleeper_id,pfr_id,yahoo_id,rotowire_id,full_name,first_name,last
 4570033,00-0040654,13215,KroeKa00,,19186,Kai Kroeger,Kai,Kroeger,P,P,HOU,38,ACT,Active,1,South Carolina,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ja9ogixuptmwr0x89f0m",2026
 4712462,00-0040655,,CoopKe00,,19187,Keith Cooper Jr.,Keith,Cooper,DL,DT,MIA,97,ACT,Active,1,Houston; Tulane,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yvl5i4avtjuasu2lom87",2026
 4565358,00-0040656,13217,DekkHu00,,18809,Hunter Dekkers,Hunter,Dekkers,QB,QB,NO,13,CUT,Cut,1,Iowa Western CC; Iowa State,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/fcuzrfcbmtqlxksgmg7i",2026
-4433904,00-0040658,,RuckKa00,,,Kaimon Rucker,Kaimon,Rucker,LB,OLB,BAL,56,DEV,Practice Squad,1,North Carolina,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ayai0zgfxwglyzrjkmmx",2026
+4433904,00-0040658,13214,RuckKa00,,18679,Kaimon Rucker,Kaimon,Rucker,LB,OLB,BAL,56,DEV,Practice Squad,1,North Carolina,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ayai0zgfxwglyzrjkmmx",2026
 4429366,00-0040659,,CantDe00,,,Derrick Canteen,Derrick,Canteen,DB,FS,TEN,42,DEV,Practice Squad,1,Cincinnati; Virginia Tech,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/vfpxchkywc1vt3yeom9q",2026
 4685623,00-0040660,12602,WillMy00,,18584,Mykel Williams,Mykel,Williams,DL,DE,SF,98,ACT,Active,1,Georgia,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/jas5em3i7xswbtoqr6qz",2026
 4431553,00-0040661,,JackDo03,,,Donovan Jackson,Donovan,Jackson,OL,G,MIN,74,RES,Reserve/IR,1,Ohio State,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hehh0knz9r2tcdfqhldr",2026
@@ -2397,7 +2397,7 @@ espn_id,gsis_id,sleeper_id,pfr_id,yahoo_id,rotowire_id,full_name,first_name,last
 4684527,00-0040724,12612,SandTJ00,,18689,T.J. Sanders,Tanaeri,Sanders,DL,DE,BUF,98,ACT,Active,1,South Carolina,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wxkk01nfridtywdbl86z",2026
 4683848,00-0040725,12556,EzeiDo00,,18656,Donovan Ezeiruaku,Donovan,Ezeiruaku,LB,OLB,DAL,6,ACT,Active,1,Boston College,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/e8ajbchys6mqj7agkqxf",2026
 4873706,00-0040726,,BeltAn00,,,Anthony Belton,Anthony,Belton,OL,T,GB,71,ACT,Active,1,N.C. State; Georgia Military,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pk9a1riaxi1hhtjq3ma3",2026
-4686612,00-0040727,12509,HarrTr03,,18478,Tre Harris,Cleveland,Harris,WR,WR,LAC,9,ACT,Active,1,Mississippi; Louisiana Tech,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/v5ofh8jggzo8rygtpwl7",2026
+4686612,00-0040727,12509,HarrTr03,,18478,Tre Harris,Cleveland,Harris,WR,WR,LAC,9,INA,Inactive,1,Mississippi; Louisiana Tech,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/v5ofh8jggzo8rygtpwl7",2026
 4429035,00-0040728,,RatlTa00,,,Tate Ratledge,Tate,Ratledge,OL,G,DET,69,ACT,Active,1,Georgia,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oqps48sgef7jgn67tvzf",2026
 4603186,00-0040729,12483,BechJa00,,18457,Jack Bech,John,Bech,WR,WR,LV,18,ACT,Active,1,TCU; LSU,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/feplgtl0x1svqen9szwv",2026
 4568490,00-0040730,12489,HarvRJ00,,18522,RJ Harvey,Robert,Harvey,RB,RB,DEN,12,ACT,Active,1,UCF; Virginia,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/szxmro5enrxlscvv67xg",2026
@@ -2649,7 +2649,7 @@ espn_id,gsis_id,sleeper_id,pfr_id,yahoo_id,rotowire_id,full_name,first_name,last
 4565859,00-0041087,13435,RoyeJo01,,19312,Joe Royer,Joe,Royer,TE,TE,CLE,18,RES,Reserve/IR,0,Cincinnati; Ohio State,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oltvrfi0lu0qccvvdhrh",2026
 4606666,00-0041088,,PrunKa00,,19835,Karon Prunty,Karon,Prunty,DB,CB,NE,21,ACT,Active,0,Wake Forest,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gjkxq03gsu0dt4mi2qrk",2026
 4432768,00-0041089,,StylLo00,,19597,Lorenzo Styles Jr.,Lorenzo,Styles,DB,CB,NO,36,ACT,Active,0,Ohio State; Notre Dame,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/zlsfss0kuhsnrzxlbmpw",2026
-4691556,00-0041090,,CruzEn00,,,Enrique Cruz Jr.,Enrique,Cruz,OL,T,SF,69,ACT,Active,0,Kansas,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ti1hdlmlireeudbqmhaq",2026
+4691556,00-0041090,,CruzEn00,,,Enrique Cruz Jr.,Enrique,Cruz,OL,T,SF,69,INA,Inactive,0,Kansas,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ti1hdlmlireeudbqmhaq",2026
 4685347,00-0041091,13506,DuraZa00,,19500,Zane Durant,Zane,Durant,DL,DE,BUF,92,RES,Reserve/IR,0,Penn State,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/lb08jqs70kknkscvpv0r",2026
 4431325,00-0041092,13306,GreeTa00,,19289,Taylen Green,Taylen,Green,QB,QB,CLE,15,ACT,Active,0,Arkansas; Boise State,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/o3qq6x6ehbmc8jlpzubg",2026
 4709695,00-0041093,13551,SharKa00,,19554,Karson Sharar,Karson,Sharar,LB,ILB,ARI,43,ACT,Active,0,Iowa,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pn4rwj6bnv1z3xykee5f",2026
@@ -2666,7 +2666,7 @@ espn_id,gsis_id,sleeper_id,pfr_id,yahoo_id,rotowire_id,full_name,first_name,last
 4832846,00-0041104,13347,ClaiDe00,,19234,Demond Claiborne,Demond,Claiborne,RB,RB,MIN,21,RES,Reserve/IR,0,Wake Forest,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gfjjkifm7ul9incsl4ag",2026
 4682789,00-0041105,,TaylLo00,,,Logan Taylor,Logan,Taylor,OL,G,LAC,65,ACT,Active,0,Boston College; Virginia,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qn3dbs3bez8c60bgsamt",2026
 5085024,00-0041106,13554,WillCJ00,,19898,C.J. Williams,Christian,Williams,WR,WR,JAX,18,ACT,Active,0,Stanford; Wisconsin,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/svmb2citno2f6zqc9qbm",2026
-5082660,00-0041107,,HarkAl00,,,Alex Harkey,Alex,Harkey,OL,G,LAC,73,ACT,Active,0,Oregon; Texas State-San Marcos; Colorado; Tyler JC,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ficvjzrrdu13rfzrteyt",2026
+5082660,00-0041107,,HarkAl00,,,Alex Harkey,Alex,Harkey,OL,G,LAC,73,INA,Inactive,0,Oregon; Texas State-San Marcos; Colorado; Tyler JC,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ficvjzrrdu13rfzrteyt",2026
 4683463,00-0041108,,GulbMa00,,,Matt Gulbin,Matt,Gulbin,OL,C,WAS,66,ACT,Active,0,Michigan State; Wake Forest,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/g7geoaea7asrtvfvni9r",2026
 5085407,00-0041109,13542,ObiaNa00,,19551,Namdi Obiazor,Namdi,Obiazor,LB,ILB,NE,48,ACT,Active,0,TCU; Iowa Western CC,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oqvnka59m941jey0m102",2026
 4875381,00-0041110,,vandJo00,,19745,Jordan van den Berg,Jordan,van den Berg,DL,DT,CHI,96,ACT,Active,0,Georgia Tech; Penn State; Iowa Western CC,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/q74hrt6lpzvxpuqrvzov",2026
@@ -2727,7 +2727,7 @@ espn_id,gsis_id,sleeper_id,pfr_id,yahoo_id,rotowire_id,full_name,first_name,last
 4701951,00-0041168,,,,,Omari Kelly,Omari,Kelly,WR,WR,CHI,82,CUT,Cut,0,,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oz0rxxhvfnjrsc1zdsdc",2026
 4608746,00-0041169,,KumpJa00,,,Jaren Kump,Jaren,Kump,OL,C,CHI,64,CUT,Cut,0,,,2026
 5150662,00-0041170,,LargHa00,,,Hayden Large,Hayden,Large,TE,TE,CHI,43,RES,Reserve/IR,0,Iowa,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/covr8dbdlcqwk0wfynit",2026
-4877376,00-0041171,,LoviJa00,,,Jayden Loving,Jayden,Loving,DL,DT,CHI,91,ACT,Active,0,Wake Forest,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oootdmlghpqgreondn2n",2026
+4877376,00-0041171,13711,LoviJa00,,19747,Jayden Loving,Jayden,Loving,DL,DT,CHI,91,ACT,Active,0,Wake Forest,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/oootdmlghpqgreondn2n",2026
 4431580,00-0041172,,MossMi00,,,Miller Moss,Miller,Moss,QB,QB,CHI,16,CUT,Cut,0,Louisville,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wlleuzk6lausrv6kl3eo",2026
 4682479,00-0041173,,MurpMa05,,,Mason Murphy,Mason,Murphy,OL,T,NO,74,ACT,Active,0,Auburn; USC,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/rtiled4cogzymqdmyf5w",2026
 4879561,00-0041175,,ThomSk01,,19757,Skyler Thomas,Skyler,Thomas,DB,SS,CHI,38,ACT,Active,0,Oregon State,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/ckc1gyrl3x5f8bedptjb",2026
@@ -2881,7 +2881,7 @@ espn_id,gsis_id,sleeper_id,pfr_id,yahoo_id,rotowire_id,full_name,first_name,last
 4888723,00-0041359,,GrimWe00,,,Wesley Grimes,Wesley,Grimes,WR,WR,SF,81,DEV,Practice Squad,0,N.C. State; Wake Forest,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/n5hfuzuaxausgstr3cp8",2026
 4696051,00-0041360,,KamaMi00,,,Mikail Kamara,Mikail,Kamara,DL,DE,SF,59,RES,Reserve/IR,0,Indiana; James Madison,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/drg6jegxm6gywk2sfxhe",2026
 4683114,00-0041361,,PaulWi00,,,Will Pauling,Will,Pauling,WR,WR,SF,84,DEV,Practice Squad,0,Notre Dame; Wisconsin; Cincinnati,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hk2txxjkjk1ycmluu2kn",2026
-4683155,00-0041362,,StroJa03,,19636,Jalen Stroman,Jalen,Stroman,DB,SS,SF,38,DEV,Practice Squad,0,Notre Dame; Virginia Tech,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qtlqtpbd1mmpyvcuoa4k",2026
+4683155,00-0041362,,StroJa03,,19636,Jalen Stroman,Jalen,Stroman,DB,SS,SF,38,ACT,Active,0,Notre Dame; Virginia Tech,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/qtlqtpbd1mmpyvcuoa4k",2026
 4693371,00-0041363,13656,ThomJa06,,19611,James Thompson Jr.,James,Thompson,DL,DT,SF,96,ACT,Active,0,Illinois; Wisconsin,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/kaksxzzz2yoykrlsv0hc",2026
 4572261,00-0041364,,CulpEl00,,,Elijah Culp,Elijah,Culp,DB,CB,GB,40,DEV,Practice Squad,0,James Madison; Charlotte; Troy,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/byz0elucp4zkyalthjs1",2026
 ,00-0041365,,DecaKa00,,,Ka'ena Decambra,Ka'ena,De Cambra,OL,C,HOU,62,DEV,Practice Squad,0,,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/pdijxigyrdfxvuk1r2vm",2026
@@ -2891,11 +2891,11 @@ espn_id,gsis_id,sleeper_id,pfr_id,yahoo_id,rotowire_id,full_name,first_name,last
 4685582,00-0041369,,WillDa16,,,Damonic Williams,Damonic,Williams,DL,NT,ARI,96,DEV,Practice Squad,0,Oklahoma; TCU,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/je6s5ezbps6ouanmle5p",2026
 5099542,00-0041370,,WillWy00,,19765,Wydett Williams Jr.,Wydett,Williams,DB,SS,ARI,31,ACT,Active,0,Mississippi; Louisiana-Monroe; Delta State University,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/yehplfdaudjovmu77qbe",2026
 4432659,00-0041371,,,,,Noah Avinger,Noah,Avinger,DB,FS,LAC,31,CUT,Cut,0,,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/wwgamb8sy49qhna4amcj",2026
-4685272,00-0041372,13607,,,19539,Lander Barton,Lander,Barton,LB,ILB,LAC,57,DEV,Practice Squad,0,Utah,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hqmemqmhk4bnpdaynlf3",2026
+4685272,00-0041372,13607,,,19539,Lander Barton,Lander,Barton,LB,ILB,LAC,57,ACT,Active,0,Utah,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/hqmemqmhk4bnpdaynlf3",2026
 4565184,00-0041373,,,,,Jerand Bradley,Jerand,Bradley,WR,WR,LAC,36,CUT,Cut,0,,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/gjezjgrsmkngjzofmsu9",2026
 4568687,00-0041374,,BrowSi00,,,Sincere Brown,Sincere,Brown,WR,WR,LAC,38,RES,Reserve/IR,0,,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tczbze6iof5vyvxp9omu",2026
 4429371,00-0041375,,,,,Jahmeer Carter,Jahmeer,Carter,DL,NT,LAC,61,CUT,Cut,0,,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/f4yaadlyfhuy3ubcx4bj",2026
-,00-0041376,,DesrGr00,,,Gregory Desrosiers,Gregory,Desrosiers,RB,RB,LAC,31,ACT,Active,0,Memphis; UMass Amherst; Louisville,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/serg5wdxgoemdropu4vs",2026
+,00-0041376,,DesrGr00,,,Gregory Desrosiers,Gregory,Desrosiers,RB,RB,LAC,39,ACT,Active,0,Memphis; UMass Amherst; Louisville,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/serg5wdxgoemdropu4vs",2026
 4870141,00-0041377,,,,,Devin Grant,Devin,Grant,DB,SS,LAC,38,CUT,Cut,0,,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/uh66ghedjdrq7bvytwtq",2026
 4429124,00-0041378,,GuilJa02,,,Jacobian Guillory,Jacobian,Guillory,DL,DT,LAC,95,CUT,Cut,0,,"https://static.www.nfl.com/image/upload/f_auto,q_auto/league/tpek1xmrgperrhkn46n3",2026
 5302260,00-0041379,,,,,Niles King,Niles,King,DL,DE,KC,94,CUT,Cut,0,,,2026
