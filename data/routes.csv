@@ -5670,6 +5670,18 @@ season,week,player,team,position,team_dropbacks,routes,route_pct,targets
 2026,15,Quintin Morris,JAX,TE,25,5.0,0.2,0
 2026,15,Tanner Koziol,JAX,TE,25,2.5,0.1,0
 2026,15,Travis Hunter,JAX,WR,25,1.0,0.04,0
+2026,15,Andrew Armstrong,KC,WR,32,4.5,0.14,0
+2026,15,Cyrus Allen,KC,WR,32,13.4,0.42,0
+2026,15,Emmett Johnson,KC,RB,32,6.7,0.21,0
+2026,15,Jake Briningstool,KC,TE,32,5.8,0.18,0
+2026,15,Jaydn Ott,KC,RB,32,0.0,0.0,0
+2026,15,Josh Downs,KC,WR,32,12.2,0.38,0
+2026,15,Kenneth Walker III,KC,RB,32,25.3,0.79,0
+2026,15,Noah Gray,KC,TE,32,19.5,0.61,0
+2026,15,Patrick Mahomes,KC,QB,32,32.0,1.0,0
+2026,15,Rashee Rice,KC,WR,32,28.5,0.89,0
+2026,15,Travis Kelce,KC,TE,32,26.2,0.82,0
+2026,15,Xavier Worthy,KC,WR,32,16.6,0.52,0
 2026,15,Blake Corum,LA,RB,28,22.7,0.81,0
 2026,15,CJ Daniels,LA,WR,28,9.2,0.33,0
 2026,15,Colby Parkinson,LA,TE,28,24.4,0.87,0
@@ -5733,6 +5745,19 @@ season,week,player,team,position,team_dropbacks,routes,route_pct,targets
 2026,15,Myles Price,MIN,WR,51,21.4,0.42,0
 2026,15,T.J. Hockenson,MIN,TE,51,40.8,0.8,0
 2026,15,Tai Felton,MIN,WR,51,3.1,0.06,0
+2026,15,Cameron Latu,NE,TE,40,1.2,0.03,0
+2026,15,Corey Kiner,NE,RB,40,3.6,0.09,0
+2026,15,DeMario Douglas,NE,WR,40,20.0,0.5,0
+2026,15,Efton Chism III,NE,WR,40,7.2,0.18,0
+2026,15,Eli Raridon,NE,TE,40,24.4,0.61,0
+2026,15,Hunter Henry,NE,TE,40,27.2,0.68,0
+2026,15,Kyle Williams,NE,WR,40,9.6,0.24,0
+2026,15,Lan Larison,NE,RB,40,1.2,0.03,0
+2026,15,Mack Hollins,NE,WR,40,36.4,0.91,0
+2026,15,Reggie Gilliam,NE,FB,40,8.0,0.2,0
+2026,15,Rhamondre Stevenson,NE,RB,40,35.6,0.89,0
+2026,15,Romeo Doubs,NE,WR,40,24.4,0.61,0
+2026,15,Tommy DeVito,NE,QB,40,40.0,1.0,0
 2026,15,Alvin Kamara,NO,RB,42,9.2,0.22,0
 2026,15,Audric Estime,NO,RB,42,14.7,0.35,0
 2026,15,Cedric Tillman,NO,WR,42,2.9,0.07,0
