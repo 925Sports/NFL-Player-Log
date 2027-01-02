@@ -1,230 +1,231 @@
 player,team,team_abbr,position,status,comment,date,gsis_id,espn_id,source,updated_at
-Jared Harrison-Hunte,Arizona Cardinals,ARI,DE,Injured Reserve,Harrison-Hunte (hamstring) was placed on injured reserve by the Cardinals on Tuesday.,2026-12-30T00:26Z,00-0040283,4427401,espn,2027-01-02T02:46:10Z
-Jon Gaines II,Arizona Cardinals,ARI,G,Injured Reserve,The Cardinals placed Gaines (ankle) on injured reserve Wednesday.,2026-12-30T21:51Z,00-0038571,4367199,espn,2027-01-02T02:46:10Z
-Denzel Burke,Arizona Cardinals,ARI,CB,Out,Burke (concussion) has been ruled out for Sunday's game against the Raiders.,2027-01-02T02:00Z,00-0040195,4432668,espn,2027-01-02T02:46:10Z
-Jedrick Wills Jr.,Arizona Cardinals,ARI,OT,Out,out,2027-01-01T22:46Z,00-0036267,4241482,espn,2027-01-02T02:46:10Z
-Kedon Slovis,Arizona Cardinals,ARI,QB,Out,Slovis (chest) has been ruled out for Sunday's game against the Raiders.,2027-01-01T23:11Z,00-0039577,4428512,espn,2027-01-02T02:46:10Z
-Andrew Wingard,Arizona Cardinals,ARI,S,Questionable,Wingard (back/elbow) is questionable for Sunday's game against the Raiders.,2027-01-02T01:46Z,00-0035378,3918331,espn,2027-01-02T02:46:10Z
-Josh Sweat,Arizona Cardinals,ARI,LB,Questionable,Sweat (foot) has been ruled out for the remainder of Sunday's game against the Saints.,2026-12-27T21:08Z,00-0034381,3693166,espn,2027-01-02T02:46:10Z
-Billy Bowman Jr.,Atlanta Falcons,ATL,CB,Injured Reserve,The Falcons placed Bowman (hamstring) on injured reserve Tuesday.,2026-12-29T21:27Z,00-0040156,4431194,espn,2027-01-02T02:46:10Z
-Michael Penix Jr.,Atlanta Falcons,ATL,QB,Injured Reserve,"Head coach Kevin Stefanski said Wednesday that it's ""hard to say"" whether Penix will be reinstated from injured reserve ahead of the Falcons' Week 18 game versus the Panthers, Marc Raimondi of ESPN.com reports.",2026-12-30T17:21Z,00-0039917,4360423,espn,2027-01-02T02:46:10Z
-Zach Harrison,Atlanta Falcons,ATL,DE,Out,"Harrison (knee) has been ruled out for Sunday's game against the Saints, Tori McElhaney of the Falcons' official site reports.",2027-01-01T23:13Z,00-0038980,4426412,espn,2027-01-02T02:46:10Z
-Corey Levin,Atlanta Falcons,ATL,G,Questionable,questionable,2026-12-30T21:46Z,00-0033793,2973637,espn,2027-01-02T02:46:10Z
-Gervon Dexter Sr.,Atlanta Falcons,ATL,DT,Questionable,questionable,2026-12-30T21:46Z,00-0039070,4429014,espn,2027-01-02T02:46:10Z
-Jaylinn Hawkins,Baltimore Ravens,BAL,S,Injured Reserve,The Ravens placed Hawkins (back) on injured reserve Tuesday.,2026-12-29T21:08Z,00-0036302,3858276,espn,2027-01-02T02:46:10Z
-Mike Green,Baltimore Ravens,BAL,LB,Injured Reserve,"Coach Jesse Minter said Tuesday that Green (foot) will undergo surgery and should have an ""easy recovery"" during the offseason, Jamison Hensley of ESPN.com reports.",2026-12-29T21:16Z,00-0040722,4683188,espn,2027-01-02T02:46:10Z
-Aeneas Peebles,Baltimore Ravens,BAL,DT,Out,inactive,2026-12-31T23:48Z,00-0040076,4565311,espn,2027-01-02T02:46:10Z
-Chidobe Awuzie,Baltimore Ravens,BAL,CB,Out,Awuzie (neck) has been ruled out ahead of Thursday night's game against the Bengals.,2026-12-31T00:59Z,00-0033548,3052101,espn,2027-01-02T02:46:10Z
-Keyon Martin,Baltimore Ravens,BAL,CB,Out,Martin (concussion) does not have an injury designation for Thursday's game against the Bengals.,2026-12-31T00:38Z,00-0040636,4694334,espn,2027-01-02T02:46:10Z
-Kyle Hamilton,Baltimore Ravens,BAL,S,Out,inactive,2026-12-31T23:48Z,00-0038038,4575517,espn,2027-01-02T02:46:10Z
-Marlon Humphrey,Baltimore Ravens,BAL,CB,Out,inactive,2026-12-31T23:48Z,00-0033281,3126356,espn,2027-01-02T02:46:10Z
-Rayshaun Benny,Baltimore Ravens,BAL,DT,Out,inactive,2026-12-31T23:48Z,00-0040907,4432661,espn,2027-01-02T02:46:10Z
-Ronnie Stanley,Baltimore Ravens,BAL,OT,Out,Stanley (ankle) has been ruled out for Thursday's game against the Bengals.,2026-12-31T00:35Z,00-0032965,2980153,espn,2027-01-02T02:46:10Z
-Kaimon Rucker,Baltimore Ravens,BAL,LB,Questionable,Rucker (shoulder) has been ruled out for the remainder of Thursday's matchup against the Bengals.,2027-01-01T03:06Z,00-0040658,4433904,espn,2027-01-02T02:46:10Z
-Nate Wiggins,Baltimore Ravens,BAL,CB,Questionable,"Wiggins (knee) was on crutches in Baltimore's locker room following Thursday's overtime loss to Cincinnati, Jonas Shaffer of TheBaltimoreBanner.com reports.",2027-01-01T05:18Z,00-0039232,4601278,espn,2027-01-02T02:46:10Z
-Greg Gaines,Buffalo Bills,BUF,DT,Injured Reserve,The Bills placed Gaines (ankle) on injured reserve Thursday.,2026-12-24T22:44Z,00-0035667,3127294,espn,2027-01-02T02:46:10Z
-Joshua Palmer,Buffalo Bills,BUF,WR,Injured Reserve,"Bills head coach Joe Brady said Wednesday that Palmer (hamstring) won't be designated for return from injured reserve this week, Sal Capaccio of WGR Sports Radio 550 Buffalo reports.",2026-12-30T19:12Z,00-0036988,4242433,espn,2027-01-02T02:46:10Z
-Zane Durant,Buffalo Bills,BUF,DT,Injured Reserve,Durant (neck) has been ruled out for Friday's game against the Broncos.,2026-12-24T23:08Z,00-0041091,4685347,espn,2027-01-02T02:46:10Z
-DJ Moore,Buffalo Bills,BUF,WR,Out,"Head coach Joe Brady said that Moore (knee) will be ruled out for Sunday's game against the Dolphins, Katherine Fitzgerald of The Buffalo News reports.",2027-01-01T18:37Z,00-0034827,3915416,espn,2027-01-02T02:46:10Z
-Dawson Knox,Buffalo Bills,BUF,TE,Out,Knox (ankle/knee) has been ruled out for Sunday's game against the Dolphins.,2027-01-01T20:28Z,00-0035689,3930086,espn,2027-01-02T02:46:10Z
-Keleki Latu,Buffalo Bills,BUF,TE,Out,Latu (thumb) has been ruled out for Sunday's game against the Dolphins.,2027-01-01T22:38Z,00-0040363,4688552,espn,2027-01-02T02:46:10Z
-Dalton Kincaid,Buffalo Bills,BUF,TE,Questionable,"Kincaid (hip) is listed as questionable for Sunday's game against the Dolphins, Joe Buscaglia of The Athletic reports.",2027-01-01T19:02Z,00-0038933,4385690,espn,2027-01-02T02:46:10Z
-DeWayne Carter,Buffalo Bills,BUF,DT,Questionable,questionable,2026-12-31T13:23Z,00-0039873,4426883,espn,2027-01-02T02:46:10Z
-Javon Solomon,Buffalo Bills,BUF,LB,Questionable,questionable,2026-12-30T21:28Z,00-0039879,4428548,espn,2027-01-02T02:46:10Z
-Landon Jackson,Buffalo Bills,BUF,DE,Questionable,questionable,2026-12-29T12:07Z,00-0040132,4432715,espn,2027-01-02T02:46:10Z
-Feleipe Franks,Carolina Panthers,CAR,TE,Injured Reserve,"The Panthers placed Franks (wrist) on injured reserve Saturday, Darin Gantt of the team's official site reports.",2026-12-20T00:55Z,00-0036825,4034948,espn,2027-01-02T02:46:10Z
-Jaycee Horn,Carolina Panthers,CAR,CB,Injured Reserve,Horn (quadriceps) is listed as questionable for Sunday's game against Seattle.,2027-01-02T01:42Z,00-0036944,4362847,espn,2027-01-02T02:46:10Z
-Damien Lewis,Carolina Panthers,CAR,G,Out,out,2027-01-01T22:39Z,00-0036417,4362647,espn,2027-01-02T02:46:10Z
-Darren Waller,Carolina Panthers,CAR,TE,Out,Waller (knee) has been ruled out for Sunday's matchup with Seattle.,2027-01-01T22:45Z,00-0031610,2576925,espn,2027-01-02T02:46:10Z
-Torricelli Simpkins III,Carolina Panthers,CAR,G,Out,out,2027-01-01T22:39Z,00-0040541,4696902,espn,2027-01-02T02:46:10Z
-Coby Bryant,Chicago Bears,CHI,S,Injured Reserve,Bryant (knee) is questionable for Sunday's game against Detroit.,2027-01-02T00:03Z,00-0038136,4239094,espn,2027-01-02T02:46:10Z
-Zavier Scott,Chicago Bears,CHI,RB,Injured Reserve,Scott (thumb) is listed as questionable for Sunday's game against the Lions.,2027-01-02T00:08Z,00-0038440,4257364,espn,2027-01-02T02:46:10Z
-Buddy Johnson,Chicago Bears,CHI,LB,Out,out,2027-01-01T20:21Z,00-0036870,4240900,espn,2027-01-02T02:46:10Z
-Kyle Monangai,Chicago Bears,CHI,RB,Out,"Bears head coach Ben Johnson confirmed Tuesday that Monangai (knee) ""will miss some time"" after sustaining a left MCL sprain in Friday's 21-19 win over the Packers, Chris Emma of 104.3 The Score Chicago reports.",2026-12-29T21:36Z,00-0040236,4608686,espn,2027-01-02T02:46:10Z
-Kyler Gordon,Chicago Bears,CHI,CB,Out,Gordon (hamstring) has been ruled out for Sunday's game against Detroit.,2027-01-01T23:58Z,00-0038111,4361093,espn,2027-01-02T02:46:10Z
-Sam Roush,Chicago Bears,CHI,TE,Out,"Roush (kidney) won't play Sunday against Detroit and is expected to go on injured reserve, Sean Hammond of the Chicago Tribune reports.",2027-01-01T20:41Z,00-0041558,4685504,espn,2027-01-02T02:46:10Z
-Darnell Wright,Chicago Bears,CHI,OT,Questionable,questionable,2026-12-30T20:42Z,00-0038932,4426358,espn,2027-01-02T02:46:10Z
-Brian Parker II,Cincinnati Bengals,CIN,OT,Out,inactive,2026-12-31T23:47Z,00-0041098,4689117,espn,2027-01-02T02:46:10Z
-Cedric Johnson,Cincinnati Bengals,CIN,DE,Out,Johnson (shoulder) has been ruled out ahead of Thursday night's game against the Ravens.,2026-12-31T00:49Z,00-0039752,4430065,espn,2027-01-02T02:46:10Z
-Dalton Risner,Cincinnati Bengals,CIN,G,Out,"Risner was hospitalized Tuesday and underwent a procedure to treat an infection in his left knee, Charlie Clifford of WLWT News 5 Cincinnati reports.",2026-12-31T03:11Z,00-0035702,3125082,espn,2027-01-02T02:46:10Z
-Dax Hill,Cincinnati Bengals,CIN,CB,Out,inactive,2026-12-31T23:47Z,00-0037743,4426422,espn,2027-01-02T02:46:10Z
-Landon Robinson,Cincinnati Bengals,CIN,DT,Out,inactive,2026-12-31T23:47Z,00-0041118,5081542,espn,2027-01-02T02:46:10Z
-Shemar Stewart,Cincinnati Bengals,CIN,DE,Out,Stewart (knee) has been ruled out for Thursday's game against the Ravens.,2026-12-31T00:46Z,00-0040756,4685562,espn,2027-01-02T02:46:10Z
-Swayze Bozeman,Cincinnati Bengals,CIN,LB,Out,Bozeman (neck) has been ruled out ahead of Thursday night's game against the Ravens.,2026-12-31T00:42Z,00-0039313,4570546,espn,2027-01-02T02:46:10Z
-Bryan Cook,Cincinnati Bengals,CIN,S,Questionable,Cook (concussion) has been ruled out for the remainder of Thursday's matchup against the Ravens.,2027-01-01T02:31Z,00-0037193,4247726,espn,2027-01-02T02:46:10Z
-Maliek Collins,Cleveland Browns,CLE,DT,Injured Reserve,The Browns placed Collins (Achilles) on injured reserve Tuesday.,2026-12-29T19:21Z,00-0033131,3040471,espn,2027-01-02T02:46:10Z
-Tyson Campbell,Cleveland Browns,CLE,CB,Out,"Campbell (knee) has been ruled out for Sunday's game against the Colts, Daniel Oyefusi of ESPN.com reports.",2027-01-01T22:44Z,00-0036974,4379397,espn,2027-01-02T02:46:10Z
-Blake Whiteheart,Cleveland Browns,CLE,TE,Questionable,"Whiteheart (illness) did not practice Friday and is listed as questionable for Sunday's game against the Colts, Chris Easterling of the Akron Beacon Journal reports.",2027-01-01T22:56Z,00-0038710,4362018,espn,2027-01-02T02:46:10Z
-Grant Delpit,Cleveland Browns,CLE,S,Questionable,"Delpit (ribs) is listed as questionable for Sunday's game against the Colts, Chris Easterling of the Akron Beacon Journal reports.",2027-01-01T22:48Z,00-0036282,4242208,espn,2027-01-02T02:46:10Z
-CeeDee Lamb,Dallas Cowboys,DAL,WR,Doubtful,"Lamb (concussion) is listed as doubtful for Week 17 against the Giants, Jon Machota of The Athletic reports.",2027-01-01T21:28Z,00-0036358,4241389,espn,2027-01-02T02:46:10Z
-Jonathan Mingo,Dallas Cowboys,DAL,WR,Injured Reserve,"The Cowboys placed Mingo (ankle) on injured reserve Thursday, Tommy Yarrish of the team's official site reports.",2026-12-31T20:38Z,00-0039062,4426485,espn,2027-01-02T02:46:10Z
-Luke Schoonmaker,Dallas Cowboys,DAL,TE,Injured Reserve,"The Cowboys placed Schoonmaker (ankle) on injured reserve Thursday, Tommy Yarrish of the Cowboys' official site reports.",2026-12-31T23:04Z,00-0038547,4372096,espn,2027-01-02T02:46:10Z
-Shavon Revel Jr.,Dallas Cowboys,DAL,CB,Injured Reserve,"Dallas moved Revel (ankle) to injured reserve Thursday, Tommy Yarrish of the Cowboys' official site reports.",2026-12-31T23:40Z,00-0040008,5095865,espn,2027-01-02T02:46:10Z
-Otito Ogbonnia,Dallas Cowboys,DAL,DT,Out,"Ogbonnia (ankle) has been ruled out for Sunday's game against the Giants, Patrik Walker of the Cowboys' official site reports.",2027-01-02T02:03Z,00-0037270,4367210,espn,2027-01-02T02:46:10Z
-Ameer Speed,Dallas Cowboys,DAL,CB,Questionable,questionable,2026-12-31T21:44Z,00-0038624,4259546,espn,2027-01-02T02:46:10Z
-Tyler Guyton,Dallas Cowboys,DAL,OT,Questionable,questionable,2026-12-30T21:53Z,00-0039341,4609048,espn,2027-01-02T02:46:10Z
-Frank Crum,Denver Broncos,DEN,OT,Injured Reserve,"The Broncos designated Crum (knee) to return from injured reserve Wednesday, Mike Klis of 9News Denver reports.",2026-12-31T01:00Z,00-0039568,4361691,espn,2027-01-02T02:46:10Z
-Jonah Elliss,Denver Broncos,DEN,LB,Injured Reserve,"Elliss (ankle) can't play again during the regular season because Denver has used all eight of its allowed designations for players to return from IR, Parker Gabriel of The Denver Post reports.",2026-12-30T20:13Z,00-0039809,4687592,espn,2027-01-02T02:46:10Z
-Sai'vion Jones,Denver Broncos,DEN,DE,Injured Reserve,"The Broncos designated Jones (hamstring) to return from injured reserve Wednesday, Aric DiLalla of the team's official site reports.",2026-12-31T01:24Z,00-0040153,4603189,espn,2027-01-02T02:46:10Z
-Alex Singleton,Denver Broncos,DEN,LB,Out,out,2026-12-28T18:28Z,00-0031898,2612151,espn,2027-01-02T02:46:10Z
-Nick Gargiulo,Denver Broncos,DEN,G,Out,"The Broncos opened Gargiulo's (knee) 21-day practice window Wednesday, Aric DiLalla of the team's official site reports.",2026-12-31T01:07Z,00-0039438,4368033,espn,2027-01-02T02:46:10Z
-Jonathon Cooper,Denver Broncos,DEN,LB,Questionable,Cooper (ankle) is questionable for Sunday's game against the Patriots.,2027-01-02T01:04Z,00-0036952,4040608,espn,2027-01-02T02:46:10Z
-Malcolm Rodriguez,Detroit Lions,DET,LB,Injured Reserve,Rodriguez (ankle) is listed as questionable for Sunday's game against Chicago.,2027-01-02T00:53Z,00-0037289,4241411,espn,2027-01-02T02:46:10Z
-Brian Branch,Detroit Lions,DET,S,Out,Branch (concussion) has been ruled out for Sunday's game against the Bears.,2027-01-02T00:41Z,00-0039141,4692025,espn,2027-01-02T02:46:10Z
-Chris Hubbard,Detroit Lions,DET,G,Out,"Lions head coach Dan Campbell said Tuesday that Hubbard will miss the remainder of the season after sustaining a knee injury in Monday's 17-10 win over the Giants, Tim Twentyman of the Lions' official site reports.",2026-12-29T20:20Z,00-0029963,16076,espn,2027-01-02T02:46:10Z
-Kelvin Beachum,Detroit Lions,DET,OT,Out,out,2027-01-01T21:45Z,00-0029316,15035,espn,2027-01-02T02:46:10Z
-Kerby Joseph,Detroit Lions,DET,S,Out,Joseph (personal) has been ruled out for Sunday's game against Chicago.,2027-01-02T00:47Z,00-0037667,4360383,espn,2027-01-02T02:46:10Z
-DJ Wonnum,Detroit Lions,DET,LB,Questionable,Wonnum (back) is listed as questionable for Sunday's game against the Bears.,2027-01-02T00:51Z,00-0036335,4038849,espn,2027-01-02T02:46:10Z
-Jahmyr Gibbs,Detroit Lions,DET,RB,Questionable,Gibbs (ankle) is listed as questionable for Sunday's game at Chicago.,2027-01-01T21:01Z,00-0039139,4429795,espn,2027-01-02T02:46:10Z
-Larry Borom,Detroit Lions,DET,OT,Questionable,questionable,2026-12-30T22:36Z,00-0036905,4241217,espn,2027-01-02T02:46:10Z
-Sione Vaki,Detroit Lions,DET,RB,Questionable,Vaki (ribs) and Jahmyr Gibbs (knee) are both listed as questionable for Sunday's game at Chicago.,2027-01-01T22:08Z,00-0039364,4912274,espn,2027-01-02T02:46:10Z
-Aaron Banks,Green Bay Packers,GB,G,Injured Reserve,"Head coach Matt LaFleur said Thursday that Banks' placement on injured reserve Wednesday was due to a knee injury, Matt Schneidman of The Athletic reports.",2026-12-31T17:29Z,00-0036551,4242390,espn,2027-01-02T02:46:10Z
-Brandon Cisse,Green Bay Packers,GB,CB,Questionable,questionable,2026-12-29T12:07Z,00-0041470,5076652,espn,2027-01-02T02:46:10Z
-Josh Jacobs,Green Bay Packers,GB,RB,Questionable,"Jacobs (quadriceps) won't practice Friday, Bill Huber of SI.com reports.",2027-01-01T16:59Z,00-0035700,4047365,espn,2027-01-02T02:46:10Z
-Kamal Hadden,Green Bay Packers,GB,CB,Questionable,questionable,2026-12-29T12:07Z,00-0039831,4427356,espn,2027-01-02T02:46:10Z
-Kevin Zeitler,Green Bay Packers,GB,G,Questionable,Zeitler (quadriceps) is questionable to return to Friday's game against the Bears.,2026-12-25T21:08Z,00-0029592,14931,espn,2027-01-02T02:46:10Z
-Sean Rhyan,Green Bay Packers,GB,G,Questionable,questionable,2027-01-01T22:58Z,00-0037076,4426411,espn,2027-01-02T02:46:10Z
-Dylan Horton,Houston Texans,HOU,DE,Injured Reserve,"Horton (Achilles) signed a one-year $1.62 million extension with the Texans last Friday, Dec. 18, Aaron Wilson of KPRC 2 Houston reports.",2026-12-22T20:26Z,00-0039009,4374066,espn,2027-01-02T02:46:10Z
-Nikko Remigio,Houston Texans,HOU,WR,Injured Reserve,The Texans placed Remigio (concussion) on injured reserve Friday.,2027-01-02T01:11Z,00-0038519,4372716,espn,2027-01-02T02:46:10Z
-Tommy Togiai,Houston Texans,HOU,DT,Injured Reserve,The Texans placed Togiai (hip) on injured reserve Friday.,2027-01-02T01:13Z,00-0036883,4361366,espn,2027-01-02T02:46:10Z
-Christian Barmore,Houston Texans,HOU,DT,Questionable,questionable,2026-12-31T22:48Z,00-0036981,4372030,espn,2027-01-02T02:46:10Z
-Ed Ingram,Houston Texans,HOU,G,Questionable,questionable,2026-12-29T12:07Z,00-0038131,4242227,espn,2027-01-02T02:46:10Z
-Henry To'oTo'o,Houston Texans,HOU,LB,Questionable,questionable,2026-12-29T12:07Z,00-0038599,4426350,espn,2027-01-02T02:46:10Z
-Logan Hall,Houston Texans,HOU,DE,Questionable,questionable,2026-12-31T22:48Z,00-0038127,4360189,espn,2027-01-02T02:46:10Z
-Marlin Klein,Houston Texans,HOU,TE,Questionable,Klein (concussion) practiced in full Thursday.,2027-01-01T03:40Z,00-0041472,4695705,espn,2027-01-02T02:46:10Z
-Tank Dell,Houston Texans,HOU,WR,Questionable,Dell (abdomen) didn't practice Friday.,2027-01-01T21:37Z,00-0038977,4366031,espn,2027-01-02T02:46:10Z
-Woody Marks,Houston Texans,HOU,RB,Questionable,"Marks (ankle) didn't practice Friday, Jonathan M. Alexander of the Houston Chronicle reports.",2027-01-01T20:20Z,00-0040583,4429059,espn,2027-01-02T02:46:10Z
-Bernhard Raimann,Indianapolis Colts,IND,OT,Injured Reserve,The Colts placed Raimann (hip) on injured reserve Wednesday.,2026-12-31T01:26Z,00-0037757,4362580,espn,2027-01-02T02:46:10Z
-CJ Allen,Indianapolis Colts,IND,LB,Injured Reserve,The Colts placed Allen (hamstring) on injured reserve Tuesday.,2026-12-22T19:32Z,00-0041039,4870598,espn,2027-01-02T02:46:10Z
-Dennis Gardeck,Jacksonville Jaguars,JAX,LB,Injured Reserve,The Jaguars placed Gardeck (biceps) on injured reserve Tuesday.,2026-12-29T22:14Z,00-0034473,4334300,espn,2027-01-02T02:46:10Z
-Zach Durfee,Jacksonville Jaguars,JAX,DE,Injured Reserve,Durfee (oblique) has been ruled out for Saturday's game against Washington.,2027-01-01T05:02Z,00-0041122,5121433,espn,2027-01-02T02:46:10Z
-Brian Thomas Jr.,Jacksonville Jaguars,JAX,WR,Out,"Thomas (hamstring) won't play Saturday against the Commanders, Ryan O'Halloran of The Florida Times-Union reports.",2026-12-31T21:37Z,00-0039893,4432773,espn,2027-01-02T02:46:10Z
-Wyatt Milum,Jacksonville Jaguars,JAX,G,Out,Milum (ankle) has been ruled out from playing in Saturday's clash against the Commanders.,2027-01-01T04:56Z,00-0040146,4431463,espn,2027-01-02T02:46:10Z
-Jessie Bates III,Jacksonville Jaguars,JAX,S,Questionable,Bates (concussion) is questionable for Saturday's Week 17 battle against the Commanders.,2027-01-01T01:52Z,00-0034675,3919512,espn,2027-01-02T02:46:10Z
-LeQuint Allen Jr.,Jacksonville Jaguars,JAX,RB,Questionable,Allen (shoulder) is questionable for Saturday's matchup against Washington.,2027-01-01T01:42Z,00-0040238,4911851,espn,2027-01-02T02:46:10Z
-Travis Hunter,Jacksonville Jaguars,JAX,WR,Questionable,"Hunter (thumb) is expected to play Saturday against the Commanders, Ian Rapoport of NFL Network reports.",2027-01-01T18:03Z,00-0040718,4685415,espn,2027-01-02T02:46:10Z
-Ventrell Miller,Jacksonville Jaguars,JAX,LB,Questionable,Miller (knee) is questionable for Saturday's tilt against Washington.,2027-01-01T01:49Z,00-0038570,4240610,espn,2027-01-02T02:46:10Z
-Omarr Norman-Lott,Kansas City Chiefs,KC,DT,Injured Reserve,Norman-Lott (knee) has been ruled out for Kansas City's clash against the Chargers on Saturday.,2027-01-01T04:42Z,00-0040748,4591008,espn,2027-01-02T02:46:10Z
-Tyquan Thornton,Kansas City Chiefs,KC,WR,Injured Reserve,"Chiefs head coach Andy Reid said Tuesday that Thornton is ""doing good"" as he works his way back from left ankle surgery and has ""just a little bit to go"" in the recovery process, Nate Taylor of ESPN.com reports.",2026-12-30T15:27Z,00-0038104,4362921,espn,2027-01-02T02:46:10Z
-Bryson Eason,Kansas City Chiefs,KC,DT,Out,Eason (personal) has been ruled out for Saturday's game against the Chargers.,2027-01-02T02:21Z,00-0041358,4431561,espn,2027-01-02T02:46:10Z
-Felix Anudike-Uzomah,Kansas City Chiefs,KC,DE,Out,Anudike-Uzomah (elbow) has been ruled out for Saturday's game against the Chargers.,2027-01-01T00:30Z,00-0039006,4612387,espn,2027-01-02T02:46:10Z
-Harrison Butker,Kansas City Chiefs,KC,PK,Out,Butker (personal) has been ruled out for Saturday's game against the Chargers.,2027-01-01T22:34Z,00-0033303,3055899,espn,2027-01-02T02:46:10Z
-Jadon Canady,Kansas City Chiefs,KC,CB,Out,Canady (shoulder) has been ruled out for Saturday's game against the Chargers.,2027-01-01T04:36Z,00-0041497,4710706,espn,2027-01-02T02:46:10Z
-Xavier Worthy,Kansas City Chiefs,KC,WR,Out,"Worthy (shoulder) won't play Sunday against the Chargers but isn't believed to have a serious injury, Ian Rapoport of NFL Network reports.",2027-01-01T20:59Z,00-0039894,4683062,espn,2027-01-02T02:46:10Z
-L'Jarius Sneed,Kansas City Chiefs,KC,CB,Questionable,questionable,2026-12-29T21:57Z,00-0036374,4040432,espn,2027-01-02T02:46:10Z
-R Mason Thomas,Kansas City Chiefs,KC,DE,Questionable,questionable,2026-12-31T20:29Z,00-0041501,5081927,espn,2027-01-02T02:46:10Z
-Alec Ingold,Los Angeles Chargers,LAC,FB,Injured Reserve,"Ingold (shoulder) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports.",2026-12-30T15:57Z,00-0035125,3917668,espn,2027-01-02T02:46:10Z
-Brenen Thompson,Los Angeles Chargers,LAC,WR,Injured Reserve,"Thompson (hamstring) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports.",2026-12-30T15:46Z,00-0041550,4685553,espn,2027-01-02T02:46:10Z
-Deane Leonard,Los Angeles Chargers,LAC,CB,Injured Reserve,The Chargers designated Leonard (hand) to return from injured reserve Tuesday.,2026-12-29T21:49Z,00-0037320,4690171,espn,2027-01-02T02:46:10Z
-Rashawn Slater,Los Angeles Chargers,LAC,OT,Injured Reserve,"Chargers head coach Jim Harbaugh confirmed Tuesday that Slater (ankle) will remain on injured reserve for the final two games of the season, Noah Furtado of The Athletic reports.",2026-12-30T00:19Z,00-0037009,4242283,espn,2027-01-02T02:46:10Z
-Teair Tart,Los Angeles Chargers,LAC,DT,Injured Reserve,The Chargers placed Tart (hamstring) on injured reserve Tuesday.,2026-12-29T21:42Z,00-0036181,4374269,espn,2027-01-02T02:46:10Z
-Trey Lance,Los Angeles Chargers,LAC,QB,Injured Reserve,"Lance (groin) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports.",2026-12-30T15:40Z,00-0037012,4383351,espn,2027-01-02T02:46:10Z
-Daiyan Henley,Los Angeles Chargers,LAC,LB,Out,Henley (knee) has been ruled out for Saturday's matchup against Kansas City.,2026-12-31T22:08Z,00-0038553,4241597,espn,2027-01-02T02:46:10Z
-Isaiah World,Los Angeles Chargers,LAC,OT,Out,World (knee) has been ruled out for Saturday's clash against Kansas City.,2027-01-01T04:32Z,00-0041387,5084965,espn,2027-01-02T02:46:10Z
-Tre' Harris,Los Angeles Chargers,LAC,WR,Questionable,Harris (back) is listed as questionable for Saturday's game against the Chiefs.,2026-12-31T20:24Z,00-0040727,4686612,espn,2027-01-02T02:46:10Z
-Davante Adams,Los Angeles Rams,LAR,WR,Injured Reserve,"Adams (hamstring) has been ruled out for Sunday's game against the Buccaneers, Brianna Dix of the Buccaneers&#39; official site reports.",2027-01-01T20:35Z,00-0031381,16800,espn,2027-01-02T02:46:10Z
-Myles Garrett,Los Angeles Rams,LAR,DE,Out,"Garrett (knee) has been ruled out for Sunday's game at Tampa Bay, Adam Caplan of SiriusXM NFL Radio reports.",2027-01-01T20:48Z,00-0033868,3122132,espn,2027-01-02T02:46:10Z
-Omar Speights,Los Angeles Rams,LAR,LB,Out,"Speights (knee) has been ruled out for Sunday's game against the Bucs, Adam Caplan of SiriusXM NFL Radio reports.",2027-01-02T00:11Z,00-0039774,4428550,espn,2027-01-02T02:46:10Z
-Stetson Bennett IV,Los Angeles Rams,LAR,QB,Suspended,"The NFL announced Wednesday that Bennett has been suspended for the final two weeks of the 2026 regular season for violating the league's performance-enhancing substance policy, Greg Beacham of the Associated Press reports.",2026-12-30T21:01Z,00-0039107,4259553,espn,2027-01-02T02:46:10Z
-Michael Mayer,Las Vegas Raiders,LV,TE,Injured Reserve,"The Raiders placed Mayer (knee) on injured reserve Tuesday, Ryan McFadden of ESPN.com reports.",2026-12-30T00:02Z,00-0039066,4429086,espn,2027-01-02T02:46:10Z
-Taron Johnson,Las Vegas Raiders,LV,CB,Injured Reserve,The Raiders placed Johnson (concussion) on injured reserve Friday.,2027-01-02T00:35Z,00-0034376,3121003,espn,2027-01-02T02:46:10Z
-Tim Keenan III,Las Vegas Raiders,LV,DT,Injured Reserve,"The Raiders designated Keenan (knee) for return from injured reserve Tuesday, Ryan McFadden of ESPN.com reports.",2026-12-30T00:07Z,00-0041534,4431414,espn,2027-01-02T02:46:10Z
-Tyler Linderbaum,Las Vegas Raiders,LV,C,Injured Reserve,Linderbaum (biceps) was placed on injured reserve by the Raiders on Tuesday.,2026-12-30T00:38Z,00-0037825,4360499,espn,2027-01-02T02:46:10Z
-Dont'e Thornton Jr.,Las Vegas Raiders,LV,WR,Out,"Thornton did not practice Friday due to a concussion and has been ruled out for Sunday's game against the Cardinals, Sam Warren of The Athletic reports.",2027-01-01T23:20Z,00-0040581,4432775,espn,2027-01-02T02:46:10Z
-Ian Thomas,Las Vegas Raiders,LV,TE,Out,"Thomas (concussion) has been ruled out for Sunday's game at Arizona, Ryan McFadden of ESPN.com reports.",2027-01-01T20:44Z,00-0034365,4045305,espn,2027-01-02T02:46:10Z
-Mike Washington Jr.,Las Vegas Raiders,LV,RB,Out,"Washington (concussion) won't play Sunday against the Cardinals, Ryan McFadden of ESPN.com reports.",2027-01-01T20:47Z,00-0040878,4686658,espn,2027-01-02T02:46:10Z
-Adam Butler,Las Vegas Raiders,LV,DT,Questionable,"Butler (back) is questionable for Sunday's game against the Cardinals, Josh Weinfuss of ESPN.com reports.",2027-01-02T00:24Z,00-0033381,2972342,espn,2027-01-02T02:46:10Z
-Jalen Nailor,Las Vegas Raiders,LV,WR,Questionable,"Nailor (personal/illness) is listed as questionable for Sunday's game at Arizona, Josh Weinfuss of ESPN.com reports.",2027-01-01T21:35Z,00-0037291,4382466,espn,2027-01-02T02:46:10Z
-Jeremy Chinn,Las Vegas Raiders,LV,S,Questionable,"Chinn (back) is questionable for Sunday's game against the Cardinals, Josh Weinfuss of ESPN.com reports.",2027-01-02T00:28Z,00-0036293,4043169,espn,2027-01-02T02:46:10Z
-Maxx Crosby,Las Vegas Raiders,LV,DE,Questionable,"Crosby (shoulder) is listed as questionable, but head coach Klint Kubiak said Friday that he expects the veteran pass rusher to play against the Cardinals on Sunday, Ryan McFadden of ESPN.com reports.",2027-01-01T23:17Z,00-0034973,3916655,espn,2027-01-02T02:46:10Z
-Michael Taaffe,Miami Dolphins,MIA,S,Doubtful,"Taaffe (elbow) is listed as doubtful for Sunday's game against the Bills, David Furones of the South Florida Sun Sentinel reports.",2027-01-01T23:23Z,00-0041528,4880346,espn,2027-01-02T02:46:10Z
-Jaylin Simpson,Miami Dolphins,MIA,S,Injured Reserve,The Dolphins placed Simpson (knee) on injured reserve Tuesday.,2026-12-29T20:46Z,00-0039383,4567225,espn,2027-01-02T02:46:10Z
-Malik Willis,Miami Dolphins,MIA,QB,Injured Reserve,"According to coach Jeff Hafley, Willis will probably have surgery some time next week to address an issue that he previously described as ""all encompassing"" between the core and the groin, Travis Wingfield of the Dolphins' official site reports.",2026-12-30T16:54Z,00-0038128,4242512,espn,2027-01-02T02:46:10Z
-Jarrett Kingston,Miami Dolphins,MIA,OT,Out,out,2027-01-01T15:39Z,00-0039832,4373474,espn,2027-01-02T02:46:10Z
-Bo Richter,Minnesota Vikings,MIN,LB,Injured Reserve,"The Vikings designated Richter (foot) to return from injured reserve Wednesday, Lindsey Young of the Vikings' official site reports.",2026-12-30T21:29Z,00-0039718,4875564,espn,2027-01-02T02:46:10Z
-Josh Oliver,Minnesota Vikings,MIN,TE,Injured Reserve,"Oliver (biceps) is listed as questionable for Sunday's game against the Jets, Craig Peters of the Vikings' official site reports.",2027-01-01T23:28Z,00-0035249,3921690,espn,2027-01-02T02:46:10Z
-Kyle Van Noy,Minnesota Vikings,MIN,LB,Out,"Van Noy (hamstring) has been ruled out for Sunday's game against the Jets, Craig Peters of the Vikings' official site reports.",2027-01-01T23:36Z,00-0031360,16772,espn,2027-01-02T02:46:10Z
-Christian Darrisaw,Minnesota Vikings,MIN,OT,Questionable,questionable,2026-12-31T21:41Z,00-0036616,4361985,espn,2027-01-02T02:46:10Z
-Joe Huber,Minnesota Vikings,MIN,G,Questionable,questionable,2027-01-01T20:03Z,00-0040500,4690210,espn,2027-01-02T02:46:10Z
-Ryan Van Demark,Minnesota Vikings,MIN,OT,Questionable,questionable,2026-12-30T19:17Z,00-0037404,4239140,espn,2027-01-02T02:46:10Z
-Zemaiah Vaughn,Minnesota Vikings,MIN,CB,Questionable,questionable,2026-12-30T19:17Z,00-0040507,4695609,espn,2027-01-02T02:46:10Z
-TreVeyon Henderson,New England Patriots,NE,RB,Injured Reserve,"Patriots head coach Mike Vrabel noted Friday that Henderson (illness) will be ruled out for Sunday's game against the Broncos, Doug Kyed of the Boston Herald reports.",2027-01-01T18:25Z,00-0040734,4432710,espn,2027-01-02T02:46:10Z
-Darius Muasau,New England Patriots,NE,LB,Out,"Muasau (shoulder) has been ruled out for Sunday's game against the Broncos, Mike Reiss of ESPN.com reports.",2027-01-02T02:32Z,00-0039829,4428072,espn,2027-01-02T02:46:10Z
-Drake Maye,New England Patriots,NE,QB,Out,"Patriots head coach Mike Vrabel said Monday that Maye (fibula) won't practice this week, Doug Kyed of the Boston Herald reports.",2026-12-28T17:00Z,00-0039851,4431452,espn,2027-01-02T02:46:10Z
-Eric Gregory,New England Patriots,NE,DT,Out,"Gregory (ankle) has been ruled out for Sunday's game against the Broncos, Mike Reiss of ESPN.com reports.",2027-01-02T02:28Z,00-0040371,4567171,espn,2027-01-02T02:46:10Z
-Charles Woods,New England Patriots,NE,CB,Questionable,questionable,2027-01-01T21:50Z,00-0039770,4368113,espn,2027-01-02T02:46:10Z
-Christian Elliss,New England Patriots,NE,LB,Questionable,Elliss (concussion) is questionable for Sunday's game against the Broncos.,2027-01-02T00:39Z,00-0036813,4245273,espn,2027-01-02T02:46:10Z
-Cory Durden,New England Patriots,NE,DT,Questionable,questionable,2026-12-31T22:23Z,00-0038653,4240042,espn,2027-01-02T02:46:10Z
-Erick Hunter,New England Patriots,NE,LB,Questionable,questionable,2026-12-30T22:50Z,00-0041455,4890074,espn,2027-01-02T02:46:10Z
-Namdi Obiazor,New England Patriots,NE,LB,Questionable,questionable,2026-12-30T22:49Z,00-0041109,5085407,espn,2027-01-02T02:46:10Z
-Rhamondre Stevenson,New England Patriots,NE,RB,Questionable,"Stevenson (knee) is listed as questionable for Sunday night's game against the Broncos, after returning to a limited practice Friday.",2027-01-01T22:04Z,00-0036875,4569173,espn,2027-01-02T02:46:10Z
-Tommy DeVito,New England Patriots,NE,QB,Questionable,DeVito (chest) is listed as questionable for Sunday's game against the Broncos.,2027-01-01T22:12Z,00-0038476,4240391,espn,2027-01-02T02:46:10Z
-Martin Emerson Jr.,New Orleans Saints,NO,CB,Injured Reserve,"The Saints placed Emerson (shin) on injured reserve Saturday, Katherine Terrell of ESPN.com reports.",2026-12-27T00:43Z,00-0037250,4429568,espn,2027-01-02T02:46:10Z
-Tyler Shough,New Orleans Saints,NO,QB,Injured Reserve,"Shough (shoulder) will be placed on injured reserve, Matthew Paras of The New Orleans Times-Picayune reports.",2026-12-30T21:22Z,00-0040743,4360689,espn,2027-01-02T02:46:10Z
-Audric Estime,New Orleans Saints,NO,RB,Questionable,"Estime (illness) is listed as questionable for Sunday's game against the Falcons, Matthew Paras of The New Orleans Times-Picayune reports.",2027-01-01T19:23Z,00-0039373,4569682,espn,2027-01-02T02:46:10Z
-Dawuane Smoot,New York Giants,NYG,LB,Doubtful,doubtful,2027-01-01T22:31Z,00-0033907,3042476,espn,2027-01-02T02:46:10Z
-Elijah Campbell,New York Giants,NYG,S,Doubtful,doubtful,2027-01-01T22:30Z,00-0034248,3932901,espn,2027-01-02T02:46:10Z
-Greg Newsome II,New York Giants,NYG,CB,Injured Reserve,Newsome (ankle) is questionable for Sunday's game against the Cowboys.,2027-01-02T01:39Z,00-0036996,4361266,espn,2027-01-02T02:46:10Z
-J.J. McCarthy,New York Giants,NYG,QB,Injured Reserve,"McCarthy (thumb) was placed on injured reserve Friday, Pat Leonard of the New York Daily News reports.",2027-01-01T21:52Z,00-0039923,4433970,espn,2027-01-02T02:46:10Z
-Jaxson Dart,New York Giants,NYG,QB,Injured Reserve,"Giants head coach John Harbaugh said Wednesday that it would be a ""stretch"" for Dart (knee) to play again this season, Connor Hughes of SNY.tv reports.",2026-12-30T22:45Z,00-0040691,4689114,espn,2027-01-02T02:46:10Z
-Francis Mauigoa,New York Giants,NYG,OT,Out,out,2027-01-01T22:31Z,00-0041505,4870914,espn,2027-01-02T02:46:10Z
-Korie Black,New York Giants,NYG,CB,Out,out,2027-01-01T22:30Z,00-0040243,4429281,espn,2027-01-02T02:46:10Z
-Deonte Banks,New York Giants,NYG,CB,Questionable,Banks (concussion) is questionable for Sunday's game against the Cowboys.,2027-01-02T01:25Z,00-0039000,4428328,espn,2027-01-02T02:46:10Z
-Jordan Meredith,New York Jets,NYJ,C,Injured Reserve,Meredith (knee) was placed on injured reserve by the Jets on Monday.,2026-12-29T00:20Z,00-0036604,4076803,espn,2027-01-02T02:46:10Z
-Dylan Parham,New York Jets,NYJ,G,Questionable,questionable,2026-12-29T17:31Z,00-0037255,4243375,espn,2027-01-02T02:46:10Z
-Geno Smith,New York Jets,NYJ,QB,Questionable,"Smith (knee) will be listed as questionable for Sunday's 1:00 p.m. ET game against the Vikings, according to Eric Allen of the Jets' official site.",2027-01-01T16:25Z,00-0030565,15864,espn,2027-01-02T02:46:10Z
-Jalen Carter,Philadelphia Eagles,PHI,DT,Doubtful,Carter (neck/hand) is listed as doubtful for Sunday's game against San Francisco.,2027-01-02T01:04Z,00-0038386,4685759,espn,2027-01-02T02:46:10Z
-Jeremiah Trotter Jr.,Philadelphia Eagles,PHI,LB,Injured Reserve,The Eagles placed Trotter (Knee) on injured reserve Tuesday.,2026-12-29T22:37Z,00-0039826,4432777,espn,2027-01-02T02:46:10Z
-Marcus Epps,Philadelphia Eagles,PHI,S,Injured Reserve,The Eagles placed Epps (shoulder) on injured reserve Thursday.,2026-12-31T20:02Z,00-0034993,3139368,espn,2027-01-02T02:46:10Z
-DeVonta Smith,Philadelphia Eagles,PHI,WR,Out,Smith (calf) has been ruled out for Sunday's game at San Francisco.,2027-01-01T21:19Z,00-0036912,4241478,espn,2027-01-02T02:46:10Z
-Jordan Mailata,Philadelphia Eagles,PHI,OT,Out,out,2027-01-01T22:24Z,00-0034429,4334215,espn,2027-01-02T02:46:10Z
-Kenny Moore II,Philadelphia Eagles,PHI,CB,Out,out,2027-01-01T22:24Z,00-0033393,4218312,espn,2027-01-02T02:46:10Z
-Quinyon Mitchell,Philadelphia Eagles,PHI,CB,Out,Mitchell (shoulder) has been ruled out for Sunday's game against the 49ers.,2027-01-02T01:14Z,00-0039888,4686273,espn,2027-01-02T02:46:10Z
-Will Shipley,Philadelphia Eagles,PHI,RB,Out,Shipley (abdomen) has been ruled out for Sunday's game at San Francisco.,2027-01-01T22:40Z,00-0039746,4431545,espn,2027-01-02T02:46:10Z
-Darius Cooper,Philadelphia Eagles,PHI,WR,Questionable,Cooper (knee) is listed as questionable for Sunday's game at San Francisco.,2027-01-01T22:38Z,00-0040024,4715355,espn,2027-01-02T02:46:10Z
-Jonathan Jones,Philadelphia Eagles,PHI,CB,Questionable,questionable,2026-12-29T12:07Z,00-0032580,2971027,espn,2027-01-02T02:46:10Z
-Donte Kent,Pittsburgh Steelers,PIT,CB,Out,"Kent (knee) wasn't activated from the reserve/PUP list by the expiration of his 21-day practice window, so he's no longer eligible to play this season, Teresa Varley of the Steelers' official site reports.",2027-01-01T03:55Z,00-0040232,4608004,espn,2027-01-02T02:46:10Z
-Mason Rudolph,Pittsburgh Steelers,PIT,QB,Out,"Steelers head coach Mike McCarthy said Monday he expects Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports.",2026-12-28T21:58Z,00-0034771,3116407,espn,2027-01-02T02:46:10Z
-Jamel Dean,Pittsburgh Steelers,PIT,CB,Questionable,"Dean (quadriceps) is listed as questionable for Sunday's game against the Titans, Brooke Pryor of ESPN.com reports.",2027-01-01T23:03Z,00-0035699,3873935,espn,2027-01-02T02:46:10Z
-Chris Stoll,Seattle Seahawks,SEA,LS,Injured Reserve,"The Seahawks designated Stoll (neck) to return from injured reserve Wednesday, John Boyle of the Seahawks' official site  reports.",2026-12-30T21:56Z,00-0038769,4259606,espn,2027-01-02T02:46:10Z
-George Holani,Seattle Seahawks,SEA,RB,Injured Reserve,"Holani (knee) has been ruled out for Sunday's game at Carolina, Bob Condotta of The Seattle Times reports.",2027-01-01T23:14Z,00-0039299,4429835,espn,2027-01-02T02:46:10Z
-DeMarcus Lawrence,Seattle Seahawks,SEA,LB,Out,"Lawrence (shoulder) has been ruled out for Sunday's game against the Panthers, Bob Condotta of The Seattle Times reports.",2027-01-02T02:15Z,00-0031411,16802,espn,2027-01-02T02:46:10Z
-Josh Jobe,Seattle Seahawks,SEA,CB,Out,"Jobe (knee) has been ruled out for Sunday's game against the Panthers, Bob Condotta of The Seattle Times reports.",2027-01-02T02:10Z,00-0037137,4372020,espn,2027-01-02T02:46:10Z
-Irv Charles,Seattle Seahawks,SEA,WR,Questionable,questionable,2026-12-29T12:07Z,00-0037156,3929636,espn,2027-01-02T02:46:10Z
-Jalen Milroe,Seattle Seahawks,SEA,QB,Questionable,questionable,2027-01-01T23:02Z,00-0040673,4432734,espn,2027-01-02T02:46:10Z
-De'Zhaun Stribling,San Francisco 49ers,SF,WR,Injured Reserve,"Stribling (ankle) won't be activated from injured reserve ahead of Sunday's game against the Eagles, Cam Inman of The San Jose Mercury News reports.",2027-01-01T22:15Z,00-0041035,4710714,espn,2027-01-02T02:46:10Z
-Romello Height,San Francisco 49ers,SF,DE,Injured Reserve,The 49ers placed  Height (knee) on injured reserve Wednesday.,2026-12-30T23:28Z,00-0041556,4432244,espn,2027-01-02T02:46:10Z
-Sam Okuayinonu,San Francisco 49ers,SF,DT,Injured Reserve,"49ers head coach Kyle Shanahan said Wednesday that Okuayinonu (foot) still isn't ready for his practice window to be opened, Nick Wagoner of ESPN.com reports.",2026-12-30T20:51Z,00-0037602,4569497,espn,2027-01-02T02:46:10Z
-Christian McCaffrey,San Francisco 49ers,SF,RB,Out,"McCaffrey (kidney) has been ruled out for Sunday's game against the Eagles, Cam Inman of The San Jose Mercury News reports.",2027-01-01T22:06Z,00-0033280,3117251,espn,2027-01-02T02:46:10Z
-Deebo Samuel Sr.,San Francisco 49ers,SF,WR,Out,"Samuel (shoulder) has been ruled out for Sunday's game against the Eagles, Nick Wagoner of ESPN.com reports.",2027-01-01T21:59Z,00-0035719,3126486,espn,2027-01-02T02:46:10Z
-Dominick Puni,San Francisco 49ers,SF,G,Out,out,2027-01-01T23:11Z,00-0039351,5092959,espn,2027-01-02T02:46:10Z
-Isaac Guerendo,San Francisco 49ers,SF,RB,Out,Guerendo (pectoral) is listed as questionable for Sunday's game against the Eagles.,2027-01-02T02:08Z,00-0039363,4372561,espn,2027-01-02T02:46:10Z
-Mike Evans,San Francisco 49ers,SF,WR,Out,"Evans (Achilles) has been ruled out for Sunday's game against the Eagles, Nick Wagoner of ESPN.com reports.",2027-01-01T21:57Z,00-0031408,16737,espn,2027-01-02T02:46:10Z
-Mykel Williams,San Francisco 49ers,SF,DE,Out,out,2027-01-01T23:11Z,00-0040660,4685623,espn,2027-01-02T02:46:10Z
-Dre Greenlaw,San Francisco 49ers,SF,LB,Questionable,Greenlaw (neck) is listed as questionable for Sunday's game against Philadelphia.,2027-01-02T02:13Z,00-0034982,3916903,espn,2027-01-02T02:46:10Z
-Ji'Ayir Brown,San Francisco 49ers,SF,S,Questionable,Brown (groin) is listed as questionable for Sunday's game against the Eagles.,2027-01-02T02:19Z,00-0038554,4693644,espn,2027-01-02T02:46:10Z
-Upton Stout,San Francisco 49ers,SF,CB,Questionable,questionable,2026-12-31T01:01Z,00-0040152,4565200,espn,2027-01-02T02:46:10Z
-Antoine Winfield Jr.,Tampa Bay Buccaneers,TB,S,Injured Reserve,"Winfield (ankle) was placed on injured reserve Wednesday, Scott Smith of the team's official site reports.",2026-12-30T19:19Z,00-0036411,4034790,espn,2027-01-02T02:46:10Z
-Josiah Trotter,Tampa Bay Buccaneers,TB,LB,Injured Reserve,"The Buccaneers placed Trotter (knee - ACL) on injured reserve Wednesday, Scott Smith of the team's official site reports.",2026-12-30T19:12Z,00-0041502,4870998,espn,2027-01-02T02:46:10Z
-Kenny Gainwell,Tampa Bay Buccaneers,TB,RB,Injured Reserve,"According to head coach Todd Bowles, Gainwell (shoulder) is not expected to return to the active roster this season, Scott Smith of the Buccaneers' official site reports.",2026-12-28T16:31Z,00-0036919,4371733,espn,2027-01-02T02:46:10Z
-Bucky Irving,Tampa Bay Buccaneers,TB,RB,Out,"Irving (personal) has been ruled out for Sunday's game against the Rams, Greg Auman of Fox Sports reports.",2027-01-01T17:18Z,00-0039361,4596448,espn,2027-01-02T02:46:10Z
-Graham Barton,Tampa Bay Buccaneers,TB,C,Out,out,2027-01-01T20:12Z,00-0039905,4429251,espn,2027-01-02T02:46:10Z
-Jacob Parrish,Tampa Bay Buccaneers,TB,CB,Out,"Parrish (concussion) has been ruled out for Sunday's game against the Rams, Brianna Dix of the Buccaneers' official site reports.",2027-01-01T23:50Z,00-0040143,4912847,espn,2027-01-02T02:46:10Z
-A'Shawn Robinson,Tampa Bay Buccaneers,TB,DT,Questionable,questionable,2027-01-01T20:13Z,00-0032889,3054857,espn,2027-01-02T02:46:10Z
-Cody Mauch,Tampa Bay Buccaneers,TB,G,Questionable,questionable,2027-01-01T00:16Z,00-0039157,4248545,espn,2027-01-02T02:46:10Z
-Elijah Simmons,Tampa Bay Buccaneers,TB,DT,Questionable,questionable,2027-01-01T20:15Z,00-0040384,4430478,espn,2027-01-02T02:46:10Z
-Alontae Taylor,Tennessee Titans,TEN,CB,Injured Reserve,"Taylor (concussion) suffered a knee injury during pregame warmups Sunday, and the issue will take more than two weeks to heal, Turron Davenport of ESPN.com reports.",2026-12-30T21:13Z,00-0038121,4369835,espn,2027-01-02T02:46:10Z
-David Martin-Robinson,Tennessee Titans,TEN,TE,Injured Reserve,"Titans head coach Robert Saleh said Wednesday that Martin-Robertson was placed on injured reserve Tuesday because of a fractured thumb, Jim Wyatt of the team's official site reports.",2026-12-30T20:00Z,00-0039648,4360978,espn,2027-01-02T02:46:10Z
-Carnell Tate,Tennessee Titans,TEN,WR,Out,"Tate (ankle) has been ruled out for Sunday's game against the Steelers, Jim Wyatt of the Titans' official site reports.",2027-01-01T17:27Z,00-0041438,4871023,espn,2027-01-02T02:46:10Z
-Cor'Dale Flott,Tennessee Titans,TEN,CB,Out,Flott (concussion) has been ruled out for Sunday's game against the Steelers.,2027-01-02T00:17Z,00-0037758,4429607,espn,2027-01-02T02:46:10Z
-Kevin Winston Jr.,Tennessee Titans,TEN,S,Questionable,Winston (hamstring) is listed as questionable for Sunday's game against the Steelers.,2027-01-02T00:26Z,00-0040141,4685617,espn,2027-01-02T02:46:10Z
-Solomon Thomas,Tennessee Titans,TEN,DT,Questionable,Thomas (knee) is questionable for Sunday's game against the Steelers.,2027-01-02T00:21Z,00-0033870,3117258,espn,2027-01-02T02:46:10Z
-Truman Jones,Tennessee Titans,TEN,DE,Questionable,questionable,2026-12-29T12:07Z,00-0038514,4367828,espn,2027-01-02T02:46:10Z
-Deatrich Wise Jr.,Washington Commanders,WAS,DE,Injured Reserve,The Commanders placed Wise (shoulder) on injured reserve Tuesday.,2026-12-29T18:50Z,00-0033947,2980080,espn,2027-01-02T02:46:10Z
-Percy Butler,Washington Commanders,WAS,S,Out,"Butler (hamstring) has been ruled out for Saturday's game against the Jaguars, Nicki Jhabvala of The Athletic reports.",2026-12-31T17:47Z,00-0038100,4363097,espn,2027-01-02T02:46:10Z
-Quan Martin,Washington Commanders,WAS,S,Out,"Martin (groin) has been ruled out for Saturday's game against Jacksonville, Nicki Jhabvala of The Athletic reports.",2026-12-31T17:49Z,00-0039149,4360378,espn,2027-01-02T02:46:10Z
-Treylon Burks,Washington Commanders,WAS,WR,Out,"Commanders head coach Dan Quinn said that Burks (quadriceps) has been ruled out for Saturday's game at Jacksonville, Nicki Jhabvala of The Athletic reports.",2026-12-31T17:50Z,00-0037742,4567156,espn,2027-01-02T02:46:10Z
-Brandon Coleman,Washington Commanders,WAS,G,Questionable,questionable,2026-12-29T23:27Z,00-0039913,4685030,espn,2027-01-02T02:46:10Z
-Charles Omenihu,Washington Commanders,WAS,DE,Questionable,questionable,2026-12-29T12:07Z,00-0035279,3929865,espn,2027-01-02T02:46:10Z
-Lucas Patrick,Washington Commanders,WAS,G,Questionable,questionable,2026-12-29T23:28Z,00-0033082,2576736,espn,2027-01-02T02:46:10Z
-Stefon Diggs,Washington Commanders,WAS,WR,Questionable,Diggs (illness) is listed as questionable for Saturday's game at Jacksonville.,2026-12-31T21:09Z,00-0031588,2976212,espn,2027-01-02T02:46:10Z
+Jared Harrison-Hunte,Arizona Cardinals,ARI,DE,Injured Reserve,Harrison-Hunte (hamstring) was placed on injured reserve by the Cardinals on Tuesday.,2026-12-30T00:26Z,00-0040283,4427401,espn,2027-01-02T03:01:16Z
+Jon Gaines II,Arizona Cardinals,ARI,G,Injured Reserve,The Cardinals placed Gaines (ankle) on injured reserve Wednesday.,2026-12-30T21:51Z,00-0038571,4367199,espn,2027-01-02T03:01:16Z
+Denzel Burke,Arizona Cardinals,ARI,CB,Out,Burke (concussion) has been ruled out for Sunday's game against the Raiders.,2027-01-02T02:00Z,00-0040195,4432668,espn,2027-01-02T03:01:16Z
+Jedrick Wills Jr.,Arizona Cardinals,ARI,OT,Out,out,2027-01-01T22:46Z,00-0036267,4241482,espn,2027-01-02T03:01:16Z
+Kedon Slovis,Arizona Cardinals,ARI,QB,Out,Slovis (chest) has been ruled out for Sunday's game against the Raiders.,2027-01-01T23:11Z,00-0039577,4428512,espn,2027-01-02T03:01:16Z
+Andrew Wingard,Arizona Cardinals,ARI,S,Questionable,Wingard (back/elbow) is questionable for Sunday's game against the Raiders.,2027-01-02T01:46Z,00-0035378,3918331,espn,2027-01-02T03:01:16Z
+Josh Sweat,Arizona Cardinals,ARI,LB,Questionable,Sweat (foot) has been ruled out for the remainder of Sunday's game against the Saints.,2026-12-27T21:08Z,00-0034381,3693166,espn,2027-01-02T03:01:16Z
+Billy Bowman Jr.,Atlanta Falcons,ATL,CB,Injured Reserve,The Falcons placed Bowman (hamstring) on injured reserve Tuesday.,2026-12-29T21:27Z,00-0040156,4431194,espn,2027-01-02T03:01:16Z
+Michael Penix Jr.,Atlanta Falcons,ATL,QB,Injured Reserve,"Head coach Kevin Stefanski said Wednesday that it's ""hard to say"" whether Penix will be reinstated from injured reserve ahead of the Falcons' Week 18 game versus the Panthers, Marc Raimondi of ESPN.com reports.",2026-12-30T17:21Z,00-0039917,4360423,espn,2027-01-02T03:01:16Z
+Zach Harrison,Atlanta Falcons,ATL,DE,Out,"Harrison (knee) has been ruled out for Sunday's game against the Saints, Tori McElhaney of the Falcons' official site reports.",2027-01-01T23:13Z,00-0038980,4426412,espn,2027-01-02T03:01:16Z
+Corey Levin,Atlanta Falcons,ATL,G,Questionable,questionable,2026-12-30T21:46Z,00-0033793,2973637,espn,2027-01-02T03:01:16Z
+Gervon Dexter Sr.,Atlanta Falcons,ATL,DT,Questionable,questionable,2026-12-30T21:46Z,00-0039070,4429014,espn,2027-01-02T03:01:16Z
+Jaylinn Hawkins,Baltimore Ravens,BAL,S,Injured Reserve,The Ravens placed Hawkins (back) on injured reserve Tuesday.,2026-12-29T21:08Z,00-0036302,3858276,espn,2027-01-02T03:01:16Z
+Mike Green,Baltimore Ravens,BAL,LB,Injured Reserve,"Coach Jesse Minter said Tuesday that Green (foot) will undergo surgery and should have an ""easy recovery"" during the offseason, Jamison Hensley of ESPN.com reports.",2026-12-29T21:16Z,00-0040722,4683188,espn,2027-01-02T03:01:16Z
+Aeneas Peebles,Baltimore Ravens,BAL,DT,Out,inactive,2026-12-31T23:48Z,00-0040076,4565311,espn,2027-01-02T03:01:16Z
+Chidobe Awuzie,Baltimore Ravens,BAL,CB,Out,Awuzie (neck) has been ruled out ahead of Thursday night's game against the Bengals.,2026-12-31T00:59Z,00-0033548,3052101,espn,2027-01-02T03:01:16Z
+Keyon Martin,Baltimore Ravens,BAL,CB,Out,Martin (concussion) does not have an injury designation for Thursday's game against the Bengals.,2026-12-31T00:38Z,00-0040636,4694334,espn,2027-01-02T03:01:16Z
+Kyle Hamilton,Baltimore Ravens,BAL,S,Out,inactive,2026-12-31T23:48Z,00-0038038,4575517,espn,2027-01-02T03:01:16Z
+Marlon Humphrey,Baltimore Ravens,BAL,CB,Out,inactive,2026-12-31T23:48Z,00-0033281,3126356,espn,2027-01-02T03:01:16Z
+Rayshaun Benny,Baltimore Ravens,BAL,DT,Out,inactive,2026-12-31T23:48Z,00-0040907,4432661,espn,2027-01-02T03:01:16Z
+Ronnie Stanley,Baltimore Ravens,BAL,OT,Out,Stanley (ankle) has been ruled out for Thursday's game against the Bengals.,2026-12-31T00:35Z,00-0032965,2980153,espn,2027-01-02T03:01:16Z
+Kaimon Rucker,Baltimore Ravens,BAL,LB,Questionable,Rucker (shoulder) has been ruled out for the remainder of Thursday's matchup against the Bengals.,2027-01-01T03:06Z,00-0040658,4433904,espn,2027-01-02T03:01:16Z
+Nate Wiggins,Baltimore Ravens,BAL,CB,Questionable,"Wiggins (knee) was on crutches in Baltimore's locker room following Thursday's overtime loss to Cincinnati, Jonas Shaffer of TheBaltimoreBanner.com reports.",2027-01-01T05:18Z,00-0039232,4601278,espn,2027-01-02T03:01:16Z
+Greg Gaines,Buffalo Bills,BUF,DT,Injured Reserve,The Bills placed Gaines (ankle) on injured reserve Thursday.,2026-12-24T22:44Z,00-0035667,3127294,espn,2027-01-02T03:01:16Z
+Joshua Palmer,Buffalo Bills,BUF,WR,Injured Reserve,"Bills head coach Joe Brady said Wednesday that Palmer (hamstring) won't be designated for return from injured reserve this week, Sal Capaccio of WGR Sports Radio 550 Buffalo reports.",2026-12-30T19:12Z,00-0036988,4242433,espn,2027-01-02T03:01:16Z
+Zane Durant,Buffalo Bills,BUF,DT,Injured Reserve,Durant (neck) has been ruled out for Friday's game against the Broncos.,2026-12-24T23:08Z,00-0041091,4685347,espn,2027-01-02T03:01:16Z
+DJ Moore,Buffalo Bills,BUF,WR,Out,"Head coach Joe Brady said that Moore (knee) will be ruled out for Sunday's game against the Dolphins, Katherine Fitzgerald of The Buffalo News reports.",2027-01-01T18:37Z,00-0034827,3915416,espn,2027-01-02T03:01:16Z
+Dawson Knox,Buffalo Bills,BUF,TE,Out,Knox (ankle/knee) has been ruled out for Sunday's game against the Dolphins.,2027-01-01T20:28Z,00-0035689,3930086,espn,2027-01-02T03:01:16Z
+Keleki Latu,Buffalo Bills,BUF,TE,Out,Latu (thumb) has been ruled out for Sunday's game against the Dolphins.,2027-01-01T22:38Z,00-0040363,4688552,espn,2027-01-02T03:01:16Z
+Dalton Kincaid,Buffalo Bills,BUF,TE,Questionable,"Kincaid (hip) is listed as questionable for Sunday's game against the Dolphins, Joe Buscaglia of The Athletic reports.",2027-01-01T19:02Z,00-0038933,4385690,espn,2027-01-02T03:01:16Z
+DeWayne Carter,Buffalo Bills,BUF,DT,Questionable,questionable,2026-12-31T13:23Z,00-0039873,4426883,espn,2027-01-02T03:01:16Z
+Javon Solomon,Buffalo Bills,BUF,LB,Questionable,questionable,2026-12-30T21:28Z,00-0039879,4428548,espn,2027-01-02T03:01:16Z
+Landon Jackson,Buffalo Bills,BUF,DE,Questionable,questionable,2026-12-29T12:07Z,00-0040132,4432715,espn,2027-01-02T03:01:16Z
+Feleipe Franks,Carolina Panthers,CAR,TE,Injured Reserve,"The Panthers placed Franks (wrist) on injured reserve Saturday, Darin Gantt of the team's official site reports.",2026-12-20T00:55Z,00-0036825,4034948,espn,2027-01-02T03:01:16Z
+Jaycee Horn,Carolina Panthers,CAR,CB,Injured Reserve,Horn (quadriceps) is listed as questionable for Sunday's game against Seattle.,2027-01-02T01:42Z,00-0036944,4362847,espn,2027-01-02T03:01:16Z
+Damien Lewis,Carolina Panthers,CAR,G,Out,out,2027-01-01T22:39Z,00-0036417,4362647,espn,2027-01-02T03:01:16Z
+Darren Waller,Carolina Panthers,CAR,TE,Out,Waller (knee) has been ruled out for Sunday's matchup with Seattle.,2027-01-01T22:45Z,00-0031610,2576925,espn,2027-01-02T03:01:16Z
+Torricelli Simpkins III,Carolina Panthers,CAR,G,Out,out,2027-01-01T22:39Z,00-0040541,4696902,espn,2027-01-02T03:01:16Z
+Coby Bryant,Chicago Bears,CHI,S,Injured Reserve,Bryant (knee) is questionable for Sunday's game against Detroit.,2027-01-02T00:03Z,00-0038136,4239094,espn,2027-01-02T03:01:16Z
+Zavier Scott,Chicago Bears,CHI,RB,Injured Reserve,Scott (thumb) is listed as questionable for Sunday's game against the Lions.,2027-01-02T00:08Z,00-0038440,4257364,espn,2027-01-02T03:01:16Z
+Buddy Johnson,Chicago Bears,CHI,LB,Out,Johnson (hamstring) has been ruled out for Sunday's game against the Lions.,2027-01-02T02:45Z,00-0036870,4240900,espn,2027-01-02T03:01:16Z
+Kyle Monangai,Chicago Bears,CHI,RB,Out,"Bears head coach Ben Johnson confirmed Tuesday that Monangai (knee) ""will miss some time"" after sustaining a left MCL sprain in Friday's 21-19 win over the Packers, Chris Emma of 104.3 The Score Chicago reports.",2026-12-29T21:36Z,00-0040236,4608686,espn,2027-01-02T03:01:16Z
+Kyler Gordon,Chicago Bears,CHI,CB,Out,Gordon (hamstring) has been ruled out for Sunday's game against Detroit.,2027-01-01T23:58Z,00-0038111,4361093,espn,2027-01-02T03:01:16Z
+Sam Roush,Chicago Bears,CHI,TE,Out,"Roush (kidney) won't play Sunday against Detroit and is expected to go on injured reserve, Sean Hammond of the Chicago Tribune reports.",2027-01-01T20:41Z,00-0041558,4685504,espn,2027-01-02T03:01:16Z
+Darnell Wright,Chicago Bears,CHI,OT,Questionable,questionable,2026-12-30T20:42Z,00-0038932,4426358,espn,2027-01-02T03:01:16Z
+Brian Parker II,Cincinnati Bengals,CIN,OT,Out,inactive,2026-12-31T23:47Z,00-0041098,4689117,espn,2027-01-02T03:01:16Z
+Cedric Johnson,Cincinnati Bengals,CIN,DE,Out,Johnson (shoulder) has been ruled out ahead of Thursday night's game against the Ravens.,2026-12-31T00:49Z,00-0039752,4430065,espn,2027-01-02T03:01:16Z
+Dalton Risner,Cincinnati Bengals,CIN,G,Out,"Risner was hospitalized Tuesday and underwent a procedure to treat an infection in his left knee, Charlie Clifford of WLWT News 5 Cincinnati reports.",2026-12-31T03:11Z,00-0035702,3125082,espn,2027-01-02T03:01:16Z
+Dax Hill,Cincinnati Bengals,CIN,CB,Out,inactive,2026-12-31T23:47Z,00-0037743,4426422,espn,2027-01-02T03:01:16Z
+Landon Robinson,Cincinnati Bengals,CIN,DT,Out,inactive,2026-12-31T23:47Z,00-0041118,5081542,espn,2027-01-02T03:01:16Z
+Shemar Stewart,Cincinnati Bengals,CIN,DE,Out,Stewart (knee) has been ruled out for Thursday's game against the Ravens.,2026-12-31T00:46Z,00-0040756,4685562,espn,2027-01-02T03:01:16Z
+Swayze Bozeman,Cincinnati Bengals,CIN,LB,Out,Bozeman (neck) has been ruled out ahead of Thursday night's game against the Ravens.,2026-12-31T00:42Z,00-0039313,4570546,espn,2027-01-02T03:01:16Z
+Bryan Cook,Cincinnati Bengals,CIN,S,Questionable,Cook (concussion) has been ruled out for the remainder of Thursday's matchup against the Ravens.,2027-01-01T02:31Z,00-0037193,4247726,espn,2027-01-02T03:01:16Z
+Maliek Collins,Cleveland Browns,CLE,DT,Injured Reserve,The Browns placed Collins (Achilles) on injured reserve Tuesday.,2026-12-29T19:21Z,00-0033131,3040471,espn,2027-01-02T03:01:16Z
+Tyson Campbell,Cleveland Browns,CLE,CB,Out,"Campbell (knee) has been ruled out for Sunday's game against the Colts, Daniel Oyefusi of ESPN.com reports.",2027-01-01T22:44Z,00-0036974,4379397,espn,2027-01-02T03:01:16Z
+Blake Whiteheart,Cleveland Browns,CLE,TE,Questionable,"Whiteheart (illness) did not practice Friday and is listed as questionable for Sunday's game against the Colts, Chris Easterling of the Akron Beacon Journal reports.",2027-01-01T22:56Z,00-0038710,4362018,espn,2027-01-02T03:01:16Z
+Grant Delpit,Cleveland Browns,CLE,S,Questionable,"Delpit (ribs) is listed as questionable for Sunday's game against the Colts, Chris Easterling of the Akron Beacon Journal reports.",2027-01-01T22:48Z,00-0036282,4242208,espn,2027-01-02T03:01:16Z
+CeeDee Lamb,Dallas Cowboys,DAL,WR,Doubtful,"Lamb (concussion) is listed as doubtful for Week 17 against the Giants, Jon Machota of The Athletic reports.",2027-01-01T21:28Z,00-0036358,4241389,espn,2027-01-02T03:01:16Z
+Jonathan Mingo,Dallas Cowboys,DAL,WR,Injured Reserve,"The Cowboys placed Mingo (ankle) on injured reserve Thursday, Tommy Yarrish of the team's official site reports.",2026-12-31T20:38Z,00-0039062,4426485,espn,2027-01-02T03:01:16Z
+Luke Schoonmaker,Dallas Cowboys,DAL,TE,Injured Reserve,"The Cowboys placed Schoonmaker (ankle) on injured reserve Thursday, Tommy Yarrish of the Cowboys' official site reports.",2026-12-31T23:04Z,00-0038547,4372096,espn,2027-01-02T03:01:16Z
+Shavon Revel Jr.,Dallas Cowboys,DAL,CB,Injured Reserve,"Dallas moved Revel (ankle) to injured reserve Thursday, Tommy Yarrish of the Cowboys' official site reports.",2026-12-31T23:40Z,00-0040008,5095865,espn,2027-01-02T03:01:16Z
+Otito Ogbonnia,Dallas Cowboys,DAL,DT,Out,"Ogbonnia (ankle) has been ruled out for Sunday's game against the Giants, Patrik Walker of the Cowboys' official site reports.",2027-01-02T02:03Z,00-0037270,4367210,espn,2027-01-02T03:01:16Z
+Ameer Speed,Dallas Cowboys,DAL,CB,Questionable,questionable,2026-12-31T21:44Z,00-0038624,4259546,espn,2027-01-02T03:01:16Z
+Tyler Guyton,Dallas Cowboys,DAL,OT,Questionable,questionable,2026-12-30T21:53Z,00-0039341,4609048,espn,2027-01-02T03:01:16Z
+Frank Crum,Denver Broncos,DEN,OT,Injured Reserve,"The Broncos designated Crum (knee) to return from injured reserve Wednesday, Mike Klis of 9News Denver reports.",2026-12-31T01:00Z,00-0039568,4361691,espn,2027-01-02T03:01:16Z
+Jonah Elliss,Denver Broncos,DEN,LB,Injured Reserve,"Elliss (ankle) can't play again during the regular season because Denver has used all eight of its allowed designations for players to return from IR, Parker Gabriel of The Denver Post reports.",2026-12-30T20:13Z,00-0039809,4687592,espn,2027-01-02T03:01:16Z
+Sai'vion Jones,Denver Broncos,DEN,DE,Injured Reserve,"The Broncos designated Jones (hamstring) to return from injured reserve Wednesday, Aric DiLalla of the team's official site reports.",2026-12-31T01:24Z,00-0040153,4603189,espn,2027-01-02T03:01:16Z
+Alex Singleton,Denver Broncos,DEN,LB,Out,out,2026-12-28T18:28Z,00-0031898,2612151,espn,2027-01-02T03:01:16Z
+Nick Gargiulo,Denver Broncos,DEN,G,Out,"The Broncos opened Gargiulo's (knee) 21-day practice window Wednesday, Aric DiLalla of the team's official site reports.",2026-12-31T01:07Z,00-0039438,4368033,espn,2027-01-02T03:01:16Z
+Jonathon Cooper,Denver Broncos,DEN,LB,Questionable,Cooper (ankle) is questionable for Sunday's game against the Patriots.,2027-01-02T01:04Z,00-0036952,4040608,espn,2027-01-02T03:01:16Z
+Jack Campbell,Detroit Lions,DET,LB,Injured Reserve,"Campbell (neck) shared via Instagram on Friday that he has ""full movement and mobility in all my extremities, and am now working on rebuilding my strength to what it was,"" Colton Pouncy of The Athletic reports.",2027-01-02T02:48Z,00-0039018,4569465,espn,2027-01-02T03:01:16Z
+Malcolm Rodriguez,Detroit Lions,DET,LB,Injured Reserve,Rodriguez (ankle) is listed as questionable for Sunday's game against Chicago.,2027-01-02T00:53Z,00-0037289,4241411,espn,2027-01-02T03:01:16Z
+Brian Branch,Detroit Lions,DET,S,Out,Branch (concussion) has been ruled out for Sunday's game against the Bears.,2027-01-02T00:41Z,00-0039141,4692025,espn,2027-01-02T03:01:16Z
+Chris Hubbard,Detroit Lions,DET,G,Out,"Lions head coach Dan Campbell said Tuesday that Hubbard will miss the remainder of the season after sustaining a knee injury in Monday's 17-10 win over the Giants, Tim Twentyman of the Lions' official site reports.",2026-12-29T20:20Z,00-0029963,16076,espn,2027-01-02T03:01:16Z
+Kelvin Beachum,Detroit Lions,DET,OT,Out,out,2027-01-01T21:45Z,00-0029316,15035,espn,2027-01-02T03:01:16Z
+Kerby Joseph,Detroit Lions,DET,S,Out,Joseph (personal) has been ruled out for Sunday's game against Chicago.,2027-01-02T00:47Z,00-0037667,4360383,espn,2027-01-02T03:01:16Z
+DJ Wonnum,Detroit Lions,DET,LB,Questionable,Wonnum (back) is listed as questionable for Sunday's game against the Bears.,2027-01-02T00:51Z,00-0036335,4038849,espn,2027-01-02T03:01:16Z
+Jahmyr Gibbs,Detroit Lions,DET,RB,Questionable,Gibbs (ankle) is listed as questionable for Sunday's game at Chicago.,2027-01-01T21:01Z,00-0039139,4429795,espn,2027-01-02T03:01:16Z
+Larry Borom,Detroit Lions,DET,OT,Questionable,questionable,2026-12-30T22:36Z,00-0036905,4241217,espn,2027-01-02T03:01:16Z
+Sione Vaki,Detroit Lions,DET,RB,Questionable,Vaki (ribs) and Jahmyr Gibbs (knee) are both listed as questionable for Sunday's game at Chicago.,2027-01-01T22:08Z,00-0039364,4912274,espn,2027-01-02T03:01:16Z
+Aaron Banks,Green Bay Packers,GB,G,Injured Reserve,"Head coach Matt LaFleur said Thursday that Banks' placement on injured reserve Wednesday was due to a knee injury, Matt Schneidman of The Athletic reports.",2026-12-31T17:29Z,00-0036551,4242390,espn,2027-01-02T03:01:16Z
+Brandon Cisse,Green Bay Packers,GB,CB,Questionable,questionable,2026-12-29T12:07Z,00-0041470,5076652,espn,2027-01-02T03:01:16Z
+Josh Jacobs,Green Bay Packers,GB,RB,Questionable,"Jacobs (quadriceps) won't practice Friday, Bill Huber of SI.com reports.",2027-01-01T16:59Z,00-0035700,4047365,espn,2027-01-02T03:01:16Z
+Kamal Hadden,Green Bay Packers,GB,CB,Questionable,questionable,2026-12-29T12:07Z,00-0039831,4427356,espn,2027-01-02T03:01:16Z
+Kevin Zeitler,Green Bay Packers,GB,G,Questionable,Zeitler (quadriceps) is questionable to return to Friday's game against the Bears.,2026-12-25T21:08Z,00-0029592,14931,espn,2027-01-02T03:01:16Z
+Sean Rhyan,Green Bay Packers,GB,G,Questionable,questionable,2027-01-01T22:58Z,00-0037076,4426411,espn,2027-01-02T03:01:16Z
+Dylan Horton,Houston Texans,HOU,DE,Injured Reserve,"Horton (Achilles) signed a one-year $1.62 million extension with the Texans last Friday, Dec. 18, Aaron Wilson of KPRC 2 Houston reports.",2026-12-22T20:26Z,00-0039009,4374066,espn,2027-01-02T03:01:16Z
+Nikko Remigio,Houston Texans,HOU,WR,Injured Reserve,The Texans placed Remigio (concussion) on injured reserve Friday.,2027-01-02T01:11Z,00-0038519,4372716,espn,2027-01-02T03:01:16Z
+Tommy Togiai,Houston Texans,HOU,DT,Injured Reserve,The Texans placed Togiai (hip) on injured reserve Friday.,2027-01-02T01:13Z,00-0036883,4361366,espn,2027-01-02T03:01:16Z
+Christian Barmore,Houston Texans,HOU,DT,Questionable,questionable,2026-12-31T22:48Z,00-0036981,4372030,espn,2027-01-02T03:01:16Z
+Ed Ingram,Houston Texans,HOU,G,Questionable,questionable,2026-12-29T12:07Z,00-0038131,4242227,espn,2027-01-02T03:01:16Z
+Henry To'oTo'o,Houston Texans,HOU,LB,Questionable,questionable,2026-12-29T12:07Z,00-0038599,4426350,espn,2027-01-02T03:01:16Z
+Logan Hall,Houston Texans,HOU,DE,Questionable,questionable,2026-12-31T22:48Z,00-0038127,4360189,espn,2027-01-02T03:01:16Z
+Marlin Klein,Houston Texans,HOU,TE,Questionable,Klein (concussion) practiced in full Thursday.,2027-01-01T03:40Z,00-0041472,4695705,espn,2027-01-02T03:01:16Z
+Tank Dell,Houston Texans,HOU,WR,Questionable,Dell (abdomen) didn't practice Friday.,2027-01-01T21:37Z,00-0038977,4366031,espn,2027-01-02T03:01:16Z
+Woody Marks,Houston Texans,HOU,RB,Questionable,"Marks (ankle) didn't practice Friday, Jonathan M. Alexander of the Houston Chronicle reports.",2027-01-01T20:20Z,00-0040583,4429059,espn,2027-01-02T03:01:16Z
+Bernhard Raimann,Indianapolis Colts,IND,OT,Injured Reserve,The Colts placed Raimann (hip) on injured reserve Wednesday.,2026-12-31T01:26Z,00-0037757,4362580,espn,2027-01-02T03:01:16Z
+CJ Allen,Indianapolis Colts,IND,LB,Injured Reserve,The Colts placed Allen (hamstring) on injured reserve Tuesday.,2026-12-22T19:32Z,00-0041039,4870598,espn,2027-01-02T03:01:16Z
+Dennis Gardeck,Jacksonville Jaguars,JAX,LB,Injured Reserve,The Jaguars placed Gardeck (biceps) on injured reserve Tuesday.,2026-12-29T22:14Z,00-0034473,4334300,espn,2027-01-02T03:01:16Z
+Zach Durfee,Jacksonville Jaguars,JAX,DE,Injured Reserve,Durfee (oblique) has been ruled out for Saturday's game against Washington.,2027-01-01T05:02Z,00-0041122,5121433,espn,2027-01-02T03:01:16Z
+Brian Thomas Jr.,Jacksonville Jaguars,JAX,WR,Out,"Thomas (hamstring) won't play Saturday against the Commanders, Ryan O'Halloran of The Florida Times-Union reports.",2026-12-31T21:37Z,00-0039893,4432773,espn,2027-01-02T03:01:16Z
+Wyatt Milum,Jacksonville Jaguars,JAX,G,Out,Milum (ankle) has been ruled out from playing in Saturday's clash against the Commanders.,2027-01-01T04:56Z,00-0040146,4431463,espn,2027-01-02T03:01:16Z
+Jessie Bates III,Jacksonville Jaguars,JAX,S,Questionable,Bates (concussion) is questionable for Saturday's Week 17 battle against the Commanders.,2027-01-01T01:52Z,00-0034675,3919512,espn,2027-01-02T03:01:16Z
+LeQuint Allen Jr.,Jacksonville Jaguars,JAX,RB,Questionable,Allen (shoulder) is questionable for Saturday's matchup against Washington.,2027-01-01T01:42Z,00-0040238,4911851,espn,2027-01-02T03:01:16Z
+Travis Hunter,Jacksonville Jaguars,JAX,WR,Questionable,"Hunter (thumb) is expected to play Saturday against the Commanders, Ian Rapoport of NFL Network reports.",2027-01-01T18:03Z,00-0040718,4685415,espn,2027-01-02T03:01:16Z
+Ventrell Miller,Jacksonville Jaguars,JAX,LB,Questionable,Miller (knee) is questionable for Saturday's tilt against Washington.,2027-01-01T01:49Z,00-0038570,4240610,espn,2027-01-02T03:01:16Z
+Omarr Norman-Lott,Kansas City Chiefs,KC,DT,Injured Reserve,The Chiefs placed Norman-Lott (knee) on injured reserve Friday.,2027-01-02T02:34Z,00-0040748,4591008,espn,2027-01-02T03:01:16Z
+Tyquan Thornton,Kansas City Chiefs,KC,WR,Injured Reserve,"Chiefs head coach Andy Reid said Tuesday that Thornton is ""doing good"" as he works his way back from left ankle surgery and has ""just a little bit to go"" in the recovery process, Nate Taylor of ESPN.com reports.",2026-12-30T15:27Z,00-0038104,4362921,espn,2027-01-02T03:01:16Z
+Bryson Eason,Kansas City Chiefs,KC,DT,Out,Eason (personal) has been ruled out for Saturday's game against the Chargers.,2027-01-02T02:21Z,00-0041358,4431561,espn,2027-01-02T03:01:16Z
+Felix Anudike-Uzomah,Kansas City Chiefs,KC,DE,Out,Anudike-Uzomah (elbow) has been ruled out for Saturday's game against the Chargers.,2027-01-01T00:30Z,00-0039006,4612387,espn,2027-01-02T03:01:16Z
+Harrison Butker,Kansas City Chiefs,KC,PK,Out,Butker (personal) has been ruled out for Saturday's game against the Chargers.,2027-01-01T22:34Z,00-0033303,3055899,espn,2027-01-02T03:01:16Z
+Jadon Canady,Kansas City Chiefs,KC,CB,Out,Canady (shoulder) has been ruled out for Saturday's game against the Chargers.,2027-01-01T04:36Z,00-0041497,4710706,espn,2027-01-02T03:01:16Z
+Xavier Worthy,Kansas City Chiefs,KC,WR,Out,"Worthy (shoulder) won't play Sunday against the Chargers but isn't believed to have a serious injury, Ian Rapoport of NFL Network reports.",2027-01-01T20:59Z,00-0039894,4683062,espn,2027-01-02T03:01:16Z
+L'Jarius Sneed,Kansas City Chiefs,KC,CB,Questionable,questionable,2026-12-29T21:57Z,00-0036374,4040432,espn,2027-01-02T03:01:16Z
+R Mason Thomas,Kansas City Chiefs,KC,DE,Questionable,questionable,2026-12-31T20:29Z,00-0041501,5081927,espn,2027-01-02T03:01:16Z
+Alec Ingold,Los Angeles Chargers,LAC,FB,Injured Reserve,"Ingold (shoulder) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports.",2026-12-30T15:57Z,00-0035125,3917668,espn,2027-01-02T03:01:16Z
+Brenen Thompson,Los Angeles Chargers,LAC,WR,Injured Reserve,"Thompson (hamstring) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports.",2026-12-30T15:46Z,00-0041550,4685553,espn,2027-01-02T03:01:16Z
+Deane Leonard,Los Angeles Chargers,LAC,CB,Injured Reserve,The Chargers designated Leonard (hand) to return from injured reserve Tuesday.,2026-12-29T21:49Z,00-0037320,4690171,espn,2027-01-02T03:01:16Z
+Rashawn Slater,Los Angeles Chargers,LAC,OT,Injured Reserve,"Chargers head coach Jim Harbaugh confirmed Tuesday that Slater (ankle) will remain on injured reserve for the final two games of the season, Noah Furtado of The Athletic reports.",2026-12-30T00:19Z,00-0037009,4242283,espn,2027-01-02T03:01:16Z
+Teair Tart,Los Angeles Chargers,LAC,DT,Injured Reserve,The Chargers placed Tart (hamstring) on injured reserve Tuesday.,2026-12-29T21:42Z,00-0036181,4374269,espn,2027-01-02T03:01:16Z
+Trey Lance,Los Angeles Chargers,LAC,QB,Injured Reserve,"Lance (groin) won't be available for the Chargers' final two games of the season after the team used its eighth and final designation for return from injured reserve on cornerback Deane Leonard (groin) on Tuesday, Alanis Thames of ESPN.com reports.",2026-12-30T15:40Z,00-0037012,4383351,espn,2027-01-02T03:01:16Z
+Daiyan Henley,Los Angeles Chargers,LAC,LB,Out,Henley (knee) has been ruled out for Saturday's matchup against Kansas City.,2026-12-31T22:08Z,00-0038553,4241597,espn,2027-01-02T03:01:16Z
+Isaiah World,Los Angeles Chargers,LAC,OT,Out,World (knee) has been ruled out for Saturday's clash against Kansas City.,2027-01-01T04:32Z,00-0041387,5084965,espn,2027-01-02T03:01:16Z
+Tre' Harris,Los Angeles Chargers,LAC,WR,Questionable,Harris (back) is listed as questionable for Saturday's game against the Chiefs.,2026-12-31T20:24Z,00-0040727,4686612,espn,2027-01-02T03:01:16Z
+Davante Adams,Los Angeles Rams,LAR,WR,Injured Reserve,"Adams (hamstring) has been ruled out for Sunday's game against the Buccaneers, Brianna Dix of the Buccaneers&#39; official site reports.",2027-01-01T20:35Z,00-0031381,16800,espn,2027-01-02T03:01:16Z
+Myles Garrett,Los Angeles Rams,LAR,DE,Out,"Garrett (knee) has been ruled out for Sunday's game at Tampa Bay, Adam Caplan of SiriusXM NFL Radio reports.",2027-01-01T20:48Z,00-0033868,3122132,espn,2027-01-02T03:01:16Z
+Omar Speights,Los Angeles Rams,LAR,LB,Out,"Speights (knee) has been ruled out for Sunday's game against the Bucs, Adam Caplan of SiriusXM NFL Radio reports.",2027-01-02T00:11Z,00-0039774,4428550,espn,2027-01-02T03:01:16Z
+Stetson Bennett IV,Los Angeles Rams,LAR,QB,Suspended,"The NFL announced Wednesday that Bennett has been suspended for the final two weeks of the 2026 regular season for violating the league's performance-enhancing substance policy, Greg Beacham of the Associated Press reports.",2026-12-30T21:01Z,00-0039107,4259553,espn,2027-01-02T03:01:16Z
+Michael Mayer,Las Vegas Raiders,LV,TE,Injured Reserve,"The Raiders placed Mayer (knee) on injured reserve Tuesday, Ryan McFadden of ESPN.com reports.",2026-12-30T00:02Z,00-0039066,4429086,espn,2027-01-02T03:01:16Z
+Taron Johnson,Las Vegas Raiders,LV,CB,Injured Reserve,The Raiders placed Johnson (concussion) on injured reserve Friday.,2027-01-02T00:35Z,00-0034376,3121003,espn,2027-01-02T03:01:16Z
+Tim Keenan III,Las Vegas Raiders,LV,DT,Injured Reserve,"The Raiders designated Keenan (knee) for return from injured reserve Tuesday, Ryan McFadden of ESPN.com reports.",2026-12-30T00:07Z,00-0041534,4431414,espn,2027-01-02T03:01:16Z
+Tyler Linderbaum,Las Vegas Raiders,LV,C,Injured Reserve,Linderbaum (biceps) was placed on injured reserve by the Raiders on Tuesday.,2026-12-30T00:38Z,00-0037825,4360499,espn,2027-01-02T03:01:16Z
+Dont'e Thornton Jr.,Las Vegas Raiders,LV,WR,Out,"Thornton did not practice Friday due to a concussion and has been ruled out for Sunday's game against the Cardinals, Sam Warren of The Athletic reports.",2027-01-01T23:20Z,00-0040581,4432775,espn,2027-01-02T03:01:16Z
+Ian Thomas,Las Vegas Raiders,LV,TE,Out,"Thomas (concussion) has been ruled out for Sunday's game at Arizona, Ryan McFadden of ESPN.com reports.",2027-01-01T20:44Z,00-0034365,4045305,espn,2027-01-02T03:01:16Z
+Mike Washington Jr.,Las Vegas Raiders,LV,RB,Out,"Washington (concussion) won't play Sunday against the Cardinals, Ryan McFadden of ESPN.com reports.",2027-01-01T20:47Z,00-0040878,4686658,espn,2027-01-02T03:01:16Z
+Adam Butler,Las Vegas Raiders,LV,DT,Questionable,"Butler (back) is questionable for Sunday's game against the Cardinals, Josh Weinfuss of ESPN.com reports.",2027-01-02T00:24Z,00-0033381,2972342,espn,2027-01-02T03:01:16Z
+Jalen Nailor,Las Vegas Raiders,LV,WR,Questionable,"Nailor (personal/illness) is listed as questionable for Sunday's game at Arizona, Josh Weinfuss of ESPN.com reports.",2027-01-01T21:35Z,00-0037291,4382466,espn,2027-01-02T03:01:16Z
+Jeremy Chinn,Las Vegas Raiders,LV,S,Questionable,"Chinn (back) is questionable for Sunday's game against the Cardinals, Josh Weinfuss of ESPN.com reports.",2027-01-02T00:28Z,00-0036293,4043169,espn,2027-01-02T03:01:16Z
+Maxx Crosby,Las Vegas Raiders,LV,DE,Questionable,"Crosby (shoulder) is listed as questionable, but head coach Klint Kubiak said Friday that he expects the veteran pass rusher to play against the Cardinals on Sunday, Ryan McFadden of ESPN.com reports.",2027-01-01T23:17Z,00-0034973,3916655,espn,2027-01-02T03:01:16Z
+Michael Taaffe,Miami Dolphins,MIA,S,Doubtful,"Taaffe (elbow) is listed as doubtful for Sunday's game against the Bills, David Furones of the South Florida Sun Sentinel reports.",2027-01-01T23:23Z,00-0041528,4880346,espn,2027-01-02T03:01:16Z
+Jaylin Simpson,Miami Dolphins,MIA,S,Injured Reserve,The Dolphins placed Simpson (knee) on injured reserve Tuesday.,2026-12-29T20:46Z,00-0039383,4567225,espn,2027-01-02T03:01:16Z
+Malik Willis,Miami Dolphins,MIA,QB,Injured Reserve,"According to coach Jeff Hafley, Willis will probably have surgery some time next week to address an issue that he previously described as ""all encompassing"" between the core and the groin, Travis Wingfield of the Dolphins' official site reports.",2026-12-30T16:54Z,00-0038128,4242512,espn,2027-01-02T03:01:16Z
+Jarrett Kingston,Miami Dolphins,MIA,OT,Out,"Kingston (knee) has been ruled out for Sunday's game against the Bills, David Furones of the South Florida Sun Sentinel reports.",2027-01-02T02:37Z,00-0039832,4373474,espn,2027-01-02T03:01:16Z
+Bo Richter,Minnesota Vikings,MIN,LB,Injured Reserve,"The Vikings designated Richter (foot) to return from injured reserve Wednesday, Lindsey Young of the Vikings' official site reports.",2026-12-30T21:29Z,00-0039718,4875564,espn,2027-01-02T03:01:16Z
+Josh Oliver,Minnesota Vikings,MIN,TE,Injured Reserve,"Oliver (biceps) is listed as questionable for Sunday's game against the Jets, Craig Peters of the Vikings' official site reports.",2027-01-01T23:28Z,00-0035249,3921690,espn,2027-01-02T03:01:16Z
+Kyle Van Noy,Minnesota Vikings,MIN,LB,Out,"Van Noy (hamstring) has been ruled out for Sunday's game against the Jets, Craig Peters of the Vikings' official site reports.",2027-01-01T23:36Z,00-0031360,16772,espn,2027-01-02T03:01:16Z
+Christian Darrisaw,Minnesota Vikings,MIN,OT,Questionable,questionable,2026-12-31T21:41Z,00-0036616,4361985,espn,2027-01-02T03:01:16Z
+Joe Huber,Minnesota Vikings,MIN,G,Questionable,questionable,2027-01-01T20:03Z,00-0040500,4690210,espn,2027-01-02T03:01:16Z
+Ryan Van Demark,Minnesota Vikings,MIN,OT,Questionable,questionable,2026-12-30T19:17Z,00-0037404,4239140,espn,2027-01-02T03:01:16Z
+Zemaiah Vaughn,Minnesota Vikings,MIN,CB,Questionable,questionable,2026-12-30T19:17Z,00-0040507,4695609,espn,2027-01-02T03:01:16Z
+TreVeyon Henderson,New England Patriots,NE,RB,Injured Reserve,"Patriots head coach Mike Vrabel noted Friday that Henderson (illness) will be ruled out for Sunday's game against the Broncos, Doug Kyed of the Boston Herald reports.",2027-01-01T18:25Z,00-0040734,4432710,espn,2027-01-02T03:01:16Z
+Darius Muasau,New England Patriots,NE,LB,Out,"Muasau (shoulder) has been ruled out for Sunday's game against the Broncos, Mike Reiss of ESPN.com reports.",2027-01-02T02:32Z,00-0039829,4428072,espn,2027-01-02T03:01:16Z
+Drake Maye,New England Patriots,NE,QB,Out,"Patriots head coach Mike Vrabel said Monday that Maye (fibula) won't practice this week, Doug Kyed of the Boston Herald reports.",2026-12-28T17:00Z,00-0039851,4431452,espn,2027-01-02T03:01:16Z
+Eric Gregory,New England Patriots,NE,DT,Out,"Gregory (ankle) has been ruled out for Sunday's game against the Broncos, Mike Reiss of ESPN.com reports.",2027-01-02T02:28Z,00-0040371,4567171,espn,2027-01-02T03:01:16Z
+Charles Woods,New England Patriots,NE,CB,Questionable,questionable,2027-01-01T21:50Z,00-0039770,4368113,espn,2027-01-02T03:01:16Z
+Christian Elliss,New England Patriots,NE,LB,Questionable,Elliss (concussion) is questionable for Sunday's game against the Broncos.,2027-01-02T00:39Z,00-0036813,4245273,espn,2027-01-02T03:01:16Z
+Cory Durden,New England Patriots,NE,DT,Questionable,questionable,2026-12-31T22:23Z,00-0038653,4240042,espn,2027-01-02T03:01:16Z
+Erick Hunter,New England Patriots,NE,LB,Questionable,questionable,2026-12-30T22:50Z,00-0041455,4890074,espn,2027-01-02T03:01:16Z
+Namdi Obiazor,New England Patriots,NE,LB,Questionable,questionable,2026-12-30T22:49Z,00-0041109,5085407,espn,2027-01-02T03:01:16Z
+Rhamondre Stevenson,New England Patriots,NE,RB,Questionable,"Stevenson (knee) is listed as questionable for Sunday night's game against the Broncos, after returning to a limited practice Friday.",2027-01-01T22:04Z,00-0036875,4569173,espn,2027-01-02T03:01:16Z
+Tommy DeVito,New England Patriots,NE,QB,Questionable,DeVito (chest) is listed as questionable for Sunday's game against the Broncos.,2027-01-01T22:12Z,00-0038476,4240391,espn,2027-01-02T03:01:16Z
+Martin Emerson Jr.,New Orleans Saints,NO,CB,Injured Reserve,"The Saints placed Emerson (shin) on injured reserve Saturday, Katherine Terrell of ESPN.com reports.",2026-12-27T00:43Z,00-0037250,4429568,espn,2027-01-02T03:01:16Z
+Tyler Shough,New Orleans Saints,NO,QB,Injured Reserve,"Shough (shoulder) will be placed on injured reserve, Matthew Paras of The New Orleans Times-Picayune reports.",2026-12-30T21:22Z,00-0040743,4360689,espn,2027-01-02T03:01:16Z
+Audric Estime,New Orleans Saints,NO,RB,Questionable,"Estime (illness) is listed as questionable for Sunday's game against the Falcons, Matthew Paras of The New Orleans Times-Picayune reports.",2027-01-01T19:23Z,00-0039373,4569682,espn,2027-01-02T03:01:16Z
+Dawuane Smoot,New York Giants,NYG,LB,Doubtful,doubtful,2027-01-01T22:31Z,00-0033907,3042476,espn,2027-01-02T03:01:16Z
+Elijah Campbell,New York Giants,NYG,S,Doubtful,doubtful,2027-01-01T22:30Z,00-0034248,3932901,espn,2027-01-02T03:01:16Z
+Greg Newsome II,New York Giants,NYG,CB,Injured Reserve,Newsome (ankle) is questionable for Sunday's game against the Cowboys.,2027-01-02T01:39Z,00-0036996,4361266,espn,2027-01-02T03:01:16Z
+J.J. McCarthy,New York Giants,NYG,QB,Injured Reserve,"McCarthy (thumb) was placed on injured reserve Friday, Pat Leonard of the New York Daily News reports.",2027-01-01T21:52Z,00-0039923,4433970,espn,2027-01-02T03:01:16Z
+Jaxson Dart,New York Giants,NYG,QB,Injured Reserve,"Giants head coach John Harbaugh said Wednesday that it would be a ""stretch"" for Dart (knee) to play again this season, Connor Hughes of SNY.tv reports.",2026-12-30T22:45Z,00-0040691,4689114,espn,2027-01-02T03:01:16Z
+Francis Mauigoa,New York Giants,NYG,OT,Out,out,2027-01-01T22:31Z,00-0041505,4870914,espn,2027-01-02T03:01:16Z
+Korie Black,New York Giants,NYG,CB,Out,out,2027-01-01T22:30Z,00-0040243,4429281,espn,2027-01-02T03:01:16Z
+Deonte Banks,New York Giants,NYG,CB,Questionable,Banks (concussion) is questionable for Sunday's game against the Cowboys.,2027-01-02T01:25Z,00-0039000,4428328,espn,2027-01-02T03:01:16Z
+Jordan Meredith,New York Jets,NYJ,C,Injured Reserve,Meredith (knee) was placed on injured reserve by the Jets on Monday.,2026-12-29T00:20Z,00-0036604,4076803,espn,2027-01-02T03:01:16Z
+Dylan Parham,New York Jets,NYJ,G,Questionable,questionable,2026-12-29T17:31Z,00-0037255,4243375,espn,2027-01-02T03:01:16Z
+Geno Smith,New York Jets,NYJ,QB,Questionable,"Smith (knee) will be listed as questionable for Sunday's 1:00 p.m. ET game against the Vikings, according to Eric Allen of the Jets' official site.",2027-01-01T16:25Z,00-0030565,15864,espn,2027-01-02T03:01:16Z
+Jalen Carter,Philadelphia Eagles,PHI,DT,Doubtful,Carter (neck/hand) is listed as doubtful for Sunday's game against San Francisco.,2027-01-02T01:04Z,00-0038386,4685759,espn,2027-01-02T03:01:16Z
+Jeremiah Trotter Jr.,Philadelphia Eagles,PHI,LB,Injured Reserve,The Eagles placed Trotter (Knee) on injured reserve Tuesday.,2026-12-29T22:37Z,00-0039826,4432777,espn,2027-01-02T03:01:16Z
+Marcus Epps,Philadelphia Eagles,PHI,S,Injured Reserve,The Eagles placed Epps (shoulder) on injured reserve Thursday.,2026-12-31T20:02Z,00-0034993,3139368,espn,2027-01-02T03:01:16Z
+DeVonta Smith,Philadelphia Eagles,PHI,WR,Out,Smith (calf) has been ruled out for Sunday's game at San Francisco.,2027-01-01T21:19Z,00-0036912,4241478,espn,2027-01-02T03:01:16Z
+Jordan Mailata,Philadelphia Eagles,PHI,OT,Out,out,2027-01-01T22:24Z,00-0034429,4334215,espn,2027-01-02T03:01:16Z
+Kenny Moore II,Philadelphia Eagles,PHI,CB,Out,out,2027-01-01T22:24Z,00-0033393,4218312,espn,2027-01-02T03:01:16Z
+Quinyon Mitchell,Philadelphia Eagles,PHI,CB,Out,Mitchell (shoulder) has been ruled out for Sunday's game against the 49ers.,2027-01-02T01:14Z,00-0039888,4686273,espn,2027-01-02T03:01:16Z
+Will Shipley,Philadelphia Eagles,PHI,RB,Out,Shipley (abdomen) has been ruled out for Sunday's game at San Francisco.,2027-01-01T22:40Z,00-0039746,4431545,espn,2027-01-02T03:01:16Z
+Darius Cooper,Philadelphia Eagles,PHI,WR,Questionable,Cooper (knee) is listed as questionable for Sunday's game at San Francisco.,2027-01-01T22:38Z,00-0040024,4715355,espn,2027-01-02T03:01:16Z
+Jonathan Jones,Philadelphia Eagles,PHI,CB,Questionable,questionable,2026-12-29T12:07Z,00-0032580,2971027,espn,2027-01-02T03:01:16Z
+Donte Kent,Pittsburgh Steelers,PIT,CB,Out,"Kent (knee) wasn't activated from the reserve/PUP list by the expiration of his 21-day practice window, so he's no longer eligible to play this season, Teresa Varley of the Steelers' official site reports.",2027-01-01T03:55Z,00-0040232,4608004,espn,2027-01-02T03:01:16Z
+Mason Rudolph,Pittsburgh Steelers,PIT,QB,Out,"Steelers head coach Mike McCarthy said Monday he expects Rudolph (hamstring) to return this season, Alan Saunders of SteelersNow.com reports.",2026-12-28T21:58Z,00-0034771,3116407,espn,2027-01-02T03:01:16Z
+Jamel Dean,Pittsburgh Steelers,PIT,CB,Questionable,"Dean (quadriceps) is listed as questionable for Sunday's game against the Titans, Brooke Pryor of ESPN.com reports.",2027-01-01T23:03Z,00-0035699,3873935,espn,2027-01-02T03:01:16Z
+Chris Stoll,Seattle Seahawks,SEA,LS,Injured Reserve,"The Seahawks designated Stoll (neck) to return from injured reserve Wednesday, John Boyle of the Seahawks' official site  reports.",2026-12-30T21:56Z,00-0038769,4259606,espn,2027-01-02T03:01:16Z
+George Holani,Seattle Seahawks,SEA,RB,Injured Reserve,"Holani (knee) has been ruled out for Sunday's game at Carolina, Bob Condotta of The Seattle Times reports.",2027-01-01T23:14Z,00-0039299,4429835,espn,2027-01-02T03:01:16Z
+DeMarcus Lawrence,Seattle Seahawks,SEA,LB,Out,"Lawrence (shoulder) has been ruled out for Sunday's game against the Panthers, Bob Condotta of The Seattle Times reports.",2027-01-02T02:15Z,00-0031411,16802,espn,2027-01-02T03:01:16Z
+Josh Jobe,Seattle Seahawks,SEA,CB,Out,"Jobe (knee) has been ruled out for Sunday's game against the Panthers, Bob Condotta of The Seattle Times reports.",2027-01-02T02:10Z,00-0037137,4372020,espn,2027-01-02T03:01:16Z
+Irv Charles,Seattle Seahawks,SEA,WR,Questionable,questionable,2026-12-29T12:07Z,00-0037156,3929636,espn,2027-01-02T03:01:16Z
+Jalen Milroe,Seattle Seahawks,SEA,QB,Questionable,questionable,2027-01-01T23:02Z,00-0040673,4432734,espn,2027-01-02T03:01:16Z
+De'Zhaun Stribling,San Francisco 49ers,SF,WR,Injured Reserve,"Stribling (ankle) won't be activated from injured reserve ahead of Sunday's game against the Eagles, Cam Inman of The San Jose Mercury News reports.",2027-01-01T22:15Z,00-0041035,4710714,espn,2027-01-02T03:01:16Z
+Romello Height,San Francisco 49ers,SF,DE,Injured Reserve,The 49ers placed  Height (knee) on injured reserve Wednesday.,2026-12-30T23:28Z,00-0041556,4432244,espn,2027-01-02T03:01:16Z
+Sam Okuayinonu,San Francisco 49ers,SF,DT,Injured Reserve,"49ers head coach Kyle Shanahan said Wednesday that Okuayinonu (foot) still isn't ready for his practice window to be opened, Nick Wagoner of ESPN.com reports.",2026-12-30T20:51Z,00-0037602,4569497,espn,2027-01-02T03:01:16Z
+Christian McCaffrey,San Francisco 49ers,SF,RB,Out,"McCaffrey (kidney) has been ruled out for Sunday's game against the Eagles, Cam Inman of The San Jose Mercury News reports.",2027-01-01T22:06Z,00-0033280,3117251,espn,2027-01-02T03:01:16Z
+Deebo Samuel Sr.,San Francisco 49ers,SF,WR,Out,"Samuel (shoulder) has been ruled out for Sunday's game against the Eagles, Nick Wagoner of ESPN.com reports.",2027-01-01T21:59Z,00-0035719,3126486,espn,2027-01-02T03:01:16Z
+Dominick Puni,San Francisco 49ers,SF,G,Out,out,2027-01-01T23:11Z,00-0039351,5092959,espn,2027-01-02T03:01:16Z
+Isaac Guerendo,San Francisco 49ers,SF,RB,Out,Guerendo (pectoral) is listed as questionable for Sunday's game against the Eagles.,2027-01-02T02:08Z,00-0039363,4372561,espn,2027-01-02T03:01:16Z
+Mike Evans,San Francisco 49ers,SF,WR,Out,"Evans (Achilles) has been ruled out for Sunday's game against the Eagles, Nick Wagoner of ESPN.com reports.",2027-01-01T21:57Z,00-0031408,16737,espn,2027-01-02T03:01:16Z
+Mykel Williams,San Francisco 49ers,SF,DE,Out,Williams (concussion) has been ruled out for Sunday's game against the Eagles.,2027-01-02T02:33Z,00-0040660,4685623,espn,2027-01-02T03:01:16Z
+Dre Greenlaw,San Francisco 49ers,SF,LB,Questionable,Greenlaw (neck) is listed as questionable for Sunday's game against Philadelphia.,2027-01-02T02:13Z,00-0034982,3916903,espn,2027-01-02T03:01:16Z
+Ji'Ayir Brown,San Francisco 49ers,SF,S,Questionable,Brown (groin) is listed as questionable for Sunday's game against the Eagles.,2027-01-02T02:19Z,00-0038554,4693644,espn,2027-01-02T03:01:16Z
+Upton Stout,San Francisco 49ers,SF,CB,Questionable,questionable,2026-12-31T01:01Z,00-0040152,4565200,espn,2027-01-02T03:01:16Z
+Antoine Winfield Jr.,Tampa Bay Buccaneers,TB,S,Injured Reserve,"Winfield (ankle) was placed on injured reserve Wednesday, Scott Smith of the team's official site reports.",2026-12-30T19:19Z,00-0036411,4034790,espn,2027-01-02T03:01:16Z
+Josiah Trotter,Tampa Bay Buccaneers,TB,LB,Injured Reserve,"The Buccaneers placed Trotter (knee - ACL) on injured reserve Wednesday, Scott Smith of the team's official site reports.",2026-12-30T19:12Z,00-0041502,4870998,espn,2027-01-02T03:01:16Z
+Kenny Gainwell,Tampa Bay Buccaneers,TB,RB,Injured Reserve,"According to head coach Todd Bowles, Gainwell (shoulder) is not expected to return to the active roster this season, Scott Smith of the Buccaneers' official site reports.",2026-12-28T16:31Z,00-0036919,4371733,espn,2027-01-02T03:01:16Z
+Bucky Irving,Tampa Bay Buccaneers,TB,RB,Out,"Irving (personal) has been ruled out for Sunday's game against the Rams, Greg Auman of Fox Sports reports.",2027-01-01T17:18Z,00-0039361,4596448,espn,2027-01-02T03:01:16Z
+Graham Barton,Tampa Bay Buccaneers,TB,C,Out,"Barton (concussion) has been ruled out for Sunday's game against the Rams, Brianna Dix of the Buccaneers' official site reports.",2027-01-02T02:43Z,00-0039905,4429251,espn,2027-01-02T03:01:16Z
+Jacob Parrish,Tampa Bay Buccaneers,TB,CB,Out,"Parrish (concussion) has been ruled out for Sunday's game against the Rams, Brianna Dix of the Buccaneers' official site reports.",2027-01-01T23:50Z,00-0040143,4912847,espn,2027-01-02T03:01:16Z
+A'Shawn Robinson,Tampa Bay Buccaneers,TB,DT,Questionable,questionable,2027-01-01T20:13Z,00-0032889,3054857,espn,2027-01-02T03:01:16Z
+Cody Mauch,Tampa Bay Buccaneers,TB,G,Questionable,questionable,2027-01-01T00:16Z,00-0039157,4248545,espn,2027-01-02T03:01:16Z
+Elijah Simmons,Tampa Bay Buccaneers,TB,DT,Questionable,questionable,2027-01-01T20:15Z,00-0040384,4430478,espn,2027-01-02T03:01:16Z
+Alontae Taylor,Tennessee Titans,TEN,CB,Injured Reserve,"Taylor (concussion) suffered a knee injury during pregame warmups Sunday, and the issue will take more than two weeks to heal, Turron Davenport of ESPN.com reports.",2026-12-30T21:13Z,00-0038121,4369835,espn,2027-01-02T03:01:16Z
+David Martin-Robinson,Tennessee Titans,TEN,TE,Injured Reserve,"Titans head coach Robert Saleh said Wednesday that Martin-Robertson was placed on injured reserve Tuesday because of a fractured thumb, Jim Wyatt of the team's official site reports.",2026-12-30T20:00Z,00-0039648,4360978,espn,2027-01-02T03:01:16Z
+Carnell Tate,Tennessee Titans,TEN,WR,Out,"Tate (ankle) has been ruled out for Sunday's game against the Steelers, Jim Wyatt of the Titans' official site reports.",2027-01-01T17:27Z,00-0041438,4871023,espn,2027-01-02T03:01:16Z
+Cor'Dale Flott,Tennessee Titans,TEN,CB,Out,Flott (concussion) has been ruled out for Sunday's game against the Steelers.,2027-01-02T00:17Z,00-0037758,4429607,espn,2027-01-02T03:01:16Z
+Kevin Winston Jr.,Tennessee Titans,TEN,S,Questionable,Winston (hamstring) is listed as questionable for Sunday's game against the Steelers.,2027-01-02T00:26Z,00-0040141,4685617,espn,2027-01-02T03:01:16Z
+Solomon Thomas,Tennessee Titans,TEN,DT,Questionable,Thomas (knee) is questionable for Sunday's game against the Steelers.,2027-01-02T00:21Z,00-0033870,3117258,espn,2027-01-02T03:01:16Z
+Truman Jones,Tennessee Titans,TEN,DE,Questionable,questionable,2026-12-29T12:07Z,00-0038514,4367828,espn,2027-01-02T03:01:16Z
+Deatrich Wise Jr.,Washington Commanders,WAS,DE,Injured Reserve,The Commanders placed Wise (shoulder) on injured reserve Tuesday.,2026-12-29T18:50Z,00-0033947,2980080,espn,2027-01-02T03:01:16Z
+Percy Butler,Washington Commanders,WAS,S,Out,"Butler (hamstring) has been ruled out for Saturday's game against the Jaguars, Nicki Jhabvala of The Athletic reports.",2026-12-31T17:47Z,00-0038100,4363097,espn,2027-01-02T03:01:16Z
+Quan Martin,Washington Commanders,WAS,S,Out,"Martin (groin) has been ruled out for Saturday's game against Jacksonville, Nicki Jhabvala of The Athletic reports.",2026-12-31T17:49Z,00-0039149,4360378,espn,2027-01-02T03:01:16Z
+Treylon Burks,Washington Commanders,WAS,WR,Out,"Commanders head coach Dan Quinn said that Burks (quadriceps) has been ruled out for Saturday's game at Jacksonville, Nicki Jhabvala of The Athletic reports.",2026-12-31T17:50Z,00-0037742,4567156,espn,2027-01-02T03:01:16Z
+Brandon Coleman,Washington Commanders,WAS,G,Questionable,questionable,2026-12-29T23:27Z,00-0039913,4685030,espn,2027-01-02T03:01:16Z
+Charles Omenihu,Washington Commanders,WAS,DE,Questionable,questionable,2026-12-29T12:07Z,00-0035279,3929865,espn,2027-01-02T03:01:16Z
+Lucas Patrick,Washington Commanders,WAS,G,Questionable,questionable,2026-12-29T23:28Z,00-0033082,2576736,espn,2027-01-02T03:01:16Z
+Stefon Diggs,Washington Commanders,WAS,WR,Questionable,Diggs (illness) is listed as questionable for Saturday's game at Jacksonville.,2026-12-31T21:09Z,00-0031588,2976212,espn,2027-01-02T03:01:16Z
